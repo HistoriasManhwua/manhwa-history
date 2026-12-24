@@ -1,0 +1,270 @@
+{
+ "audio": "medios/audio/narracion.wav",
+ "duracion": 72.422,
+ "escenas": {
+  "e0000": {
+   "t0": 0.0,
+   "t1": 18.49
+  },
+  "e0001": {
+   "t0": 18.49,
+   "t1": 22.17
+  },
+  "e0002": {
+   "t0": 22.17,
+   "t1": 25.95
+  },
+  "e0003": {
+   "t0": 25.95,
+   "t1": 30.57
+  },
+  "e0004": {
+   "t0": 30.57,
+   "t1": 32.29
+  },
+  "e0005": {
+   "t0": 32.29,
+   "t1": 35.41
+  },
+  "e0006": {
+   "t0": 35.41,
+   "t1": 37.89
+  },
+  "e0007": {
+   "t0": 37.89,
+   "t1": 41.95
+  },
+  "e0008": {
+   "t0": 41.95,
+   "t1": 44.63
+  },
+  "e0009": {
+   "t0": 44.63,
+   "t1": 48.21
+  },
+  "e0010": {
+   "t0": 48.21,
+   "t1": 51.93
+  },
+  "e0011": {
+   "t0": 51.93,
+   "t1": 58.71
+  },
+  "e0012": {
+   "t0": 58.71,
+   "t1": 64.85
+  },
+  "e0013": {
+   "t0": 64.85,
+   "t1": 68.19
+  },
+  "e0014": {
+   "t0": 68.19,
+   "t1": 72.422
+  }
+ },
+ "subs": [
+  {
+   "t0": 15.24,
+   "t1": 16.54,
+   "texto": "Hay olores que se quedan",
+   "escena": "e0000"
+  },
+  {
+   "t0": 16.54,
+   "t1": 17.76,
+   "texto": "atascados en la memoria.",
+   "escena": "e0000"
+  },
+  {
+   "t0": 18.54,
+   "t1": 18.92,
+   "texto": "Para mí,",
+   "escena": "e0001"
+  },
+  {
+   "t0": 19.48,
+   "t1": 20.78,
+   "texto": "el pueblo de Gul siempre",
+   "escena": "e0001"
+  },
+  {
+   "t0": 20.78,
+   "t1": 22.22,
+   "texto": "olió a pino húmedo",
+   "escena": "e0001"
+  },
+  {
+   "t0": 22.22,
+   "t1": 24.0,
+   "texto": "y al aroma dulce del jabón que",
+   "escena": "e0002"
+  },
+  {
+   "t0": 24.0,
+   "t1": 25.1,
+   "texto": "usaba Karin de niña.",
+   "escena": "e0002"
+  },
+  {
+   "t0": 26.0,
+   "t1": 28.26,
+   "texto": "Tenía veintiún años cuando volví a",
+   "escena": "e0003"
+  },
+  {
+   "t0": 28.26,
+   "t1": 29.7,
+   "texto": "verla en la fiesta de la plaza.",
+   "escena": "e0003"
+  },
+  {
+   "t0": 30.62,
+   "t1": 32.34,
+   "texto": "El barullo de la gente se apagó",
+   "escena": "e0004"
+  },
+  {
+   "t0": 32.34,
+   "t1": 33.4,
+   "texto": "en mi mente en cuanto",
+   "escena": "e0005"
+  },
+  {
+   "t0": 33.4,
+   "t1": 34.44,
+   "texto": "cruzamos la mirada.",
+   "escena": "e0005"
+  },
+  {
+   "t0": 35.46,
+   "t1": 36.66,
+   "texto": "Llevaba el pelo suelto,",
+   "escena": "e0006"
+  },
+  {
+   "t0": 37.02,
+   "t1": 37.94,
+   "texto": "ondeando al viento",
+   "escena": "e0006"
+  },
+  {
+   "t0": 37.94,
+   "t1": 39.88,
+   "texto": "exactamente como en el río donde",
+   "escena": "e0007"
+  },
+  {
+   "t0": 39.88,
+   "t1": 40.82,
+   "texto": "jugábamos de niños.",
+   "escena": "e0007"
+  },
+  {
+   "t0": 42.0,
+   "t1": 43.2,
+   "texto": "Ella sonrió con esa",
+   "escena": "e0008"
+  },
+  {
+   "t0": 43.2,
+   "t1": 44.24,
+   "texto": "torpeza tan suya,",
+   "escena": "e0008"
+  },
+  {
+   "t0": 44.68,
+   "t1": 46.24,
+   "texto": "reduciendo años de ausencia",
+   "escena": "e0009"
+  },
+  {
+   "t0": 46.24,
+   "t1": 47.12,
+   "texto": "a un solo paso.",
+   "escena": "e0009"
+  },
+  {
+   "t0": 48.26,
+   "t1": 50.34,
+   "texto": "«Has cambiado poco, Alei», dijo,",
+   "escena": "e0010"
+  },
+  {
+   "t0": 50.34,
+   "t1": 51.98,
+   "texto": "rozando apenas mi brazo.",
+   "escena": "e0010"
+  },
+  {
+   "t0": 51.98,
+   "t1": 53.98,
+   "texto": "«Tú sigues teniendo la",
+   "escena": "e0011"
+  },
+  {
+   "t0": 53.98,
+   "t1": 55.86,
+   "texto": "misma mirada», respondí,",
+   "escena": "e0011"
+  },
+  {
+   "t0": 56.26,
+   "t1": 57.7,
+   "texto": "sintiendo un nudo en la garganta.",
+   "escena": "e0011"
+  },
+  {
+   "t0": 58.76,
+   "t1": 60.14,
+   "texto": "Hablamos apenas unos minutos,",
+   "escena": "e0012"
+  },
+  {
+   "t0": 60.6,
+   "t1": 62.46,
+   "texto": "pero tuve la absurda certidumbre de",
+   "escena": "e0012"
+  },
+  {
+   "t0": 62.46,
+   "t1": 63.78,
+   "texto": "que nada había cambiado.",
+   "escena": "e0012"
+  },
+  {
+   "t0": 64.9,
+   "t1": 65.58,
+   "texto": "Me equivocaba.",
+   "escena": "e0013"
+  },
+  {
+   "t0": 66.58,
+   "t1": 67.84,
+   "texto": "Aquella noche no lo sabía,",
+   "escena": "e0013"
+  },
+  {
+   "t0": 68.24,
+   "t1": 70.42,
+   "texto": "pero ese cruce de miradas marcaría",
+   "escena": "e0014"
+  },
+  {
+   "t0": 70.42,
+   "t1": 71.58,
+   "texto": "el resto de mi existencia.",
+   "escena": "e0014"
+  }
+ ],
+ "registro": {
+  "motor_pedido": "gemini",
+  "tts_llamadas": 1,
+  "tts_modelo": "gemini-3.8-flash-tts",
+  "alineacion_media": 0.986,
+  "voz": "Gemini TTS, voz Charon",
+  "motor_usado": "gemini",
+  "segundos_proceso": 143.1,
+  "duracion_audio": 72.42
+ }
+}
