@@ -212,7 +212,11 @@ def main():
         if not esc:
             esc = g.json(PROMPT_ESCENAS.format(biblia=biblia_txt, n=c["n"], etapa=cap.get("etapa", "joven"),
                                                texto=cap["texto"]),
-                         sistema=SISTEMA, temperatura=0.5, calidad=False)["escenas"]
+                         sistema=SISTEMA, temperatura=0.5, calidad=False)
+            if isinstance(esc, dict):
+                esc = esc.get("escenas", [])
+            elif esc and isinstance(esc[0], dict) and "escenas" in esc[0]:
+                esc = esc[0]["escenas"]
             for e in esc:
                 e["texto"] = sin_rayas(e["texto"]).strip()
                 e["capitulo"] = c["n"]
