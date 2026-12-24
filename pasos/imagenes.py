@@ -207,7 +207,9 @@ def main():
     elif a.modo == "escenas":
         from PIL import Image
         tareas = []
-        for e in reparto(esc["escenas"], a.parte, a.partes):
+        solo = [x for x in os.environ.get("SOLO_ESCENAS", "").split(",") if x]
+        lista = [e for e in esc["escenas"] if not solo or e["id"] in solo]
+        for e in reparto(lista, a.parte, a.partes):
             dst = f"{out}/{e['id']}.png"
             if os.path.exists(dst):
                 continue
@@ -248,7 +250,7 @@ def main():
     if a.modo == "escenas":
         gen.pipe = None
         gc.collect()
-        mios = [f"{out}/{e['id']}.png" for e in reparto(esc["escenas"], a.parte, a.partes)]
+        mios = [f"{out}/{e['id']}.png" for e in reparto(lista, a.parte, a.partes)]
         profundidad([m for m in mios if os.path.exists(m)])
 
     json.dump({"modo": a.modo, "parte": a.parte, "dispositivo": gen.dev, "pasos": PASOS, "segundos": tiempos},

@@ -132,10 +132,16 @@ def main():
         n = max(1, fin_frame - total_frames)
         clip = f"{med}/clips/{e['id']}.mp4"
         img = f"{med}/imagenes/{e['id']}.png"
+        if not os.path.exists(img) and not os.path.exists(clip) and i > 0:
+            # si falta una imagen, se reutiliza la de la escena anterior con otro movimiento
+            prev = esc["escenas"][i - 1]["id"]
+            if os.path.exists(f"{med}/imagenes/{prev}.png"):
+                img = f"{med}/imagenes/{prev}.png"
+                e = dict(e, _prof=f"{med}/imagenes/{prev}_prof.png")
         if os.path.exists(clip):
             gen = frames_clip(clip, n); usados["clip"] += 1
         elif os.path.exists(img):
-            gen = frames_25d(img, f"{med}/imagenes/{e['id']}_prof.png", n, movimiento(i, e.get("plano")))
+            gen = frames_25d(img, e.get("_prof", f"{med}/imagenes/{e['id']}_prof.png"), n, movimiento(i, e.get("plano")))
             usados["2.5d"] += 1
         else:
             gen = (np.zeros((H, W, 3), np.uint8) for _ in range(n)); usados["sin_imagen"] += 1

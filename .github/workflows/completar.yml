@@ -1,0 +1,127 @@
+name: Completar vídeo (reutiliza una ejecución anterior)
+# Reaprovecha imágenes, fichas y voz de una ejecución anterior, genera solo lo que falte y monta el vídeo.
+# Se lanza cambiando pedidos/completar.json: {"pedido": "pedidos/x.json", "run_id": 123}
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pedidos/completar.json"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    outputs:
+      id: ${{ steps.c.outputs.id }}
+      pedido: ${{ steps.c.outputs.pedido }}
+      run_id: ${{ steps.c.outputs.run_id }}
+      faltan: ${{ steps.f.outputs.faltan }}
+      hay: ${{ steps.f.outputs.hay }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          python -c "
+          import json;c=json.load(open('pedidos/completar.json'));p=json.load(open(c['pedido']))
+          print('pedido='+c['pedido']);print('run_id='+str(c['run_id']));print('id='+p['id'])" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: "escenas-*"
+          merge-multiple: true
+          path: "trabajos/${{ steps.c.outputs.id }}/medios"
+          run-id: ${{ steps.c.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - id: f
+        run: python herramientas/faltan.py "trabajos/${{ steps.c.outputs.id }}"
+
+  generar:
+    needs: revisar
+    if: needs.revisar.outputs.hay == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { escena: "${{ fromJson(needs.revisar.outputs.faltan) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/acciones/preparar-ia
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: "fichas-*"
+          merge-multiple: true
+          path: "trabajos/${{ needs.revisar.outputs.id }}/medios"
+          run-id: ${{ needs.revisar.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Imagen de la escena que falta (con reintento)
+        env: { SOLO_ESCENAS: "${{ matrix.escena }}" }
+        run: |
+          T="trabajos/${{ needs.revisar.outputs.id }}"
+          bash herramientas/ejecutar.sh python pasos/imagenes.py escenas "$T" || \
+          bash herramientas/ejecutar.sh python pasos/imagenes.py escenas "$T"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extra-${{ matrix.escena }}
+          path: |
+            trabajos/${{ needs.revisar.outputs.id }}/medios/imagenes
+            trabajos/${{ needs.revisar.outputs.id }}/medios/tiempos_escenas_*.json
+
+  montaje:
+    needs: [revisar, generar]
+    if: always() && needs.revisar.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q numpy opencv-python-headless pillow
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art, run-id: "${{ needs.revisar.outputs.run_id }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { path: /tmp/art, pattern: "extra-*" }
+      - name: Reunir piezas
+        run: |
+          T="trabajos/${{ needs.revisar.outputs.id }}"
+          mkdir -p $T/medios
+          for d in /tmp/art/*/; do
+            if [ -d "$d/medios" ] || [ -f "$d/tiempos.json" ]; then cp -r "$d"/. "$T/"; else cp -r "$d"/. "$T/medios/"; fi
+          done
+          ls $T/medios/imagenes | wc -l
+      - name: Montaje
+        run: |
+          T="trabajos/${{ needs.revisar.outputs.id }}"
+          M=$(python -c "import json;print(json.load(open('${{ needs.revisar.outputs.pedido }}')).get('musica',''))")
+          bash herramientas/ejecutar.sh python pasos/montaje.py "$T" ${M:+--musica "$M"}
+      - name: Fotogramas de control
+        run: |
+          T="trabajos/${{ needs.revisar.outputs.id }}"
+          mkdir -p $T/control
+          for s in 2 8 14 20 26 32 38 44 50 56; do ffmpeg -v error -ss $s -i $T/salida/video.mp4 -frames:v 1 -vf scale=640:-2 -y $T/control/f$s.jpg || true; done
+          python - <<PY
+          import glob
+          from PIL import Image
+          fs=sorted(glob.glob("$T/control/f*.jpg"), key=lambda p:int(p.split('/f')[-1][:-4]))
+          ims=[Image.open(f) for f in fs]
+          if ims:
+              w,h=ims[0].size; c=Image.new('RGB',(w*2,h*((len(ims)+1)//2)))
+              for i,im in enumerate(ims): c.paste(im,((i%2)*w,(i//2)*h))
+              c.save("$T/control/mosaico.jpg",quality=80)
+          PY
+          rm -f $T/control/f*.jpg
+      - name: Informe y publicación
+        run: |
+          T="trabajos/${{ needs.revisar.outputs.id }}"
+          python pasos/informe.py "$T" "${{ github.run_id }}"
+          TAG="video-${{ needs.revisar.outputs.id }}-c${{ github.run_number }}"
+          FILES="$T/salida/video.mp4 $(ls $T/salida/corto_*.mp4 2>/dev/null) $T/salida/subs.ass"
+          TIT=$(python -c "import json;print(json.load(open('$T/escenas.json')).get('titulo') or '')")
+          gh release create "$TAG" $FILES --repo "${{ github.repository }}" --title "Prueba: $TIT (${{ needs.revisar.outputs.id }})" --notes-file "$T/informe.md"
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > "$T/enlace_release.txt"
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$T/informe.md" "$T/enlace_release.txt" "$T/tiempos.json" "$T/control" && git commit -qm "Vídeo listo: ${{ needs.revisar.outputs.id }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

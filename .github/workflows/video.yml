@@ -150,7 +150,7 @@ jobs:
 
   montaje:
     needs: [guion, escenas, kaggle, voz]
-    if: always() && needs.voz.result == 'success' && (needs.escenas.result == 'success' || needs.kaggle.result == 'success')
+    if: always() && needs.voz.result == 'success' && (needs.escenas.result != 'skipped' || needs.kaggle.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
