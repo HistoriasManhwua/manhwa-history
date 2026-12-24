@@ -1,0 +1,867 @@
+[
+ {
+  "texto": "El tiempo en Gul siempre ha corrido con una lentitud distinta,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, wide shot of Gul village square covered in light mist, ancient cobblestones, pine trees with wet needles, stone houses, gloomy morning sky, distant silhouette of young Alei standing alone",
+  "movimiento": "slow pan right across the village square, morning mist drifting gently between the trees",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "ajena por completo a los calendarios acelerados de la ciudad.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, young Alei standing by a rustic wooden signpost, charcoal wool coat, hands in pockets, exhaling faint breath vapor into the chilly air, contemplative gaze",
+  "movimiento": "slow push-in on Alei as white vapor slowly dissipates in the cold morning air",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Cuando regresé a los veintiún años, aprovechando el primer receso largo de la facultad,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_medio",
+  "visual": "manhwa style, young Alei carrying a worn travel bag over his shoulder, navy blue knit sweater under open coat, looking around the deserted bus stop, damp asphalt, pine grove in the background",
+  "movimiento": "tilt up from his leather boots on the wet gravel to his calm, reflective face",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "creí ingenuamente que el pueblo se habría encogido en mi memoria.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of young Alei, dark brown eyes scanning the landscape, subtle wry smirk of nostalgia, soft side-swept bangs stirred by the breeze",
+  "movimiento": "static shot, gentle wind softly ruffling his hair as his expression softens",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Sin embargo, todo conservaba las mismas proporciones austeras de mi infancia:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "sobre_hombro",
+  "visual": "manhwa style, over Alei's shoulder looking toward the village square, quiet low stone cottages with slate roofs, damp moss on wooden fences, quiet morning stillness",
+  "movimiento": "slow pan following Alei's perspective across the row of old houses",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "las fachadas de piedra clara, el vaho espeso suspendido sobre los tejados de pizarra",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, scenic vista of village roofs, rustic grey slate tiles, thick white mist hovering over chimney tops, pale sunlight trying to pierce the morning clouds",
+  "movimiento": "slow upward tilt showing the fog lingering above the chimneys",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "y ese olor penetrante a pino húmedo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up macro of vibrant green pine needles covered in glistening raindrops, blurred stone village background",
+  "movimiento": "a single crystal water droplet detaches and falls from the pine needle in slow motion",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "que se adhería a la ropa apenas bajabas las escalerillas del autobús.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei stepping away from the rural bus stop, collar turned up against the breeze, looking down the empty country lane bordered by pine woods",
+  "movimiento": "slow tracking shot as Alei begins walking along the wet roadside",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Habían pasado doce años desde aquella tarde junto al río,",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "manhwa style, nostalgic flashback, warm golden lighting, nine-year-old Alei and nine-year-old Karin sitting on smooth river rocks, Karin wearing a yellow sundress with a bright red hair ribbon, clear flowing river water",
+  "movimiento": "gentle glow filter with water shimmering softly in the golden childhood sunlight",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "y aunque la niñez parecía ya un territorio clausurado,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "manhwa style, childhood memory, close-up of nine-year-old Alei smiling softly, dark brown innocent eyes, soft black hair, river reflections dancing across his cheek",
+  "movimiento": "slow vignette fade as the childhood image blurs into memory mist",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "bastó poner un pie en la plaza para comprender",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up of Alei's leather boot stepping onto the worn village cobblestones, splashing a tiny puddle of rainwater",
+  "movimiento": "camera remains focused on the footstep as subtle ripples spread through the puddle",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "que ciertas ausencias nunca dejan de ocupar espacio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, young Alei standing in the square, pensive melancholic gaze, pale winter light sculpting his defined jawline, wind blowing his dark coat lapels",
+  "movimiento": "slow push-in on his deep brown eyes filled with unspoken nostalgia",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "La vi antes de que ella advirtiera mi llegada.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "sobre_hombro",
+  "visual": "manhwa style, over Alei's shoulder, framed between tree branches, focusing on a young woman standing across the cobblestone square by an old wooden kiosk",
+  "movimiento": "camera racks focus from Alei's coat shoulder to the delicate figure of Karin across the square",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Estaba de pie junto al quiosco viejo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, twenty-one-year-old Karin standing near the weathered wooden kiosk, long straight dark brown hair, serene expression, soft morning backlight",
+  "movimiento": "subtle pan right centering Karin against the rustic village backdrop",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "envuelta en un cárdigan de punto crema y una falda larga",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, medium full shot of Karin, soft cream knit cardigan over white blouse, pleated beige skirt, delicate hands tucked lightly together in front of her",
+  "movimiento": "gentle slow pedestal up from the hem of her skirt to her graceful posture",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "que el viento frío mecía con suavidad contra sus piernas.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, lower angle detail shot, hem of Karin's long beige skirt and boots swaying with the rustling cold breeze, autumn leaves fluttering past on the stone floor",
+  "movimiento": "leaves roll across the stones while fabric ripples fluidly in the wind",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Ya no llevaba aquella cinta roja de niña;",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up on the back of Karin's dark brown silky hair resting freely on her shoulders without any ribbon or clip, soft strands lifting in the air",
+  "movimiento": "wind blows several dark hair strands across the frame in graceful motion",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "su cabello oscuro caía ahora lacio y brillante sobre los homos,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, three-quarter view of Karin's head and shoulders, lustrous straight dark hair with neat blunt bangs, delicate porcelain complexion",
+  "movimiento": "subtle floating camera motion highlighting the glossy sheen of her hair",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "enmarcando unas facciones delicadas que habían madurado",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Karin's profile, elegant nose bridge, soft rosy lips, matured refined jawline, soft diffused natural daylight",
+  "movimiento": "slow tracking shot revolving slightly around her profile",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "sin perder la redondez limpia de sus nueve años.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Karin's face softening, her large expressive brown eyes framed by long eyelashes, holding the pure warmth of her childhood self",
+  "movimiento": "subtle push-in on her eyes as her eyelashes flutter gently",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Cuando giró el rostro hacia la calle empedrada, nuestros ojos se encontraron de golpe.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, dynamic two-shot across the square, Karin turns her head suddenly, meeting Alei's steady gaze, both frozen in unexpected recognition, cinematic lighting",
+  "movimiento": "camera swiftly pans from Karin's startled turn to Alei's widening eyes across the plaza",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "No hubo duda ni titubeo. Fue un reconocimiento instantáneo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Karin, surprise giving way to sudden intense warmth, eyes sparkling with heartfelt emotion, parted lips",
+  "movimiento": "slow push-in on Karin's brightening expression",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "un destello limpio y compartido que borró en un segundo toda la distancia acumulada.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei, gentle relief washing over his calm features, a soft breathless smile beginning on his lips",
+  "movimiento": "subtle push-in as his shoulders visibly relax and his smile forms",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "«Alei», dijo con esa voz suya, clara y templada,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Karin speaking, sweet melodic smile, eyes glistening, gentle wind brushing bangs across her forehead",
+  "movimiento": "her lips move gently pronouncing his name, followed by a tender exhale",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "que tantas veces había rescatado en silencio durante las noches de estudio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Alei watching her intently, deeply moved, eyes reflecting her image with quiet adoration, soft golden morning light",
+  "movimiento": "slow micro-zoom on Alei's eyes showing intense emotional depth",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Se acercó despacio, mirándome con una sonrisa tímida y los ojos muy abiertos.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Karin taking slow measured steps toward Alei on the cobblestones, holding her cardigan edges, shy bashful smile, looking up at him",
+  "movimiento": "tracking shot walking along with Karin as the distance between them diminishes",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "«Sigues caminando con las manos metidas en los bolsillos».",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Karin standing close, tilting her head with an affectionate teasing grin, eyes crinkling warmly",
+  "movimiento": "she tilts her head slightly to the side with an amused twinkle in her eyes",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "«Y tú sigues mirando de reojo hacia el suelo antes de saludar», respondí,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Alei looking down at her warmly, gentle genuine smile, calm affectionate gaze, soft morning sunlight lighting his dark hair",
+  "movimiento": "Alei chuckles softly, his expression turning effortlessly tender",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "incapaz de disimular la torpeza de mis dedos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up of Alei's hands pulling out of his dark wool coat pockets, fingers hesitating slightly, nervous tension",
+  "movimiento": "his hand pulls out of the pocket and pauses mid-air with subtle trembling fingers",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "al sacarlos del abrigo para estrechar los suyos.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up of Alei's long slender fingers gently clasping Karin's smaller, delicate hand in greeting, soft skin contact, blurred cobblestone background",
+  "movimiento": "their hands meet and wrap together in a brief, tender handshake",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Aquella tarde caminamos sin rumbo fijo por las orillas empedradas del pueblo,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, wide picturesque shot of Alei and Karin walking side by side down an empty cobblestone alleyway in Gul, golden late afternoon light, rustic stone walls",
+  "movimiento": "slow tracking shot following them from behind as they stroll together",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "dejando que el crujido rítmico de las hojas secas bajo nuestras botas",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, low-angle shot of their boots stepping in sync over golden-brown dry leaves scattered across the ancient stone path",
+  "movimiento": "slow motion step crunching crisp brown autumn leaves beneath their soles",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "llenara los silencios cómodos que surgían entre los dos.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei and Karin walking side by side, serene expressions, no awkwardness, soft warm glow of the approaching sunset washing over them",
+  "movimiento": "slow dolly forward keeping pace with their tranquil walk",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "En un lugar de menos de quinientos habitantes, la coincidencia de dos jóvenes",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "sobre_hombro",
+  "visual": "manhwa style, view from an old cottage window, blurred curtains in foreground, watching the two young figures strolling through the quiet square",
+  "movimiento": "slow pan from behind the window frame focusing outward onto the square",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "que alguna vez compartieron secretos de infancia no tardó en despertar miradas curiosas.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Karin smiling shyly noticing distant townspeople looking, Alei beside her with a protective calm posture, old grocery storefront behind them",
+  "movimiento": "Karin looks to the side with an amused grin and glances back at Alei",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Nos sentamos en la misma banca de madera gastada frente a la fuente seca,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei and Karin sitting side by side on a rustic weathered wooden bench, dry stone fountain in background, warm orange sunset hues",
+  "movimiento": "slow crane down settling on the two sitting closely together",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "compartiendo un helado de vainilla que compramos en la única tienda abierta.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up of a paper cup with vanilla ice cream and two small wooden spoons, Karin's delicate hand holding the cup between them",
+  "movimiento": "spoon dips into the creamy vanilla ice cream, steam of breath visible in the chilled air",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "El dulzor frío en los labios contrastaba con el aire cortante del atardecer.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Karin tasting the ice cream, rosy cheeks flushed from the chilly air, joyful spontaneous smile, sunset light catching her amber-brown eyes",
+  "movimiento": "she closes her eyes briefly in delight and exhales a faint puff of vapor",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "En un momento imprevisto, al alcanzar la servilleta de papel,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, both reaching forward simultaneously across the wooden bench toward a paper napkin resting between them",
+  "movimiento": "both hands move forward in uncoordinated synchronization",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "su mano rozó la mía. Fue apenas un roce fugaz,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "manhwa style, extreme close-up of Karin's slender fingertips brushing against the back of Alei's hand on the wooden slats, warm sunset glinting on their skin",
+  "movimiento": "gentle skin-to-skin graze, fingers pausing in sudden stillness",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "pero sentí el calor exacto de su piel atravesando el frío",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei's face, startled breath, dilated pupils, heart skipping a beat, orange sunset radiance lighting his profile",
+  "movimiento": "slow push-in on his eyes widening slightly as he holds his breath",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "como una chispa que enciende una lumbre dormida.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, both looking at each other in frozen silence on the bench, Karin blushing with a gentle flutter of lashes, warm embers of evening light surrounding them",
+  "movimiento": "subtle floating camera with soft lens flare crossing between their faces",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "Durante las dos semanas siguientes, la rutina del pueblo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei walking through the village at dusk, hands in pockets, looking toward the hilltops with a renewed sense of purpose",
+  "movimiento": "slow pan across the tranquil village road as twilight sets in",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "se transformó en una excusa permanente para coincidir.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Karin waiting by a stone archway, turning around happily as Alei approaches, mutual bright smiles in the twilight",
+  "movimiento": "dolly in as Karin waves her hand warmly to welcome him",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Salíamos a pasear al caer la tarde,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, silhouette shot of Alei and Karin walking alongside a stone wall, deep twilight sky painted in rich indigo and violet",
+  "movimiento": "slow tracking shot following their calm silhouettes against the colorful dusk horizon",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "justo cuando el humo denso de las chimeneas",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, village rooftops at dusk, plumes of white woodsmoke rising steadily from brick chimneys into the quiet evening air",
+  "movimiento": "smoke drifts upward in slow curls across the darkening sky",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "empezaba a teñir el cielo de un azul plomizo",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, majestic gradient sky transitioning from deep dusky amber to cold lead-blue, pine forest silhouette along the mountain ridge",
+  "movimiento": "slow upward pan into the deep evening clouds",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "y las farolas parpadeaban con una luz mortecina.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, an old wrought-iron streetlamp turns on with a warm orange hum above Alei and Karin, casting soft golden pools of light on the damp pavement",
+  "movimiento": "the streetlamp flickers once and settles into a steady, cozy amber glow",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Karin me hablaba de sus estudios, de sus dudas sobre el porvenir",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Karin speaking while walking, thoughtful melancholic look, looking down at her boots, amber streetlamp light kissing her hair",
+  "movimiento": "camera tracks alongside her face as she speaks with thoughtful sincerity",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "y de la extraña pesadez que a veces le producía imaginar la vida adulta.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Karin's vulnerable expression, delicate brows furrowed slightly with uncertainty, soft evening breeze in her dark hair",
+  "movimiento": "slow push-in as she sighs softly, looking up into the night sky",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Yo la escuchaba con la misma devoción contenida de antaño,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Alei listening attentively, eyes fixed on her with absolute devotion, gentle and patient expression, streetlamp reflection in his pupils",
+  "movimiento": "subtle nod of his head, eyes softening with unconditional care",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "midiendo cada una de mis palabras para no quebrar la frágil belleza",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "sobre_hombro",
+  "visual": "manhwa style, over Alei's shoulder looking at Karin's face illuminated by the lamplight, quiet magical intimacy of the village night",
+  "movimiento": "slow push-in maintaining focus on Karin's gentle demeanor",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "de ese reencuentro que parecía un regalo inesperado.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei and Karin standing close under the streetlamp, peaceful smiles, quiet night street empty of cars, falling leaves around them",
+  "movimiento": "slow circular pan around the two standing in the warm circle of light",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Los viejos amigos de la escuela que aún frecuentaban la plaza",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "manhwa style, village bakery corner at night, warm yellow light spilling from windows onto the street, young locals gathered by the entrance",
+  "movimiento": "slow tracking shot toward the glowing bakery entrance",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "no tardaron en notar lo que estaba ocurriendo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei waiting outside the bakery with a paper bag of warm bread, village acquaintances smiling and whispering knowingly in the background",
+  "movimiento": "subtle rack focus from the amused town friends to Alei's oblivious expression",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Una noche, mientras esperaba el pan caliente en la esquina de la panadería,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei holding the steaming brown paper bag of bread, steam curling upward, warm yellow bakery glow illuminating his side profile",
+  "movimiento": "slow push-in on Alei holding the warm bag against his chest",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "Leo me detuvo con una palmada franca en la espalda.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, a friendly hand pats Alei's shoulder firmly from behind, Alei turning around in slight surprise, bakery doorway lights",
+  "movimiento": "Alei's shoulder jolts lightly from the slap as he turns to look",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "«No te hagas el distraído, Alei. Karin no mira a nadie más de esa forma.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei listening, surprise flashing across his dark eyes, warm amber reflections on his cheeks",
+  "movimiento": "slow push-in on his widening, astonished eyes",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Cada vez que entras a un sitio,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, mental flashback, Karin inside a warm tea shop looking up quickly toward the doorway with eager, sparkling eyes",
+  "movimiento": "Karin turns her head instantly toward the door with an expectant, radiant smile",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "sus ojos te buscan antes de responderle a cualquiera».",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, memory vignette, close-up of Karin's glowing eyes locking onto the camera with total adoration and unmistakable affection",
+  "movimiento": "slow push-in on Karin's loving, unguarded gaze",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "Sus palabras terminaron de desarmar las pocas defensas que me quedaban,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, present moment, Alei alone on the street corner, stunned revelation dawning on his face, eyes shining with quiet joy",
+  "movimiento": "camera slowly zooms into Alei's face as his breath catches in his throat",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "confirmando lo que yo mismo leía en el brillo insistente de su mirada",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "primer_plano",
+  "visual": "manhwa style, memory visual, Karin sitting across a wooden table, chin resting on her palm, looking at him with immense fondness and sparkling eyes",
+  "movimiento": "soft golden dust particles float across the warm scene as Karin smiles warmly",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "cada vez que nuestras tazas chocaban sobre la mesa de madera.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "detalle",
+  "visual": "manhwa style, close-up of two ceramic coffee mugs gently clinking together above a rustic wooden table, swirling hot steam",
+  "movimiento": "the mugs tap gently, tiny ripples forming on the coffee surface",
+  "importancia": 1,
+  "capitulo": 2
+ },
+ {
+  "texto": "No era un capricho de juventud ni el consuelo fácil de la nostalgia.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei walking alone through the night village under star-filled clear sky, firm resolute posture, looking ahead with calm certainty",
+  "movimiento": "tracking shot walking backwards ahead of Alei as he advances confidently",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Era la certeza, madura y serena, de que mis sentimientos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei, serene and steadfast expression, pure sincerity in his brown eyes, moonlight reflecting off his black hair",
+  "movimiento": "slow push-in on his steady, resolute gaze",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "habían resistido los años y el silencio sin marchitarse jamás.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "manhwa style, Alei looking up at the night sky filled with stars over Gul, profound emotional clarity on his face, soft confident smile",
+  "movimiento": "tilt up from his face toward the vast expanse of twinkling stars above",
+  "importancia": 3,
+  "capitulo": 2
+ },
+ {
+  "texto": "Sentí que había llegado la hora de dar el paso definitivo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "manhwa style, Alei in his room by the window at night, holding a handwritten letter, moonlight washing over his hands, determined posture",
+  "movimiento": "slow push-in as Alei folds the paper with steady, purposeful hands",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "Comencé a preparar en secreto la tarde en que le abriría mi corazón:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei looking out into the night, heartfelt anticipation shining in his eyes, soft desk lamp light on his profile",
+  "movimiento": "subtle push-in catching the spark of hope in his eyes",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "la llevaría de nuevo hacia los álamos del río,",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "manhwa style, imagined afternoon scene, golden sunlight filtering through towering green poplar trees by the clear river bank",
+  "movimiento": "slow crane shot descending through the golden poplar leaves toward the river",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "en el rincón exacto donde comenzó nuestra historia,",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "manhwa style, the quiet mossy stones by the riverbank where they met as children, crystal shallow water rippling over pebbles in the afternoon sun",
+  "movimiento": "camera pans smoothly across the sun-drenched river stones and sparkling water",
+  "importancia": 2,
+  "capitulo": 2
+ },
+ {
+  "texto": "para pedirle que construyéramos juntos un destino común.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "manhwa style, close-up of Alei gazing toward the river with unconditional hope, golden sunlight bathing his face, serene and luminous expression",
+  "movimiento": "slow push-in as his eyes glow with profound hope and love, fading to a warm golden light",
+  "importancia": 3,
+  "capitulo": 2
+ }
+]

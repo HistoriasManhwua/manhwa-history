@@ -1,0 +1,909 @@
+[
+ {
+  "texto": "Gul nunca fue un lugar ruidoso. En los inviernos largos,",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "small rural village square, mist rolling down from green hills, wooden houses with dark roof tiles, damp pine tree forest, quiet atmosphere, soft morning light",
+  "movimiento": "slow pan across the misty quiet village square, fog moving gently between houses",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "el silencio bajaba de los cerros envuelto en una niebla espesa",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "dense grey fog clinging to old stone walls, mossy wooden fences, silent empty street, overcast winter sky, rural mountain scenery",
+  "movimiento": "slow camera tilt up from wet stone pavement to misty hilltops",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "que se pegaba a las fachadas de madera y a los tejados de teja oscura.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "close-up of water droplets dripping from dark roof tiles, weathered wooden facade, green moss growing between stones, soft diffused daylight",
+  "movimiento": "slow zoom in on a falling water drop dripping from roof tiles",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Cuando la lluvia cesaba, el aire olía a pino húmedo, a tierra removida",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino, 9 years old child, short black hair, plain white t-shirt, beige shorts, standing in a forest trail, breathing fresh morning air, tall pine trees, wet soil",
+  "movimiento": "alei takes a deep quiet breath, camera slightly pushes in on his calm profile",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "y a ese musgo antiguo que crecía",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "macro shot of ancient vibrant green moss growing over grey river stones, morning dew drops glistening on leaves",
+  "movimiento": "slow track along the mossy stone surface with soft rack focus",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "en las hendiduras de los muros de piedra.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "old stone wall with deep cracks filled with wild moss and tiny wildflowers, soft daylight",
+  "movimiento": "slow horizontal pan along the old stone wall cracks",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "En un pueblo de menos de quinientos habitantes,",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "panoramic wide view of Gul village, scattered low houses with chimney smoke, surrounded by pine hills, calm isolated rural atmosphere",
+  "movimiento": "wide pull-back revealing the small isolated village surrounded by nature",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "el tiempo no parecía transcurrir; simplemente se acumulaba en los rincones.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "old empty wooden bench in the corner of village square, fallen autumn leaves scattered around, peaceful still atmosphere, dim sunlight",
+  "movimiento": "slow push-in towards the empty weathered wooden bench",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Tenía nueve años cuando aprendí a escuchar el ritmo de ese lugar.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino, 9 years old, dark brown eyes looking quietly at the horizon, gentle thoughtful face, soft wind rustling his black hair",
+  "movimiento": "alei blinks slowly, wind gently moving his hair, subtle camera push-in",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Pasaba las tardes vagando solo por los senderos",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1boy, alei@nino, small figure walking alone on a dirt path along the valley, tall poplar trees, golden late afternoon light",
+  "movimiento": "alei walks away along the path, camera tracking behind him slowly",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "que bordeaban el valle, con las manos metidas en los bolsillos",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino, walking slowly, hands stuffed in beige shorts pockets, quiet expression, forest path background",
+  "movimiento": "alei side-profile walking shot, smooth horizontal tracking move",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "de un pantalón desgastado y las zapatillas sucias de barro.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "low angle focus on worn canvas sneakers walking over muddy forest trail, stepping over small wet twigs",
+  "movimiento": "feet walking step-by-step through muddy path in slow motion",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Para mí, el mundo terminaba donde el bosque de álamos",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "dense grove of poplar trees with yellow autumn foliage meets the edge of a clear river, golden sunlight filtering through trees",
+  "movimiento": "slow pan across the towering poplar tree canopy down to the river",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "se encontraba con la orilla del río.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino, standing at the riverbank under poplar trees, looking down at the rushing clear river water",
+  "movimiento": "alei stops walking and looks towards the riverbank",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Allí el agua corría limpia y rápida,",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "crystal clear shallow river water flowing quickly over smooth stones, sunlight sparkling on water ripples",
+  "movimiento": "fast flowing water movement with shimmering sun reflections",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "arrastrando hojas secas y puliendo las piedras del fondo.",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of floating yellow leaves drifting downstream over submerged rounded river pebbles",
+  "movimiento": "camera tracks a yellow leaf drifting smoothly in the clear water flow",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Fue un martes de octubre cuando la vi por primera vez.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino, sudden surprised calm gaze, wide brown eyes looking ahead with subtle wonder, soft golden sunlight on his face",
+  "movimiento": "alei stops moving, his eyes widening slightly as he gazes forward",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "Estaba sentada sobre una roca grande, con las piernas cruzadas",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1girl, karin@nino, 9 years old child, yellow sundress, long straight brown hair with red ribbon, sitting gracefully on a large grey river rock",
+  "movimiento": "wide camera view centered on karin sitting quietly on the rock",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "y los pies descalzos sumergidos casi hasta los tobillos en la corriente helada.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino, bare feet dipped into the clear rushing river water, yellow dress hem pulled up slightly, sitting on rock",
+  "movimiento": "karin gently swings her feet in the water, splashing tiny ripples",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "El roce del agua fría en su piel parecía no molestarle en absoluto.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of pale child feet immersed in crystal water, water flowing past ankle height, smooth river pebbles visible underneath",
+  "movimiento": "water current swirling around small ankles smoothly",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Llevaba un vestido amarillo sencillo y una cinta de tela roja",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino, wearing yellow sundress, cute small smile, sitting under poplar trees",
+  "movimiento": "karin sits relaxed, breeze fluttering her yellow dress softly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "atada en el cabello largo y castaño, de un tono avellana",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of vibrant red ribbon tied in glossy long dark brown hair, sun flare catching hazel highlights",
+  "movimiento": "soft wind sways hair strands and red ribbon gently",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "que capturaba los pocos rayos de sol que atravesaban las copas de los árboles.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino, backlighted by warm golden afternoon sun rays filtering through poplar leaves, soft magical glow",
+  "movimiento": "sun light rays shift slightly through swaying leaves overhead",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Al oír mis pasos sobre las ramas secas, no se asustó.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "view from behind alei@nino looking towards karin@nino sitting on the river stone, tree branches on ground",
+  "movimiento": "karin pauses her foot splashes, hearing steps from behind",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Se giró despacio y me miró con unos ojos marrones,",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino, turning her head slowly, large expressive dark brown eyes, cute gentle face, long hair with red ribbon",
+  "movimiento": "karin slowly turns her head, eyes meeting camera directly with curiosity",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "grandes y atentos, como si hubiera estado esperándome todo el día.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino, warm curious expression, slight friendly smile forming on her lips, bright eyes, golden afternoon lighting",
+  "movimiento": "karin's smile broadens slightly, soft slow zoom in on her eyes",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Está fría», dijo, sin mediar otro saludo.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino, speaking naturally, pointing down at the river water, charming friendly demeanor",
+  "movimiento": "karin moves her mouth speaking, tilting her head slightly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Pero si te quedas quieto un minuto, deja de doler».",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino, laughing softly, sparkling brown eyes, bright cheerful face under golden tree canopy",
+  "movimiento": "karin giggles playfully, eyes crinkling happily",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Me acerqué despacio, sintiendo la humedad del pasto traspasar la lona de mis zapatillas.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1boy, alei@nino walking closer through green grass towards 1girl, karin@nino sitting on the river rock",
+  "movimiento": "alei approaches slowly step by step, karin watches him walk",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Me quité el calzado y me senté a su lado sobre la piedra.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino sitting down next to 1girl, karin@nino on the wide mossy boulder, bare feet ready near water edge",
+  "movimiento": "alei sits down beside her, both children side by side on the rock",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Cuando metí los pies en el agua,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "alei@nino's pale feet dipping into cold rushing river water, water splashing white foam around toes",
+  "movimiento": "feet entering water, ripples expanding quickly outward",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "la corriente me sacudió las piernas con una punzada helada,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino, sudden flinch, stoic face trying not to react to freezing cold water, suppressed emotion",
+  "movimiento": "alei tightens his lips, freezing slightly from cold shock then relaxing",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "pero no dije nada. No quería parecer débil",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "over alei@nino shoulder, karin@nino looking at him sideways with amused side smile",
+  "movimiento": "karin glances at alei playfully, alei stares straight ahead firmly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "ante una desconocida que me miraba con tanta curiosidad.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino, side glance, curious amused eyes, soft grin, sunlight catching her red ribbon",
+  "movimiento": "karin turns her face slightly towards him, smiling playfully",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Me llamo Karin», añadió ella, doblando apenas las rodillas",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino bending her knees slightly, turning full torso towards alei with open warmth",
+  "movimiento": "karin bends knees and speaks warmly, gesturing with her hand",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "para hacer saltar diminutas gotas sobre la superficie del río.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "water drops splashing into golden sunlight as child feet kick river surface softly",
+  "movimiento": "water droplets flying up in slow motion, backlit by golden light",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Alei», respondí. Esa tarde no hablamos de nada importante.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino and 1girl, karin@nino sitting together on river rock, autumn river scenery background, peaceful atmosphere",
+  "movimiento": "alei speaks introducing himself, karin nods happily",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Buscamos piedras planas para hacerlas rebotar sobre el agua",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1boy alei@nino and 1girl karin@nino throwing smooth flat stones across river surface, golden hour light",
+  "movimiento": "alei throws flat stone skipping across water surface three times",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "y nos contamos pequeños secretos infantiles: qué profesor nos caía peor",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy alei@nino and 1girl karin@nino sitting close on grass near riverbank, whispering and smiling together",
+  "movimiento": "karin whispers leaning in close, alei listens attentively",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "en la pequeña escuela del pueblo, qué rincón del bosque",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino animated expression, talking enthusiastically, red ribbon fluttering softly",
+  "movimiento": "karin gestures with her hands while telling a story excitedly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "nos daba miedo cuando empezaba a anochecer.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "shadows lengthening in forest at dusk, two children silhouettes sitting by glowing golden river edge",
+  "movimiento": "sun sets lower, twilight colors spreading across water",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Karin tenía una risa fácil y limpia que rompía la monotonía",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino laughing pure joyful smile, head tilted back slightly, hazel hair shining",
+  "movimiento": "karin laughs openly, pure childlike happiness, camera slow zoom in",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "del agua al chocar contra las rocas.",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "water breaking into sparkling white foam against river stones, golden sun glints",
+  "movimiento": "water crashing softly against river rock in slow motion",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "En sus gestos había una espontaneidad que a mí me faltaba;",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino splashing water playfully with open arms, spontaneous energetic posture",
+  "movimiento": "karin raises her arms carefree in the air",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "yo medía cada palabra antes de decirla,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino calm thoughtful gaze, slight quiet grin, observing karin with deep sensitivity",
+  "movimiento": "alei smiles softly and quietly while watching her",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "mientras que ella dejaba salir todo lo que pensaba sin filtros ni temores.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino looking up at sky talking happily, bright expressive face",
+  "movimiento": "karin looks up to sky pointing at clouds smoothly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Durante semanas, la orilla del río se convirtió en nuestro refugio.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1boy alei@nino and 1girl karin@nino sitting together on riverbank, peaceful foliage surrounding them",
+  "movimiento": "slow panning shot of the river sanctuary with both kids in frame",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Nos encontrábamos allí al salir de clases,",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy alei@nino carrying school bag running towards 1girl karin@nino waving at him near river edge",
+  "movimiento": "alei walks towards her carrying bag, karin waves her arm happily",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "cuando el sol empezaba a caer y la luz dorada",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "sunset golden hour light over Gul river, orange and yellow reflections on calm water ripples",
+  "movimiento": "golden sunset light shifting over autumn trees",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "de la tarde filtraba entre los álamos.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "golden light rays beam through poplar tree trunks onto alei@nino and karin@nino sitting together",
+  "movimiento": "light rays shift slowly through tree leaves",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Yo aprendí a distinguir el tono de su voz a lo lejos",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino listening attentively, turning head towards distant sound with gentle smile",
+  "movimiento": "alei turns head listening softly, subtle push-in on his face",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "y la forma en que la cinta roja de su peinado",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "vibrant red ribbon tied in dark brown ponytail glowing brightly against dark green forest background",
+  "movimiento": "red ribbon moves gently in wind breeze",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "destacaba sobre el verde sombrío del paisaje.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1girl, karin@nino with bright red ribbon running along dark green riverbank path, vivid color contrast",
+  "movimiento": "karin walks lightheartedly along river path",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "En su compañía, el silencio de Gul ya no se sentía pesado, sino cálido.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy alei@nino and 1girl karin@nino sitting shoulder to shoulder watching river, cozy warm light",
+  "movimiento": "both children sit quietly, peaceful warm atmosphere",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Por primera vez en mi vida, no me preocupaba por agradar a nadie más;",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino serene relieved face, inner peace, soft sunlight on dark brown eyes",
+  "movimiento": "alei exhales gently, looking peaceful and free",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "bastaba con estar ahí, viendo cómo el agua nos entumecía los pies",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "1boy alei@nino and 1girl karin@nino feet side by side in cold river water, relaxed joyful presence",
+  "movimiento": "feet wiggling slightly in river water stream",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "mientras hablábamos del futuro como si fuera un territorio infinito y amigable.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "wide cinematic view of two children on rock looking out toward endless mountain horizon bathed in sunset",
+  "movimiento": "slow pull back into majestic sunset scenery",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "Sin embargo, la infancia en un pueblo pequeño suele cambiar de rumbo sin aviso.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "late autumn atmosphere in Gul plaza, fallen brown leaves blowing across cobblestone path, overcast moody sky",
+  "movimiento": "wind blows dry fallen leaves across grey cobblestone path",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "A finales de ese mismo otoño, la familia de Karin",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "old wooden bench under bare trees, chilly autumn air, gloomy lighting",
+  "movimiento": "slow tilt down to empty bench in foggy weather",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "tuvo que marcharse temporalmente a la ciudad por motivos de trabajo de su padre.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "misty road leading out of Gul village towards mountains, dark grey autumn sky",
+  "movimiento": "camera tracks slowly along empty dirt road out of town",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Me lo dijo una tarde gris, sentada en la plaza principal de Gul,",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "1boy alei@nino and 1girl karin@nino sitting on weathered wooden bench in grey plaza, rain mist in air",
+  "movimiento": "karin sitting quietly on bench looking somber, alei next to her",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "donde las bancas de madera gastada aún conservaban la humedad de la llovizna.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "raindrops on old wooden bench surface, karin@nino yellow dress hem damp from llovizna",
+  "movimiento": "focus shifts from raindrops on wood to karin's hands",
+  "importancia": 1,
+  "capitulo": 1
+ },
+ {
+  "texto": "Tenía las manos escondidas en el abrigo y la mirada fija en el suelo.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino sad downcast expression, looking down at wet ground, hair slightly covering cheeks",
+  "movimiento": "karin keeps head down, eyelids trembling slightly",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Nos vamos la semana que viene», murmuró, sin levantar la vista.",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino lips moving softly speaking sad sentence, tear glistening in brown eye",
+  "movimiento": "karin speaks softly, a single quiet tear forming",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "«Pero voy a volver, Alei. Mi papá dice que solo será por un tiempo».",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@nino looking up slowly at alei with hopeful nostalgic eyes, delicate sad smile",
+  "movimiento": "karin raises head slowly to look into alei's eyes",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "No supe qué decir. A los nueve años,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino pale speechless expression, dark brown eyes reflecting sadness, speechless silence",
+  "movimiento": "alei remains frozen, looking at karin in silent shock",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "la noción del tiempo es confusa; un par de meses suenan a eternidad.",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "two small kids sitting silent on wooden bench under vast grey autumn sky in empty village plaza",
+  "movimiento": "slow pull back showing their isolation on the bench",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "No le pedí que se quedara ni le hice promesas solemnes.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino suppressing emotions, looking down stoically, hands hidden",
+  "movimiento": "alei lowers his head quietly, swallowing his feelings",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Solo asentí en silencio, guardando las manos en mis bolsillos",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino nodding head slowly once, honest restrained grief on young face",
+  "movimiento": "alei gives a small slow nod",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "para que no notara el temblor involuntario de mis dedos.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "close-up of alei@nino hands trembling inside his jacket pockets, clenched fists",
+  "movimiento": "hands inside pockets trembling tightly",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "El día que el vehículo de su familia arrancó junto a la parada de autobús,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_general",
+  "visual": "1boy alei@nino standing alone at rural bus stop under overcast sky as dark car pulls away on wet road",
+  "movimiento": "car starts driving away slowly on wet asphalt",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "me quedé de pie al borde de la carretera.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino standing still at country roadside, cold autumn wind blowing his dark hair",
+  "movimiento": "alei stands completely still watching car depart, wind blowing hair",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "La vi saludar desde la ventanilla trasera",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@nino small hand waving from rear car window, sad smile through glass",
+  "movimiento": "karin waves hand small from car window moving away",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "hasta que el coche se perdió tras la primera curva del cerro.",
+  "personajes": [],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_general",
+  "visual": "car disappearing around misty mountain curve on country road, leaving empty quiet road behind",
+  "movimiento": "car turns corner and disappears into mist",
+  "importancia": 2,
+  "capitulo": 1
+ },
+ {
+  "texto": "Lo único que me quedó de aquel día fue el recuerdo de su mirada",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@nino face, solemn melancholy brown eyes looking into distance, misty background",
+  "movimiento": "alei blinks slowly, camera pushes in close to eyes",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "y el brillo vivo de esa cinta roja entre su pelo castaño,",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "flashback vision of red ribbon glowing brightly in long hazel hair under golden sunlight",
+  "movimiento": "soft dreamlike glow effect around red ribbon moving in breeze",
+  "importancia": 3,
+  "capitulo": 1
+ },
+ {
+  "texto": "una marca pequeña que se quedó grabada en mi memoria para no borrarse jamás.",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@nino standing alone under pine trees at rural road, peaceful accepted sadness, soft rain starting",
+  "movimiento": "slow camera zoom out showing lonely boy surrounded by quiet misty landscape",
+  "importancia": 3,
+  "capitulo": 1
+ }
+]
