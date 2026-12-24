@@ -106,9 +106,12 @@ def bloques(escenas, max_chars=2400):
 def alinear(audio_path, palabras):
     """Devuelve (inicio, fin) de cada palabra conocida usando faster-whisper."""
     from faster_whisper import WhisperModel
-    modelo = WhisperModel(os.environ.get("WHISPER_MODELO", "small"), device="cpu", compute_type="int8")
+    modelo = WhisperModel(os.environ.get("WHISPER_MODELO", "medium"), device="cpu", compute_type="int8")
     segs, _ = modelo.transcribe(audio_path, language="es", word_timestamps=True, beam_size=5,
-                                initial_prompt=" ".join(palabras[:60]))
+                                vad_filter=False, condition_on_previous_text=False)
+    segs = list(segs)
+    global TRANSCRIPCION
+    TRANSCRIPCION = " ".join(s_.text.strip() for s_ in segs)
     oidas = [(w.start, w.end, norm(w.word)) for s in segs for w in s.words]
     oidas = [o for o in oidas if o[2]]
     a = [norm(p) for p in palabras]
@@ -119,8 +122,8 @@ def alinear(audio_path, palabras):
     for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
         for k in range(blk.size):
             t[blk.a + k] = (oidas[blk.b + k][0], oidas[blk.b + k][1])
-            if PRIMERA_CASADA is None or blk.a + k < PRIMERA_CASADA[0]:
-                PRIMERA_CASADA = (blk.a + k, oidas[blk.b + k][0])
+        if blk.size >= 3 and PRIMERA_CASADA is None:
+            PRIMERA_CASADA = (blk.a, oidas[blk.b][0])
     # interpola huecos
     dur = sf.info(audio_path).duration
     i = 0
@@ -154,28 +157,36 @@ def via_gemini(escenas, adir, registro):
     tiempos_pal = []
     aciertos = []
     for bi, bl in enumerate(bloques(escenas)):
-        texto = " ".join(e["texto"] for e in bl)
-        pcm = gemini_tts(texto, registro)
-        idx = np.where(np.abs(pcm) > 0.01)[0]
-        if len(idx):
-            pcm = pcm[max(0, idx[0] - 1200): idx[-1] + 4800]
-        bp = f"{adir}/bloque_{bi:03d}.wav"
-        sf.write(bp, pcm, SR)
-        mis = [w for e in bl for tx in trozos[e["id"]] for w in tx.split()]
-        t, ac = alinear(bp, mis)
-        # Si el modelo leyó en voz alta algo antes del texto (por ejemplo las instrucciones de estilo),
-        # se recorta: el audio empieza justo antes de la primera palabra del guion.
-        k0, tk = PRIMERA_CASADA if PRIMERA_CASADA else (0, t[0][0])
-        inicio = max(0.0, tk - 0.25 - 0.38 * k0) if k0 <= 6 else 0.0
-        if inicio > 0.8:
-            print(f"bloque {bi}: recorto {inicio:.1f}s iniciales que no son del guion", flush=True)
-            registro["recortes_inicio_s"] = registro.get("recortes_inicio_s", 0) + round(inicio, 1)
-            pcm = pcm[int(inicio * SR):]
+        for intento_bloque in range(3):
+            texto = " ".join(e["texto"] for e in bl)
+            pcm = gemini_tts(texto, registro)
+            idx = np.where(np.abs(pcm) > 0.01)[0]
+            if len(idx):
+                pcm = pcm[max(0, idx[0] - 1200): idx[-1] + 4800]
+            bp = f"{adir}/bloque_{bi:03d}.wav"
             sf.write(bp, pcm, SR)
-            t, ac = alinear(bp, mis)  # se vuelve a alinear sobre el audio ya recortado
-        fin = t[-1][1] + 0.6
-        if len(pcm) / SR - fin > 1.0:
-            pcm = pcm[:int(fin * SR)]
+            mis = [w for e in bl for tx in trozos[e["id"]] for w in tx.split()]
+            t, ac = alinear(bp, mis)
+            # Si el modelo leyó en voz alta algo antes del texto (por ejemplo las instrucciones de estilo),
+            # se recorta: el audio empieza justo antes de la primera palabra del guion.
+            k0, tk = PRIMERA_CASADA if PRIMERA_CASADA else (0, t[0][0])
+            registro.setdefault("transcripciones", []).append(TRANSCRIPCION[:400])
+            inicio = max(0.0, tk - 0.25 - 0.38 * k0) if k0 <= 3 else 0.0
+            if inicio > 0.8:
+                print(f"bloque {bi}: recorto {inicio:.1f}s iniciales que no son del guion", flush=True)
+                registro["recortes_inicio_s"] = registro.get("recortes_inicio_s", 0) + round(inicio, 1)
+                pcm = pcm[int(inicio * SR):]
+                sf.write(bp, pcm, SR)
+                t, ac = alinear(bp, mis)  # se vuelve a alinear sobre el audio ya recortado
+            fin = t[-1][1] + 0.6
+            if len(pcm) / SR - fin > 1.0:
+                pcm = pcm[:int(fin * SR)]
+            if ac >= 0.85:
+                break
+            print(f"bloque {bi}: alineación baja ({ac:.0%}), pido otra lectura", flush=True)
+            registro["relecturas"] = registro.get("relecturas", 0) + 1
+        if ac < 0.7:
+            raise RuntimeError(f"alineación insuficiente en el bloque {bi}: {ac:.0%}")
         aciertos.append(ac)
         tiempos_pal += [(s + offset, f + offset) for s, f in t]
         pausa = np.zeros(int(0.6 * SR), np.float32)
