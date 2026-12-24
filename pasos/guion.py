@@ -113,6 +113,8 @@ Divide el texto en ESCENAS visuales consecutivas para un vídeo estilo manhwa/an
 - Varía los planos como una serie de anime: primer plano de cara con emoción, plano medio, plano general del lugar,
   detalle (manos, objetos, un teléfono, una carta), plano por encima del hombro.
 - Un mismo personaje con el mismo aspecto en todo el capítulo salvo que el texto diga lo contrario.
+- Si el texto habla de la infancia («de niños», «cuando éramos niños», recuerdos de Gul a los nueve años...), TODOS los
+  personajes de esa escena van con su aspecto @nino, nunca un adulto o joven al lado de un niño.
 Devuelve:
 {{"escenas": [
  {{"texto": "...",

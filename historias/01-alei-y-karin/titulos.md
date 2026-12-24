@@ -5,3 +5,5 @@
 3. Me aparté para que mi primo fuera feliz con ella… y años después ella comprendió a quién había perdido
 
 Título de trabajo de Adrian: «Desde el principio conocerte fue un error». Título interno: «La persona que nunca pude olvidar».
+
+Elegidos por Adrian (24/12/2026): el 1 o el 2.
