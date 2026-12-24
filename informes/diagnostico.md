@@ -1,4 +1,4 @@
-# Diagnóstico 2026-12-24 00:25 UTC
+# Diagnóstico 2026-12-24 00:33 UTC
 ## Modelos Gemini (generateContent)
 ```
 gemini-2.5-flash-preview-tts
@@ -56,6 +56,41 @@ antigravity-preview-latest
 deep-research-max-preview-04-2026
 deep-research-preview-04-2026
 ```
+## Sonda modelos Gemini (plan gratuito)
+```
+texto gemini-3.1-pro-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+texto gemini-2.5-pro: 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-st
+texto gemini-3.5-flash: 200 
+texto gemini-3-flash-preview: 200 
+texto gemini-2.5-flash: 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs
+imagen gemini-3.1-flash-image: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+imagen gemini-2.5-flash-image: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+imagen gemini-3-pro-image: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+voz gemini-3.1-flash-tts-preview: 200 audio/l16; rate=24000; channels=1
+voz gemini-2.5-flash-preview-tts: 200 audio/L16;codec=pcm;rate=24000
+voz gemini-2.5-pro-preview-tts: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+```
 ## Cuota Kaggle
 ```
 resource  used   remaining  total   refreshAt                  
@@ -65,7 +100,7 @@ TPU       0.00h  20.00h     20.00h  2026-12-26T00:00:00+00:00
 ```
 ## Sonda GPU Kaggle
 ```
-Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/<usuario>/mh-sonda
+Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/<usuario>/mh-sonda
 
 [  1.0 min] <usuario>/mh-sonda has status "KernelWorkerStatus.RUNNING"
 [  5.1 min] <usuario>/mh-sonda has status "KernelWorkerStatus.COMPLETE"
@@ -75,17 +110,17 @@ Output file downloaded to /tmp/sonda/sonda.json
 Kernel log downloaded to /tmp/sonda/mh-sonda.log 
 
   0%|          | 0.00/712 [00:00<?, ?B/s]
-100%|██████████| 712/712 [00:00<00:00, 4.22MB/s]
+100%|██████████| 712/712 [00:00<00:00, 4.21MB/s]
 
 {
  "kernel": "mh-sonda",
- "inicio": 1798071938.5336227,
+ "inicio": 1798072420.519961,
  "estado_kaggle": "<usuario>/mh-sonda has status \"KernelWorkerStatus.COMPLETE\"",
  "minutos": 5.1,
  "resultado": "ok"
 }
 {
- "inicio": 1798071943.9668648,
+ "inicio": 1798072426.6192236,
  "nvidia_smi": "",
  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
  "torch": "2.11.0+cpu False 0\n",
@@ -94,5 +129,5 @@ Kernel log downloaded to /tmp/sonda/mh-sonda.log
  "internet_pypi": "",
  "disco": "/dev/loop2       20G  104K   20G   1% /kaggle/working\noverlay         8.0T  5.6T  2.5T  70% /\n",
  "ram": "               total        used        free      shared  buff/cache   available\nMem:              31           0          26           0           4          30\n",
- "fin": 1798072186.3626757
+ "fin": 1798072668.4383492
 }```
