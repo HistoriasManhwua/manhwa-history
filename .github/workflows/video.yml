@@ -160,7 +160,9 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "${{ env.PY }}" }
-      - run: pip install -q numpy opencv-python-headless pillow
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q numpy opencv-python-headless pillow
       - uses: actions/download-artifact@v4
         with: { path: /tmp/art }
       - name: Reunir piezas
