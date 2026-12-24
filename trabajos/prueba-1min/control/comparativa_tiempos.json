@@ -1,0 +1,15 @@
+{
+ "animagine": {
+  "total_s": 431,
+  "rc": 0
+ },
+ "sdxlbase": {
+  "total_s": 434,
+  "rc": 0
+ },
+ "flux": {
+  "total_s": 10,
+  "rc": 1,
+  "error": "OSError(\"black-forest-labs/FLUX.1-schnell is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\\nIf this is a private repository, make sure to pass a token having permission to this repo with `token` or log in with `hf auth login`.\")"
+ }
+}
