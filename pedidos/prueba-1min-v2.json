@@ -1,0 +1,11 @@
+{
+ "id": "prueba-1min-v2",
+ "historia": "01-alei-y-karin",
+ "reutilizar": "prueba-1min",
+ "gancho": true,
+ "motor_imagen": "kaggle",
+ "modelo_imagen": "stabilityai/stable-diffusion-xl-base-1.0",
+ "animar": "todas",
+ "musica": "auto",
+ "canal": false
+}

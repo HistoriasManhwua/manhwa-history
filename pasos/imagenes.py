@@ -20,6 +20,7 @@ CALIDAD = "masterpiece, high score, great score, absurdres"
 # 24/12/2026: Adrian quiere estilo coreano (webtoon/manhwa coreano), no anime japonés
 ESTILO = ("romantic korean webtoon, emotional romance manhwa, realistic expressive faces, warm lighting, "
           "korean webtoon style, modern korean manhwa, korean characters, semi-realistic proportions, "
+          "real places in south korea, korean small town, "
           "beautiful detailed face, detailed eyes, clean lineart, soft painterly shading, soft natural lighting, "
           "detailed korean background, cinematic composition")
 NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, fewer digits, extra digits, "
@@ -27,7 +28,8 @@ NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, few
             "worst quality, low quality, low score, bad score, average score, blurry, deformed face, "
             "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed, "
             "clone, duplicate person, twins, character sheet, reference sheet, "
-            "action scene, fighting, power effects, energy aura, glowing eyes, explosion, weapon")
+            "action scene, fighting, power effects, energy aura, glowing eyes, explosion, weapon, "
+            "torii, japanese shrine, japanese temple, kimono, japanese architecture")
 PLANOS = {
     "primer_plano": "close-up, face focus, upper body",
     "plano_medio": "medium shot, cowboy shot",

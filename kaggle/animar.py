@@ -17,7 +17,7 @@ MODELO = os.environ.get("MODELO_VIDEO", "Wan-AI/Wan2.2-TI2V-5B-Diffusers")
 ALTO, ANCHO = int(os.environ.get("WAN_ALTO", "480")), int(os.environ.get("WAN_ANCHO", "832"))
 FRAMES = int(os.environ.get("WAN_FRAMES", "73"))       # 73 fotogramas a 24 fps = 3 s
 PASOS = int(os.environ.get("WAN_PASOS", "30"))
-MAX_FRAMES = int(os.environ.get("WAN_MAX_FRAMES", "97"))  # 4 s
+MAX_FRAMES = int(os.environ.get("WAN_MAX_FRAMES", "81"))  # 3,4 s: ninguna toma pasa de 3,5 s
 NEG = ("static, still image, frozen, blurry, distorted face, deformed hands, extra fingers, text, watermark, "
        "subtitles, low quality, jpeg artifacts, flicker, morphing, overexposed, fast motion, action, fighting, "
        "camera shake, sudden movement")
