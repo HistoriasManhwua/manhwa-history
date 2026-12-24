@@ -61,7 +61,9 @@ Campos:
 
 | Pieza | Modelo o recurso | Licencia | Notas |
 |---|---|---|---|
-| Imágenes | [Animagine XL 4.0](https://huggingface.co/cagliostrolab/animagine-xl-4.0) | CreativeML Open RAIL++-M | La ficha del modelo indica uso comercial, modificación y distribución permitidos; prohíbe usos ilegales, dañinos o discriminatorios. |
+| Imágenes (elegido) | [Animagine XL 3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1) | Fair AI Public License 1.0-SD | Elegido tras la comparativa (`trabajos/prueba-1min/control/comparativa.jpg`) por ser el más cercano a la referencia de anime de romance adulto. Las imágenes generadas se pueden usar comercialmente (la FAQ oficial remite a la cláusula de CreativeML Open RAIL++-M: el licenciante no reclama derechos sobre lo generado); si algún día se publicara un modelo derivado, tendría que ser público con la misma licencia. |
+| Imágenes (alternativas) | Animagine XL 4.0 y SDXL base 1.0 | CreativeML Open RAIL++-M | Uso comercial permitido; probados en la comparativa. |
+| Descartado | FLUX.1-schnell | Apache 2.0 | En Hugging Face está tras un acceso con aceptación de condiciones y hace falta un token de Hugging Face; no se pudo probar. |
 | Coherencia de cara | IP-Adapter Plus Face SDXL (h94/IP-Adapter) y su codificador de imagen | Apache 2.0 | |
 | VAE en GPU | madebyollin/sdxl-vae-fp16-fix | MIT | Solo en Kaggle (fp16). |
 | Profundidad 2.5D | Depth Anything V2 **Small** | Apache 2.0 | Ojo: las versiones Base y Large son CC BY-NC (no comerciales); no cambiar a ellas. |

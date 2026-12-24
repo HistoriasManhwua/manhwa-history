@@ -1,0 +1,11 @@
+{
+ "id": "prueba-1min-v3",
+ "historia": "01-alei-y-karin",
+ "reutilizar": "prueba-1min-v2",
+ "gancho": true,
+ "motor_imagen": "kaggle",
+ "modelo_imagen": "cagliostrolab/animagine-xl-3.1",
+ "animar": "todas",
+ "musica": "auto",
+ "canal": false
+}
