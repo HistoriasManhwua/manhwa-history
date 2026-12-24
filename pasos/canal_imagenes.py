@@ -8,7 +8,8 @@ Uso: python pasos/canal_imagenes.py <carpeta_con_bases> <carpeta_salida>
 import glob, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ent, sal = sys.argv[1], sys.argv[2]
+ent = sys.argv[1]
+sal = sys.argv[2] if len(sys.argv) > 2 else f"{ent}/salida"
 os.makedirs(sal, exist_ok=True)
 FUENTE = "fuentes/LuckiestGuy-Regular.ttf"
 
