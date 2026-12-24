@@ -1,106 +1,78 @@
-ch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stderr","time":569.137158301,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
-,{"stream_name":"stderr","time":569.137225445,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
-,{"stream_name":"stderr","time":570.134423049,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  40%|████      | 2/5 [00:00\u003c00:00,  4.06it/s]\n"}
-,{"stream_name":"stderr","time":570.242561577,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.348898196,"data":"\rLoading weights:  19%|█▉        | 98/517 [00:00\u003c00:00, 945.03it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.450864255,"data":"\rLoading weights:  37%|███▋      | 193/517 [00:00\u003c00:00, 914.70it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.551692088,"data":"\rLoading weights:  56%|█████▌    | 287/517 [00:00\u003c00:00, 917.73it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.652451398,"data":"\rLoading weights:  73%|███████▎  | 379/517 [00:00\u003c00:00, 915.82it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.686837969,"data":"\rLoading weights:  92%|█████████▏| 474/517 [00:00\u003c00:00, 925.15it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 943.62it/s]\n"}
-,{"stream_name":"stderr","time":570.782852032,"data":"\rLoading pipeline components...:  80%|████████  | 4/5 [00:01\u003c00:00,  2.76it/s]\n"}
-,{"stream_name":"stderr","time":570.887526897,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":570.974328897,"data":"\rLoading weights:  51%|█████     | 100/196 [00:00\u003c00:00, 987.91it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 1043.02it/s]\n"}
-,{"stream_name":"stderr","time":570.984440935,"data":"\rLoading pipeline components...: 100%|██████████| 5/5 [00:01\u003c00:00,  2.95it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:01\u003c00:00,  3.00it/s]\n"}
-,{"stream_name":"stderr","time":577.277001886,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (187 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stderr","time":577.278272024,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (187 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stdout","time":577.785620516,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":577.923758134,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":578.102005337,"data":"prompt en 4 trozos de 75 tokens\n"}
-,{"stream_name":"stderr","time":578.503835724,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
-,{"stream_name":"stderr","time":578.503865433,"data":"  warnings.warn(\n"}
-,{"stream_name":"stderr","time":578.548324033,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":583.354591725,"data":"\rLoading weights:   0%|          | 0/520 [00:00\u003c?, ?it/s]\rLoading weights:   8%|▊         | 41/520 [00:00\u003c00:03, 130.83it/s]\rLoading weights:  11%|█         | 57/520 [00:00\u003c00:04, 100.94it/s]\rLoading weights:  20%|██        | 105/520 [00:00\u003c00:02, 192.98it/s]\rLoading weights:  25%|██▌       | 132/520 [00:01\u003c00:03, 113.20it/s]\rLoading weights:  29%|██▉       | 151/520 [00:01\u003c00:03, 105.35it/s]\rLoading weights:  32%|███▏      | 167/520 [00:01\u003c00:03, 95.82it/s] \rLoading weights:  48%|████▊     | 251/520 [00:01\u003c00:01, 211.46it/s]\rLoading weights:  57%|█████▋    | 297/520 [00:01\u003c00:00, 230.67it/s]\rLoading weights:  63%|██████▎   | 328/520 [00:02\u003c00:01, 189.93it/s]\rLoading weights:  68%|██████▊   | 353/520 [00:02\u003c00:01, 128.14it/s]\rLoading weights:  72%|███████▏  | 372/520 [00:02\u003c00:01, 136.13it/s]\rLoading weights:  75%|███████▌  | 391/520 [00:02\u003c00:01, 128.12it/s]\rLoading weights:  78%|███████▊  | 408/520 [00:03\u003c00:01, 99.85it/s] \rLoading weights:  81%|████████  | 422/520 [00:03\u003c00:01, 93.83it/s]\rLoading weights:  83%|████████▎ | 434/520 [00:03\u003c00:00, 89.68it/s]\rLoading weights:  86%|████████▌ | 445/520 [00:03\u003c00:01, 67.03it/s]\rLoading weights:  88%|████████▊ | 457/520 [00:03\u003c00:00, 64.90it/s]\rLoading weights:  91%|█████████ | 473/520 [00:04\u003c00:00, 67.89it/s]\rLoading weights:  92%|█████████▎| 481/520 [00:04\u003c00:00, 68.41it/s]\rLoading weights: 100%|██████████| 520/520 [00:04\u003c00:00, 119.69it/s]\n"}
-,{"stream_name":"stderr","time":584.626681017,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  2.63it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  2.63it/s]\n"}
-,{"stream_name":"stderr","time":585.426137637,"data":"There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stdout","time":592.252197712,"data":"escena e0003: 26s\n"}
-,{"stream_name":"stdout","time":619.750264736,"data":"escena e0006: 27s\n"}
-,{"stream_name":"stdout","time":637.843294049,"data":"escena e0003: 31s\n"}
-,{"stream_name":"stdout","time":645.770749942,"data":"escena e0012: 25s\n"}
-,{"stream_name":"stderr","time":647.948118757,"data":"\rLoading weights:   0%|          | 0/287 [00:00\u003c?, ?it/s]\rLoading weights:  94%|█████████▍| 271/287 [00:00\u003c00:00, 2706.16it/s]\rLoading weights: 100%|██████████| 287/287 [00:00\u003c00:00, 2745.93it/s]\n"}
-,{"stream_name":"stdout","time":671.617597525,"data":"escena e0006: 33s\n"}
-,{"stream_name":"stdout","time":703.255188589,"data":"escena e0012: 31s\n"}
-,{"stream_name":"stderr","time":703.827607011,"data":"\rLoading weights:   0%|          | 0/287 [00:00\u003c?, ?it/s]\rLoading weights:  94%|█████████▎| 269/287 [00:00\u003c00:00, 2677.42it/s]\rLoading weights: 100%|██████████| 287/287 [00:00\u003c00:00, 2711.45it/s]\n"}
-,{"stream_name":"stdout","time":706.064281627,"data":"{'animagine4': {'total_s': 676, 'rc': 0}, 'sdxlbase': {'total_s': 676, 'rc': 0}}\n"}
-,{"stream_name":"stderr","time":711.466213846,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
-,{"stream_name":"stderr","time":717.269368452,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
-,{"stream_name":"stderr","time":717.269418071,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
-,{"stream_name":"stderr","time":717.506261752,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":727.685725827,"data":"\rFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]\rFetching 14 files:  21%|██▏       | 3/14 [00:00\u003c00:00, 22.13it/s]\rFetching 14 files:  93%|█████████▎| 13/14 [00:02\u003c00:00,  5.06it/s]\rFetching 14 files: 100%|██████████| 14/14 [00:10\u003c00:00,  1.39it/s]\n"}
-,{"stream_name":"stderr","time":727.839606667,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stderr","time":727.913227594,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2671.37it/s]\n"}
-,{"stream_name":"stderr","time":728.312763032,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:00,  4.34it/s]\rLoading pipeline components...:  40%|████      | 2/5 [00:00\u003c00:00,  3.99it/s]\n"}
-,{"stream_name":"stderr","time":728.413890567,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":728.506475523,"data":"\rLoading weights:  51%|█████     | 264/517 [00:00\u003c00:00, 2613.93it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2671.63it/s]\n"}
-,{"stream_name":"stderr","time":728.628274241,"data":"\rLoading pipeline components...:  60%|██████    | 3/5 [00:00\u003c00:00,  3.47it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  6.39it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  5.32it/s]\n"}
-,{"stream_name":"stderr","time":729.296493563,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (139 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stderr","time":729.297556697,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (139 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stdout","time":729.682493416,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":729.81615087,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":729.947855788,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.079920759,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.209878104,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.339112145,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.47297255,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.603296247,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.738096527,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":730.866938552,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stderr","time":731.245637709,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
-,{"stream_name":"stderr","time":731.245667461,"data":"  warnings.warn(\n"}
-,{"stream_name":"stderr","time":758.364846896,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\rFetching 4 files: 100%|██████████| 4/4 [00:26\u003c00:00,  6.69s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:26\u003c00:00,  6.69s/it]\n"}
-,{"stream_name":"stderr","time":758.955597988,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:00\u003c00:00,  5.09it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:00\u003c00:00,  5.09it/s]\n"}
-,{"stream_name":"stdout","time":794.025807458,"data":"ficha alei@adulto: 30s\n"}
-,{"stream_name":"stdout","time":827.098452625,"data":"ficha alei@joven: 33s\n"}
-,{"stream_name":"stdout","time":857.51348645,"data":"ficha alei@nino: 30s\n"}
-,{"stream_name":"stdout","time":888.574700792,"data":"ficha dario@joven: 31s\n"}
-,{"stream_name":"stdout","time":920.081976214,"data":"ficha hugo@joven: 31s\n"}
-,{"stream_name":"stdout","time":950.98408861,"data":"ficha karin@adulto: 31s\n"}
-,{"stream_name":"stdout","time":982.083986126,"data":"ficha karin@joven: 31s\n"}
-,{"stream_name":"stdout","time":1013.504578383,"data":"ficha karin@nino: 31s\n"}
-,{"stream_name":"stdout","time":1044.79768953,"data":"ficha mateo@joven: 31s\n"}
-,{"stream_name":"stdout","time":1076.025664733,"data":"ficha valeria@joven: 31s\n"}
-,{"stream_name":"stderr","time":1089.510935483,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
-,{"stream_name":"stderr","time":1096.181251332,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
-,{"stream_name":"stderr","time":1096.18130539,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
-,{"stream_name":"stderr","time":1096.538140076,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
-,{"stream_name":"stderr","time":1096.6156531,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2547.75it/s]\n"}
-,{"stream_name":"stderr","time":1096.956237272,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:00,  4.19it/s]\rLoading pipeline components...:  40%|████      | 2/5 [00:00\u003c00:00,  4.56it/s]\n"}
-,{"stream_name":"stderr","time":1097.056913808,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
-,{"stream_name":"stderr","time":1097.160582721,"data":"\rLoading weights:  50%|█████     | 261/517 [00:00\u003c00:00, 2603.42it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2535.97it/s]\n"}
-,{"stream_name":"stderr","time":1097.284877336,"data":"\rLoading pipeline components...:  60%|██████    | 3/5 [00:00\u003c00:00,  3.62it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  6.58it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  5.54it/s]\n"}
-,{"stream_name":"stderr","time":1098.039536983,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (187 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stderr","time":1098.040799183,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (187 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
-,{"stream_name":"stdout","time":1098.4138264,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":1098.55041955,"data":"prompt en 3 trozos de 75 tokens\n"}
-,{"stream_name":"stdout","time":1098.727345285,"data":"prompt en 4 trozos de 75 tokens\n"}
-,{"stream_name":"stderr","time":1099.035387848,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
-,{"stream_name":"stderr","time":1099.035428922,"data":"  warnings.warn(\n"}
-,{"stream_name":"stderr","time":1099.083692135,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":1103.600802641,"data":"\rLoading weights:   0%|          | 0/520 [00:00\u003c?, ?it/s]\rLoading weights:   8%|▊         | 41/520 [00:00\u003c00:02, 173.22it/s]\rLoading weights:  11%|█▏        | 59/520 [00:00\u003c00:04, 110.82it/s]\rLoading weights:  21%|██        | 107/520 [00:00\u003c00:03, 130.27it/s]\rLoading weights:  23%|██▎       | 121/520 [00:00\u003c00:03, 130.63it/s]\rLoading weights:  26%|██▋       | 137/520 [00:01\u003c00:03, 97.27it/s] \rLoading weights:  29%|██▉       | 153/520 [00:01\u003c00:03, 98.86it/s]\rLoading weights:  44%|████▍     | 230/520 [00:01\u003c00:01, 223.14it/s]\rLoading weights:  56%|█████▌    | 289/520 [00:01\u003c00:00, 286.78it/s]\rLoading weights:  63%|██████▎   | 327/520 [00:01\u003c00:00, 196.31it/s]\rLoading weights:  68%|██████▊   | 356/520 [00:02\u003c00:01, 153.68it/s]\rLoading weights:  73%|███████▎  | 379/520 [00:02\u003c00:01, 126.08it/s]\rLoading weights:  77%|███████▋  | 398/520 [00:02\u003c00:01, 103.92it/s]\rLoading weights:  79%|███████▉  | 413/520 [00:03\u003c00:01, 96.49it/s] \rLoading weights:  82%|████████▏ | 427/520 [00:03\u003c00:00, 94.10it/s]\rLoading weights:  85%|████████▍ | 441/520 [00:03\u003c00:00, 94.58it/s]\rLoading weights:  87%|████████▋ | 452/520 [00:03\u003c00:00, 93.80it/s]\rLoading weights:  89%|████████▉ | 463/520 [00:03\u003c00:00, 80.74it/s]\rLoading weights:  91%|█████████ | 473/520 [00:03\u003c00:00, 69.37it/s]\rLoading weights:  94%|█████████▍| 489/520 [00:04\u003c00:00, 75.66it/s]\rLoading weights: 100%|██████████| 520/520 [00:04\u003c00:00, 125.98it/s]\n"}
-,{"stream_name":"stderr","time":1103.97766446,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  67%|██████▋   | 2/3 [00:00\u003c00:00,  8.38it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:00\u003c00:00, 12.55it/s]\n"}
-,{"stream_name":"stderr","time":1104.586462668,"data":"There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
-,{"stream_name":"stdout","time":1138.712041508,"data":"escena e0003: 31s\n"}
-,{"stream_name":"stdout","time":1172.402650741,"data":"escena e0006: 33s\n"}
-,{"stream_name":"stdout","time":1203.362508506,"data":"escena e0012: 31s\n"}
-,{"stream_name":"stderr","time":1203.933619419,"data":"\rLoading weights:   0%|          | 0/287 [00:00\u003c?, ?it/s]\rLoading weights:  91%|█████████ | 261/287 [00:00\u003c00:00, 2605.52it/s]\rLoading weights: 100%|██████████| 287/287 [00:00\u003c00:00, 2637.08it/s]\n"}
-,{"stream_name":"stdout","time":1206.188801255,"data":"{'animagine4': {'total_s': 676, 'rc': 0}, 'sdxlbase': {'total_s': 676, 'rc': 0}, 'animagine31': {'total_s': 500, 'rc': 0}}\n"}
-,{"stream_name":"stdout","time":1208.288209427,"data":"$ mkdir -p comparativa \u0026\u0026 for d in cmp_*; do mkdir -p comparativa/$d \u0026\u0026 cp -r $d/medios/fichas $d/medios/imagenes comparativa/$d/ 2\u003e/dev/null; done\n"}
-,{"stream_name":"stdout","time":1208.35737648,"data":"$ tar czf comparativa.tar.gz comparativa comparativa.jpg personajes_*.jpg comparativa_tiempos.json \u0026\u0026 rm -rf cmp_* pasos historias trabajo comparativa\n"}
-,{"stream_name":"stdout","time":1209.85258713,"data":"{'animagine4': {'total_s': 676, 'rc': 0}, 'sdxlbase': {'total_s': 676, 'rc': 0}, 'animagine31': {'total_s': 500, 'rc': 0}}\n"}
-,{"stream_name":"stderr","time":1212.012310867,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":1212.012336972,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":1212.267112596,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":1212.267137094,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":1213.064117728,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
-,{"stream_name":"stderr","time":1214.074450359,"data":"[NbConvertApp] Writing 375447 bytes to __results__.html\n"}
+[{"stream_name":"stdout","time":1.117966655,"data":"$ pip install -q -U diffusers transformers accelerate safetensors bitsandbytes sentencepiece protobuf 'huggingface_hub[hf_xet]'\n"}
+,{"stream_name":"stderr","time":29.79362067,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":29.793647109,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":29.793655372,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.8.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":29.793663498,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.37.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":29.793666746,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":46.145536845,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":61.362056527,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":61.36208971,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":61.680409624,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":71.954556077,"data":"\rFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]\rFetching 14 files:  21%|██▏       | 3/14 [00:00\u003c00:00, 23.10it/s]\rFetching 14 files:  71%|███████▏  | 10/14 [00:00\u003c00:00, 47.11it/s]\rFetching 14 files: 100%|██████████| 14/14 [00:10\u003c00:00,  1.37it/s]\n"}
+,{"stream_name":"stderr","time":72.170527316,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":72.250553395,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2616.08it/s]\n"}
+,{"stream_name":"stderr","time":74.238479966,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:01,  3.24it/s]\rLoading pipeline components...:  40%|████      | 2/5 [00:02\u003c00:03,  1.21s/it]\n"}
+,{"stream_name":"stderr","time":74.33874227,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":74.437751964,"data":"\rLoading weights:  49%|████▊     | 251/517 [00:00\u003c00:00, 2507.37it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2597.35it/s]\n"}
+,{"stream_name":"stderr","time":74.594722185,"data":"\rLoading pipeline components...:  60%|██████    | 3/5 [00:02\u003c00:01,  1.23it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:02\u003c00:00,  2.54it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:02\u003c00:00,  1.90it/s]\n"}
+,{"stream_name":"stderr","time":75.300222279,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (154 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":75.301435921,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (154 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":76.609561945,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":76.754565328,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":76.900371766,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.040864826,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.174342107,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.312095973,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.446170849,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.577389157,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.70883438,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":77.842195313,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stderr","time":78.206519114,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":78.206555188,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":108.508499888,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\rFetching 4 files: 100%|██████████| 4/4 [00:27\u003c00:00,  6.82s/it]\rFetching 4 files: 100%|██████████| 4/4 [00:27\u003c00:00,  6.82s/it]\n"}
+,{"stream_name":"stderr","time":108.747661895,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  67%|██████▋   | 2/3 [00:00\u003c00:00,  8.50it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:00\u003c00:00, 12.62it/s]\n"}
+,{"stream_name":"stdout","time":136.584751255,"data":"ficha alei@adulto: 26s\n"}
+,{"stream_name":"stdout","time":160.091952308,"data":"ficha alei@joven: 23s\n"}
+,{"stream_name":"stdout","time":184.582769973,"data":"ficha alei@nino: 24s\n"}
+,{"stream_name":"stdout","time":209.640089265,"data":"ficha dario@joven: 25s\n"}
+,{"stream_name":"stdout","time":235.2441798,"data":"ficha hugo@joven: 25s\n"}
+,{"stream_name":"stdout","time":261.480532364,"data":"ficha karin@adulto: 26s\n"}
+,{"stream_name":"stdout","time":287.770384454,"data":"ficha karin@joven: 26s\n"}
+,{"stream_name":"stdout","time":314.382881217,"data":"ficha karin@nino: 26s\n"}
+,{"stream_name":"stdout","time":341.371978996,"data":"ficha mateo@joven: 27s\n"}
+,{"stream_name":"stdout","time":368.589763329,"data":"ficha valeria@joven: 27s\n"}
+,{"stream_name":"stderr","time":377.921021867,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":383.09541848,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":383.095457092,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":383.560754258,"data":"\rLoading pipeline components...:   0%|          | 0/5 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":383.662447982,"data":"\rLoading weights:   0%|          | 0/517 [00:00\u003c?, ?it/s]\u001b[A\n"}
+,{"stream_name":"stderr","time":383.760308205,"data":"\rLoading weights:  51%|█████     | 262/517 [00:00\u003c00:00, 2594.93it/s]\u001b[A\rLoading weights: 100%|██████████| 517/517 [00:00\u003c00:00, 2600.63it/s]\n"}
+,{"stream_name":"stderr","time":384.154036385,"data":"\rLoading pipeline components...:  20%|██        | 1/5 [00:00\u003c00:01,  2.24it/s]\rLoading pipeline components...:  60%|██████    | 3/5 [00:00\u003c00:00,  4.73it/s]\n"}
+,{"stream_name":"stderr","time":384.229429177,"data":"\rLoading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\u001b[A\rLoading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 2638.40it/s]\n"}
+,{"stream_name":"stderr","time":384.234766855,"data":"\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  6.45it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:00\u003c00:00,  5.50it/s]\n"}
+,{"stream_name":"stderr","time":384.902459505,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (201 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":384.903979256,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (201 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stdout","time":385.27792188,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":385.415855157,"data":"prompt en 3 trozos de 75 tokens\n"}
+,{"stream_name":"stdout","time":385.598520012,"data":"prompt en 4 trozos de 75 tokens\n"}
+,{"stream_name":"stderr","time":385.929775241,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":385.9298046,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":385.991616413,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":401.68544757,"data":"\rLoading weights:   0%|          | 0/520 [00:00\u003c?, ?it/s]\rLoading weights:  18%|█▊        | 91/520 [00:00\u003c00:00, 858.02it/s]\rLoading weights:  37%|███▋      | 190/520 [00:00\u003c00:00, 932.71it/s]\rLoading weights:  55%|█████▍    | 284/520 [00:00\u003c00:00, 887.12it/s]\rLoading weights:  72%|███████▎  | 377/520 [00:00\u003c00:00, 887.76it/s]\rLoading weights:  91%|█████████ | 473/520 [00:00\u003c00:00, 894.43it/s]\rLoading weights: 100%|██████████| 520/520 [00:00\u003c00:00, 927.97it/s]\n"}
+,{"stream_name":"stderr","time":402.152126545,"data":"\rLoading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading pipeline components...:  67%|██████▋   | 2/3 [00:00\u003c00:00,  8.18it/s]\rLoading pipeline components...: 100%|██████████| 3/3 [00:00\u003c00:00, 12.25it/s]\n"}
+,{"stream_name":"stderr","time":408.332190991,"data":"There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stdout","time":437.358049987,"data":"escena e0003: 26s\n"}
+,{"stream_name":"stdout","time":464.270925709,"data":"escena e0006: 27s\n"}
+,{"stream_name":"stdout","time":491.24067941,"data":"escena e0012: 27s\n"}
+,{"stream_name":"stderr","time":493.234730144,"data":"\rLoading weights:   0%|          | 0/287 [00:00\u003c?, ?it/s]\rLoading weights:  89%|████████▉ | 256/287 [00:00\u003c00:00, 2559.60it/s]\rLoading weights: 100%|██████████| 287/287 [00:00\u003c00:00, 2595.18it/s]\n"}
+,{"stream_name":"stdout","time":496.18095847,"data":"{'animagine31': {'total_s': 466, 'rc': 0}}\n"}
+,{"stream_name":"stdout","time":496.970898687,"data":"$ mkdir -p comparativa \u0026\u0026 for d in cmp_*; do mkdir -p comparativa/$d \u0026\u0026 cp -r $d/medios/fichas $d/medios/imagenes comparativa/$d/ 2\u003e/dev/null; done\n"}
+,{"stream_name":"stdout","time":497.003479606,"data":"$ tar czf comparativa.tar.gz comparativa comparativa.jpg personajes_*.jpg comparativa_tiempos.json \u0026\u0026 rm -rf cmp_* pasos historias trabajo comparativa\n"}
+,{"stream_name":"stdout","time":497.517811768,"data":"{'animagine31': {'total_s': 466, 'rc': 0}}\n"}
+,{"stream_name":"stderr","time":499.623430846,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":499.623460242,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":499.871644265,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":499.871672363,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":500.6685983,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":501.708108343,"data":"[NbConvertApp] Writing 376355 bytes to __results__.html\n"}
 ]
