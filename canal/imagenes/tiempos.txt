@@ -1,0 +1,41 @@
+{
+ "modo": "canal",
+ "parte": 0,
+ "dispositivo": "cpu",
+ "pasos": 28,
+ "segundos": {
+  "avatar_1": 1662.4
+ }
+}{
+ "modo": "canal",
+ "parte": 1,
+ "dispositivo": "cpu",
+ "pasos": 28,
+ "segundos": {
+  "avatar_2": 2828.8
+ }
+}{
+ "modo": "canal",
+ "parte": 2,
+ "dispositivo": "cpu",
+ "pasos": 28,
+ "segundos": {
+  "avatar_3": 2890.7
+ }
+}{
+ "modo": "canal",
+ "parte": 3,
+ "dispositivo": "cpu",
+ "pasos": 28,
+ "segundos": {
+  "banner_1": 2359.7
+ }
+}{
+ "modo": "canal",
+ "parte": 4,
+ "dispositivo": "cpu",
+ "pasos": 28,
+ "segundos": {
+  "banner_2": 3051.9
+ }
+}
