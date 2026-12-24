@@ -22,7 +22,7 @@ GEMINI_VOZ = os.environ.get("GEMINI_VOZ", "Charon")
 GEMINI_TTS = [m for m in os.environ.get("GEMINI_TTS_MODELOS",
               "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts").split(",") if m]
 ESTILO = os.environ.get("VOZ_ESTILO",
-    "Lee con voz cálida, serena y nostálgica, a ritmo pausado:")
+    "")  # vacío: el modelo tendía a leer en voz alta las instrucciones de estilo
 KOKORO_VOZ = os.environ.get("KOKORO_VOZ", "em_alex")
 KOKORO_VEL = float(os.environ.get("KOKORO_VELOCIDAD", "0.92"))
 
@@ -64,7 +64,7 @@ def norm(w):
 # ---------------------------------------------------------------- Gemini TTS
 def gemini_tts(texto, registro):
     key = os.environ["GEMINI_API_KEY"]
-    body = {"contents": [{"parts": [{"text": f"{ESTILO}\n\n{texto}"}]}],
+    body = {"contents": [{"parts": [{"text": f"{ESTILO}\n\n{texto}" if ESTILO else texto}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOZ}}}}}
     for intento in range(8):
@@ -114,9 +114,13 @@ def alinear(audio_path, palabras):
     a = [norm(p) for p in palabras]
     b = [o[2] for o in oidas]
     t = [None] * len(a)
+    global PRIMERA_CASADA
+    PRIMERA_CASADA = None
     for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
         for k in range(blk.size):
             t[blk.a + k] = (oidas[blk.b + k][0], oidas[blk.b + k][1])
+            if PRIMERA_CASADA is None or blk.a + k < PRIMERA_CASADA[0]:
+                PRIMERA_CASADA = (blk.a + k, oidas[blk.b + k][0])
     # interpola huecos
     dur = sf.info(audio_path).duration
     i = 0
@@ -161,13 +165,14 @@ def via_gemini(escenas, adir, registro):
         t, ac = alinear(bp, mis)
         # Si el modelo leyó en voz alta algo antes del texto (por ejemplo las instrucciones de estilo),
         # se recorta: el audio empieza justo antes de la primera palabra del guion.
-        inicio = max(0.0, t[0][0] - 0.25)
+        k0, tk = PRIMERA_CASADA if PRIMERA_CASADA else (0, t[0][0])
+        inicio = max(0.0, tk - 0.25 - 0.38 * k0) if k0 <= 6 else 0.0
         if inicio > 0.8:
             print(f"bloque {bi}: recorto {inicio:.1f}s iniciales que no son del guion", flush=True)
             registro["recortes_inicio_s"] = registro.get("recortes_inicio_s", 0) + round(inicio, 1)
             pcm = pcm[int(inicio * SR):]
             sf.write(bp, pcm, SR)
-            t = [(a_ - inicio, b_ - inicio) for a_, b_ in t]
+            t, ac = alinear(bp, mis)  # se vuelve a alinear sobre el audio ya recortado
         fin = t[-1][1] + 0.6
         if len(pcm) / SR - fin > 1.0:
             pcm = pcm[:int(fin * SR)]
