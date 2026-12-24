@@ -1,0 +1,331 @@
+{
+ "audio": "medios/audio/narracion.wav",
+ "duracion": 76.978,
+ "escenas": {
+  "e0000": {
+   "t0": 0.0,
+   "t1": 6.822
+  },
+  "e0001": {
+   "t0": 6.822,
+   "t1": 11.886
+  },
+  "e0002": {
+   "t0": 11.886,
+   "t1": 19.024
+  },
+  "e0003": {
+   "t0": 19.024,
+   "t1": 22.067
+  },
+  "e0004": {
+   "t0": 22.067,
+   "t1": 25.79
+  },
+  "e0005": {
+   "t0": 25.79,
+   "t1": 29.535
+  },
+  "e0006": {
+   "t0": 29.535,
+   "t1": 33.343
+  },
+  "e0007": {
+   "t0": 33.343,
+   "t1": 34.875
+  },
+  "e0008": {
+   "t0": 34.875,
+   "t1": 38.62
+  },
+  "e0009": {
+   "t0": 38.62,
+   "t1": 41.684
+  },
+  "e0010": {
+   "t0": 41.684,
+   "t1": 45.322
+  },
+  "e0011": {
+   "t0": 45.322,
+   "t1": 48.258
+  },
+  "e0012": {
+   "t0": 48.258,
+   "t1": 50.556
+  },
+  "e0013": {
+   "t0": 50.556,
+   "t1": 56.577
+  },
+  "e0014": {
+   "t0": 56.577,
+   "t1": 63.067
+  },
+  "e0015": {
+   "t0": 63.067,
+   "t1": 68.641
+  },
+  "e0016": {
+   "t0": 68.641,
+   "t1": 71.918
+  },
+  "e0017": {
+   "t0": 71.918,
+   "t1": 76.978
+  }
+ },
+ "subs": [
+  {
+   "t0": 0.0,
+   "t1": 2.468,
+   "texto": "«Siempre estaré si me necesitas,",
+   "escena": "e0000"
+  },
+  {
+   "t0": 2.894,
+   "t1": 5.553,
+   "texto": "pero mi corazón se cerró para ti. »",
+   "escena": "e0000"
+  },
+  {
+   "t0": 6.872,
+   "t1": 8.957,
+   "texto": "Se lo dije bajo la lluvia tenue,",
+   "escena": "e0001"
+  },
+  {
+   "t0": 9.362,
+   "t1": 10.936,
+   "texto": "viendo sus ojos apagarse.",
+   "escena": "e0001"
+  },
+  {
+   "t0": 11.936,
+   "t1": 13.532,
+   "texto": "Pero para entenderlo,",
+   "escena": "e0002"
+  },
+  {
+   "t0": 14.0,
+   "t1": 15.234,
+   "texto": "tengo que volver a Gul,",
+   "escena": "e0002"
+  },
+  {
+   "t0": 15.234,
+   "t1": 17.234,
+   "texto": "cuando aún éramos niños.",
+   "escena": "e0002"
+  },
+  {
+   "t0": 19.074,
+   "t1": 20.223,
+   "texto": "Hay olores que se quedan",
+   "escena": "e0003"
+  },
+  {
+   "t0": 20.223,
+   "t1": 21.904,
+   "texto": "atascados en la memoria.",
+   "escena": "e0003"
+  },
+  {
+   "t0": 22.117,
+   "t1": 22.67,
+   "texto": "Para mí,",
+   "escena": "e0004"
+  },
+  {
+   "t0": 22.84,
+   "t1": 24.053,
+   "texto": "el pueblo de Gul siempre",
+   "escena": "e0004"
+  },
+  {
+   "t0": 24.053,
+   "t1": 25.84,
+   "texto": "olió a pino húmedo",
+   "escena": "e0004"
+  },
+  {
+   "t0": 25.84,
+   "t1": 27.67,
+   "texto": "y al aroma dulce del jabón que",
+   "escena": "e0005"
+  },
+  {
+   "t0": 27.67,
+   "t1": 29.33,
+   "texto": "usaba Karin de niña.",
+   "escena": "e0005"
+  },
+  {
+   "t0": 29.585,
+   "t1": 31.266,
+   "texto": "Tenía veintiún años cuando volví a",
+   "escena": "e0006"
+  },
+  {
+   "t0": 31.266,
+   "t1": 32.543,
+   "texto": "verla en la fiesta de la plaza.",
+   "escena": "e0006"
+  },
+  {
+   "t0": 33.394,
+   "t1": 34.926,
+   "texto": "El barullo de la gente se apagó",
+   "escena": "e0007"
+  },
+  {
+   "t0": 34.926,
+   "t1": 35.926,
+   "texto": "en mi mente en cuanto",
+   "escena": "e0008"
+  },
+  {
+   "t0": 35.926,
+   "t1": 37.479,
+   "texto": "cruzamos la mirada.",
+   "escena": "e0008"
+  },
+  {
+   "t0": 38.67,
+   "t1": 39.989,
+   "texto": "Llevaba el pelo suelto,",
+   "escena": "e0009"
+  },
+  {
+   "t0": 40.053,
+   "t1": 41.351,
+   "texto": "ondeando al viento",
+   "escena": "e0009"
+  },
+  {
+   "t0": 41.734,
+   "t1": 43.33,
+   "texto": "exactamente como en el río donde",
+   "escena": "e0010"
+  },
+  {
+   "t0": 43.33,
+   "t1": 44.33,
+   "texto": "jugábamos de niños.",
+   "escena": "e0010"
+  },
+  {
+   "t0": 45.372,
+   "t1": 46.628,
+   "texto": "Ella sonrió con esa",
+   "escena": "e0011"
+  },
+  {
+   "t0": 46.628,
+   "t1": 47.904,
+   "texto": "torpeza tan suya,",
+   "escena": "e0011"
+  },
+  {
+   "t0": 48.309,
+   "t1": 49.585,
+   "texto": "reduciendo años de ausencia",
+   "escena": "e0012"
+  },
+  {
+   "t0": 49.585,
+   "t1": 50.606,
+   "texto": "a un solo paso.",
+   "escena": "e0012"
+  },
+  {
+   "t0": 50.606,
+   "t1": 53.564,
+   "texto": "«Has cambiado poco, Alei», dijo,",
+   "escena": "e0013"
+  },
+  {
+   "t0": 53.564,
+   "t1": 55.67,
+   "texto": "rozando apenas mi brazo.",
+   "escena": "e0013"
+  },
+  {
+   "t0": 56.628,
+   "t1": 57.649,
+   "texto": "«Tú sigues teniendo la",
+   "escena": "e0014"
+  },
+  {
+   "t0": 57.649,
+   "t1": 59.628,
+   "texto": "misma mirada», respondí,",
+   "escena": "e0014"
+  },
+  {
+   "t0": 59.628,
+   "t1": 61.372,
+   "texto": "sintiendo un nudo en la garganta.",
+   "escena": "e0014"
+  },
+  {
+   "t0": 63.117,
+   "t1": 64.521,
+   "texto": "Hablamos apenas unos minutos,",
+   "escena": "e0015"
+  },
+  {
+   "t0": 65.074,
+   "t1": 66.883,
+   "texto": "pero tuve la absurda certidumbre de",
+   "escena": "e0015"
+  },
+  {
+   "t0": 66.883,
+   "t1": 68.16,
+   "texto": "que nada había cambiado.",
+   "escena": "e0015"
+  },
+  {
+   "t0": 68.691,
+   "t1": 69.649,
+   "texto": "Me equivocaba.",
+   "escena": "e0016"
+  },
+  {
+   "t0": 70.202,
+   "t1": 71.585,
+   "texto": "Aquella noche no lo sabía,",
+   "escena": "e0016"
+  },
+  {
+   "t0": 71.968,
+   "t1": 74.117,
+   "texto": "pero ese cruce de miradas marcaría",
+   "escena": "e0017"
+  },
+  {
+   "t0": 74.117,
+   "t1": 75.33,
+   "texto": "el resto de mi existencia.",
+   "escena": "e0017"
+  }
+ ],
+ "registro": {
+  "motor_pedido": "gemini",
+  "tts_llamadas": 2,
+  "tts_modelo": "gemini-3.8-flash-tts",
+  "transcripciones": [
+   "Siempre estaré si me necesitas, pero mi corazón se cerró para ti. Se lo dije bajo la lluvia tenue, viendo sus ojos apagarse. Pero para entenderlo, tengo que volver a Gul cuando aún éramos niños.",
+   "Hay olores que se quedan atascados en la memoria. Para mí, el pueblo de Gul siempre olio a pino húmedo y al aroma dulce del jabón que usaba Karin de niña. Tenía 21 años cuando volví a verla en la fiesta de la plaza. El barullo de la gente se apagó en mi mente en cuanto cruzamos la mirada. Llevaba el pelo suelto, ondeando al viento, exactamente como en el río donde jugábamos de niños. Ella sonrió c"
+  ],
+  "tts_errores_429": 1,
+  "alineacion_media": 0.979,
+  "voz": "Gemini TTS, voz Charon",
+  "motor_usado": "gemini",
+  "silencios_añadidos": 6,
+  "tempo": 0.94,
+  "segundos_proceso": 224.9,
+  "duracion_audio": 76.98
+ }
+}
