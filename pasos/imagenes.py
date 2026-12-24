@@ -59,6 +59,9 @@ def resolver(clave, pers):
 
 
 class Generador:
+    """Carga Animagine XL. En CPU ahorra memoria: primero codifica todos los textos del trabajo,
+    libera los codificadores de texto y después carga solo UNet + VAE (+ codificador de imagen)."""
+
     def __init__(self):
         import torch
         self.torch = torch
@@ -67,12 +70,30 @@ class Generador:
         self.dev = "cuda" if self.cuda else "cpu"
         if not self.cuda:
             torch.set_num_threads(os.cpu_count() or 4)
+            try:
+                os.nice(10)  # deja aire al agente del runner para que no pierda la conexión
+            except Exception:
+                pass
         self.pipe = None
         self.ip = False
+        self.emb = {}
+
+    def codificar(self, prompts):
+        from diffusers import StableDiffusionXLPipeline
+        te = StableDiffusionXLPipeline.from_pretrained(MODELO, unet=None, vae=None, torch_dtype=self.dtype,
+                                                       use_safetensors=True).to(self.dev)
+        with self.torch.inference_mode():
+            for p in prompts:
+                if p not in self.emb:
+                    self.emb[p] = te.encode_prompt(prompt=p, negative_prompt=NEGATIVO, device=self.dev,
+                                                   num_images_per_prompt=1, do_classifier_free_guidance=True)
+        del te
+        gc.collect()
 
     def cargar(self, con_ip):
         from diffusers import StableDiffusionXLPipeline, EulerAncestralDiscreteScheduler, AutoencoderKL
-        kw = {"torch_dtype": self.dtype, "use_safetensors": True}
+        kw = {"torch_dtype": self.dtype, "use_safetensors": True,
+              "text_encoder": None, "text_encoder_2": None, "tokenizer": None, "tokenizer_2": None}
         if self.cuda:
             kw["vae"] = AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix", torch_dtype=self.dtype)
         if con_ip:
@@ -93,6 +114,7 @@ class Generador:
 
     def generar(self, prompt, seed, ref=None, escala=0.5, ancho=ANCHO, alto=ALTO, pasos=PASOS):
         g = self.torch.Generator("cpu").manual_seed(seed)
+        pe, npe, ppe, nppe = self.emb[prompt]
         kw = {}
         if self.ip:
             from PIL import Image
@@ -104,7 +126,8 @@ class Generador:
                 kw["ip_adapter_image"] = Image.new("RGB", (224, 224), (128, 128, 128))
         t0 = time.time()
         with self.torch.inference_mode():
-            img = self.pipe(prompt=prompt, negative_prompt=NEGATIVO, width=ancho, height=alto,
+            img = self.pipe(prompt_embeds=pe, negative_prompt_embeds=npe, pooled_prompt_embeds=ppe,
+                            negative_pooled_prompt_embeds=nppe, width=ancho, height=alto,
                             num_inference_steps=pasos, guidance_scale=CFG, generator=g, **kw).images[0]
         return img, time.time() - t0
 
@@ -141,9 +164,11 @@ def main():
         cdir = f"{a.tdir}/medios/canal"
         os.makedirs(cdir, exist_ok=True)
         gen = Generador()
+        mios = reparto(trabajos, a.parte, a.partes)
+        gen.codificar([f"{t['prompt']}, {ESTILO}, {CALIDAD}" for t in mios])
         gen.cargar(con_ip=False)
         tiempos = {}
-        for t in reparto(trabajos, a.parte, a.partes):
+        for t in mios:
             img, s_ = gen.generar(f"{t['prompt']}, {ESTILO}, {CALIDAD}", semilla(t["nombre"]),
                                   ancho=t["ancho"], alto=t["alto"])
             img.save(f"{cdir}/{t['nombre']}_base.png")
@@ -166,18 +191,21 @@ def main():
 
     if a.modo == "fichas":
         usadas = sorted({resolver(k, pers) for e in esc["escenas"] for k in e.get("personajes", [])} - {None})
+        mias = reparto(usadas, a.parte, a.partes)
+        ptxt = {k: (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, "
+                    f"neutral expression, simple background, white background, {ESTILO}, {CALIDAD}") for k in mias}
+        gen.codificar(list(ptxt.values()))
         gen.cargar(con_ip=False)
-        for k in reparto(usadas, a.parte, a.partes):
-            p = (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, neutral expression, "
-                 f"simple background, white background, {ESTILO}, {CALIDAD}")
+        for k in mias:
+            p = ptxt[k]
             img, t = gen.generar(p, semilla(k), ancho=1024, alto=1024)
             img.save(f"{fdir}/{k.replace('@', '_')}.png")
             tiempos[k] = round(t, 1)
             print(f"ficha {k}: {t:.0f}s", flush=True)
 
     elif a.modo == "escenas":
-        gen.cargar(con_ip=True)
         from PIL import Image
+        tareas = []
         for e in reparto(esc["escenas"], a.parte, a.partes):
             dst = f"{out}/{e['id']}.png"
             if os.path.exists(dst):
@@ -202,8 +230,14 @@ def main():
             if n == 1 and e.get("plano") != "detalle":
                 fp = f"{fdir}/{claves[0].replace('@', '_')}.png"
                 if os.path.exists(fp):
-                    ref = Image.open(fp).convert("RGB")
-            img, t = gen.generar(prompt, semilla(e["id"] + e["texto"]), ref=ref,
+                    ref = fp
+            tareas.append((e, dst, prompt, ref))
+        if tareas:
+            gen.codificar([t[2] for t in tareas])
+            gen.cargar(con_ip=True)
+        for e, dst, prompt, ref in tareas:
+            img, t = gen.generar(prompt, semilla(e["id"] + e["texto"]),
+                                 ref=Image.open(ref).convert("RGB") if ref else None,
                                  escala=0.55 if e.get("plano") == "primer_plano" else 0.45)
             img.save(dst)
             json.dump({"prompt": prompt, "ref": bool(ref)}, open(dst.replace(".png", ".json"), "w"))
