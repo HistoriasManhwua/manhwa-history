@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Paso 3: narración y tiempos de subtítulos.
+
+Motores (variable VOZ_MOTOR):
+  gemini  (por defecto, la más natural): Gemini TTS del plan gratuito, voz masculina narradora.
+          Se lee el texto por bloques largos (mejor entonación) y luego se alinea palabra a palabra
+          con faster-whisper (MIT) para sincronizar escenas y subtítulos.
+  kokoro  (abierto, Apache 2.0): Kokoro-82M, voz em_alex. Se sintetiza frase a frase, así los tiempos
+          son exactos sin alineación. Se usa también como respaldo automático si Gemini falla.
+
+Uso: python pasos/voz.py trabajos/<id>
+Salida: trabajos/<id>/medios/audio/narracion.wav y trabajos/<id>/tiempos.json
+"""
+import base64, difflib, json, os, re, sys, time, unicodedata, urllib.request, urllib.error
+import numpy as np
+import soundfile as sf
+
+SR = 24000
+MAX_CHARS = 34
+MOTOR = os.environ.get("VOZ_MOTOR", "gemini")
+GEMINI_VOZ = os.environ.get("GEMINI_VOZ", "Charon")
+GEMINI_TTS = [m for m in os.environ.get("GEMINI_TTS_MODELOS",
+              "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts").split(",") if m]
+ESTILO = os.environ.get("VOZ_ESTILO",
+    "Narra en español, con voz masculina cálida y serena de narrador de audiolibro, tono íntimo y nostálgico, "
+    "ritmo pausado, respetando las pausas de las comas y los puntos. Lee exactamente este texto:")
+KOKORO_VOZ = os.environ.get("KOKORO_VOZ", "em_alex")
+KOKORO_VEL = float(os.environ.get("KOKORO_VELOCIDAD", "0.92"))
+
+
+def trozos_subtitulo(texto):
+    partes = re.findall(r"[^,.;:!?…]+[,.;:!?…]*", texto)
+    partes = [p.strip() for p in partes if p.strip()]
+    res = []
+    for p in partes:
+        if len(p) <= MAX_CHARS:
+            res.append(p)
+            continue
+        n = -(-len(p) // MAX_CHARS)
+        obj = len(p) / n
+        linea = ""
+        for w in p.split():
+            if linea and len(linea) + 1 + len(w) > obj + 6:
+                res.append(linea)
+                linea = w
+            else:
+                linea = f"{linea} {w}".strip()
+        if linea:
+            res.append(linea)
+    out = []
+    for r in res:
+        if out and (len(r) < 8 or len(r.split()) == 1) and len(out[-1]) + len(r) < MAX_CHARS + 8:
+            out[-1] += " " + r
+        else:
+            out.append(r)
+    return out
+
+
+def norm(w):
+    w = unicodedata.normalize("NFD", w.lower())
+    w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9ñ]", "", w)
+
+
+# ---------------------------------------------------------------- Gemini TTS
+def gemini_tts(texto, registro):
+    key = os.environ["GEMINI_API_KEY"]
+    body = {"contents": [{"parts": [{"text": f"{ESTILO}\n\n{texto}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOZ}}}}}
+    for intento in range(8):
+        m = GEMINI_TTS[min(intento // 3, len(GEMINI_TTS) - 1)]
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+            json.dumps(body).encode(), {"x-goog-api-key": key, "Content-Type": "application/json"})
+        try:
+            d = json.load(urllib.request.urlopen(req, timeout=600))
+            p = d["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = np.frombuffer(base64.b64decode(p["data"]), dtype="<i2").astype(np.float32) / 32768
+            registro["tts_llamadas"] = registro.get("tts_llamadas", 0) + 1
+            registro["tts_modelo"] = m
+            return pcm
+        except urllib.error.HTTPError as e:
+            registro["tts_errores_" + str(e.code)] = registro.get("tts_errores_" + str(e.code), 0) + 1
+            print(f"TTS {m}: HTTP {e.code}", flush=True)
+            time.sleep(40 * (intento + 1) if e.code == 429 else 10)
+        except Exception as e:
+            print(f"TTS {m}: {e!r}"[:200], flush=True)
+            time.sleep(10)
+    raise RuntimeError("Gemini TTS no disponible")
+
+
+def bloques(escenas, max_chars=2400):
+    """Agrupa escenas consecutivas del mismo capítulo en bloques de lectura."""
+    res, cur, n = [], [], 0
+    for e in escenas:
+        if cur and (n + len(e["texto"]) > max_chars or e.get("capitulo") != cur[-1].get("capitulo")):
+            res.append(cur)
+            cur, n = [], 0
+        cur.append(e)
+        n += len(e["texto"]) + 1
+    if cur:
+        res.append(cur)
+    return res
+
+
+def alinear(audio_path, palabras):
+    """Devuelve (inicio, fin) de cada palabra conocida usando faster-whisper."""
+    from faster_whisper import WhisperModel
+    modelo = WhisperModel(os.environ.get("WHISPER_MODELO", "small"), device="cpu", compute_type="int8")
+    segs, _ = modelo.transcribe(audio_path, language="es", word_timestamps=True, beam_size=5,
+                                initial_prompt=" ".join(palabras[:60]))
+    oidas = [(w.start, w.end, norm(w.word)) for s in segs for w in s.words]
+    oidas = [o for o in oidas if o[2]]
+    a = [norm(p) for p in palabras]
+    b = [o[2] for o in oidas]
+    t = [None] * len(a)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            t[blk.a + k] = (oidas[blk.b + k][0], oidas[blk.b + k][1])
+    # interpola huecos
+    dur = sf.info(audio_path).duration
+    i = 0
+    while i < len(t):
+        if t[i] is None:
+            j = i
+            while j < len(t) and t[j] is None:
+                j += 1
+            ini = t[i - 1][1] if i > 0 else 0.0
+            fin = t[j][0] if j < len(t) else dur
+            paso = (fin - ini) / (j - i + 1)
+            for k in range(i, j):
+                t[k] = (ini + paso * (k - i + 0.5) - paso / 2, ini + paso * (k - i + 1))
+            i = j
+        i += 1
+    acierto = sum(1 for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()
+                  for _ in range(blk.size)) / max(1, len(a))
+    return t, acierto
+
+
+def via_gemini(escenas, adir, registro):
+    piezas, offset = [], 0.0
+    pal, pal_ref = [], []  # palabras y (escena, trozo)
+    trozos = {}
+    for e in escenas:
+        trozos[e["id"]] = trozos_subtitulo(e["texto"])
+        for ti, tx in enumerate(trozos[e["id"]]):
+            for w in tx.split():
+                pal.append(w)
+                pal_ref.append((e["id"], ti))
+    tiempos_pal = []
+    aciertos = []
+    for bi, bl in enumerate(bloques(escenas)):
+        texto = " ".join(e["texto"] for e in bl)
+        pcm = gemini_tts(texto, registro)
+        idx = np.where(np.abs(pcm) > 0.01)[0]
+        if len(idx):
+            pcm = pcm[max(0, idx[0] - 1200): idx[-1] + 4800]
+        bp = f"{adir}/bloque_{bi:03d}.wav"
+        sf.write(bp, pcm, SR)
+        mis = [w for e in bl for tx in trozos[e["id"]] for w in tx.split()]
+        t, ac = alinear(bp, mis)
+        aciertos.append(ac)
+        tiempos_pal += [(s + offset, f + offset) for s, f in t]
+        pausa = np.zeros(int(0.6 * SR), np.float32)
+        piezas += [pcm, pausa]
+        offset += len(pcm) / SR + 0.6
+        print(f"bloque {bi}: {len(pcm)/SR:.1f}s, alineación {ac:.0%}", flush=True)
+    audio = np.concatenate(piezas)
+    registro["alineacion_media"] = round(float(np.mean(aciertos)), 3)
+    # subtítulos y escenas
+    subs, esc_t = [], {}
+    k = 0
+    for e in escenas:
+        for ti, tx in enumerate(trozos[e["id"]]):
+            n = len(tx.split())
+            t0, t1 = tiempos_pal[k][0], tiempos_pal[k + n - 1][1]
+            subs.append({"t0": round(t0, 3), "t1": round(t1, 3), "texto": tx, "escena": e["id"]})
+            esc_t.setdefault(e["id"], [t0, t1])[1] = t1
+            k += n
+    return audio, subs, esc_t
+
+
+# ---------------------------------------------------------------- Kokoro
+def via_kokoro(escenas):
+    from kokoro import KPipeline
+    pipe = KPipeline(lang_code="e", repo_id="hexgrad/Kokoro-82M")
+    piezas, subs, esc_t, t = [], [], {}, 0.0
+    for e in escenas:
+        for tx in trozos_subtitulo(e["texto"]):
+            aud = [np.asarray(r.audio if hasattr(r, "audio") else r[2], dtype=np.float32)
+                   for r in pipe(tx, voice=KOKORO_VOZ, speed=KOKORO_VEL)]
+            a = np.concatenate(aud) if aud else np.zeros(int(0.3 * SR), np.float32)
+            idx = np.where(np.abs(a) > 0.01)[0]
+            if len(idx):
+                a = a[max(0, idx[0] - 240): idx[-1] + 480]
+            d = len(a) / SR
+            subs.append({"t0": round(t, 3), "t1": round(t + d, 3), "texto": tx, "escena": e["id"]})
+            esc_t.setdefault(e["id"], [t, t + d])[1] = t + d
+            p = 0.4 if tx.rstrip()[-1:] in ".!?…" else (0.16 if tx.rstrip()[-1:] in ",;:" else 0.06)
+            piezas += [a, np.zeros(int(p * SR), np.float32)]
+            t += d + p
+    return np.concatenate(piezas), subs, esc_t
+
+
+def main():
+    tdir = sys.argv[1]
+    escenas = json.load(open(f"{tdir}/escenas.json", encoding="utf-8"))["escenas"]
+    adir = f"{tdir}/medios/audio"
+    os.makedirs(adir, exist_ok=True)
+    registro = {"motor_pedido": MOTOR}
+    t0 = time.time()
+    motor = MOTOR
+    if motor == "gemini":
+        try:
+            audio, subs, esc_t = via_gemini(escenas, adir, registro)
+            registro["voz"] = f"Gemini TTS, voz {GEMINI_VOZ}"
+        except Exception as e:
+            print("Gemini TTS falló, uso Kokoro:", repr(e)[:200])
+            registro["fallo_gemini"] = repr(e)[:200]
+            motor = "kokoro"
+    if motor == "kokoro":
+        audio, subs, esc_t = via_kokoro(escenas)
+        registro["voz"] = f"Kokoro-82M, voz {KOKORO_VOZ}"
+    registro["motor_usado"] = motor
+    dur = len(audio) / SR
+    sf.write(f"{adir}/narracion.wav", audio, SR)
+    # cada escena dura desde su inicio hasta el inicio de la siguiente
+    ids = [e["id"] for e in escenas]
+    escenas_t = {}
+    for i, eid in enumerate(ids):
+        ini = 0.0 if i == 0 else escenas_t[ids[i - 1]]["t1"]
+        fin = esc_t[ids[i + 1]][0] - 0.05 if i + 1 < len(ids) else dur
+        fin = max(fin, ini + 1.2)
+        escenas_t[eid] = {"t0": round(ini, 3), "t1": round(fin, 3)}
+    registro["segundos_proceso"] = round(time.time() - t0, 1)
+    registro["duracion_audio"] = round(dur, 2)
+    json.dump({"audio": "medios/audio/narracion.wav", "duracion": round(dur, 3), "escenas": escenas_t,
+               "subs": subs, "registro": registro},
+              open(f"{tdir}/tiempos.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print(json.dumps(registro, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

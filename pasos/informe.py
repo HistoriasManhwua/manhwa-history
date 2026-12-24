@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Resume tiempos y datos del trabajo en trabajos/<id>/informe.md (sirve también de notas de la release)."""
+import glob, json, os, sys
+
+t, run = sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else ""
+L = []
+esc = json.load(open(f"{t}/escenas.json", encoding="utf-8"))
+L.append(f"# {esc.get('titulo') or esc['pedido']}\n")
+L.append(f"Pedido: `{esc['pedido']}` · Historia: `{esc['historia']}` · Escenas: {len(esc['escenas'])}\n")
+m = f"{t}/salida/montaje.json"
+if os.path.exists(m):
+    d = json.load(open(m))
+    L.append(f"- Duración: {d['duracion_s']/60:.2f} min ({d['duracion_s']:.1f} s)")
+    L.append(f"- Movimiento: {d['movimiento'].get('clip',0)} escenas animadas con IA, "
+             f"{d['movimiento'].get('2.5d',0)} con movimiento 2.5D (profundidad + paralaje + zoom)")
+    L.append(f"- Cortos verticales: {d['cortos']}")
+tm = json.load(open(f"{t}/tiempos.json", encoding="utf-8"))
+r = tm.get("registro", {})
+L.append(f"- Voz: {r.get('voz')} (proceso {r.get('segundos_proceso')} s"
+         + (f", alineación media {r['alineacion_media']:.0%}" if "alineacion_media" in r else "") + ")")
+g = f"{t}/registro_gemini.json"
+if os.path.exists(g):
+    d = json.load(open(g))
+    L.append(f"- Gemini (guion): {d['llamadas']} llamadas, {d['errores_cupo_429']} errores de cupo, "
+             f"modelos {d['modelos_usados']}")
+segs, disp, pasos = {"fichas": [], "escenas": [], "canal": []}, set(), set()
+for f in glob.glob(f"{t}/medios/tiempos_*.json"):
+    d = json.load(open(f))
+    segs[d["modo"]] += list(d["segundos"].values())
+    disp.add(d["dispositivo"]); pasos.add(d["pasos"])
+for k, v in segs.items():
+    if v:
+        L.append(f"- Imagen {k}: {len(v)} imágenes, media {sum(v)/len(v):.0f} s por imagen "
+                 f"({', '.join(sorted(disp))}, {', '.join(map(str, sorted(pasos)))} pasos)")
+k = glob.glob(f"{t}/medios/kaggle_tiempos.json")
+if k:
+    d = json.load(open(k[0]))
+    L.append(f"- Kaggle: {json.dumps(d, ensure_ascii=False)}")
+if run:
+    L.append(f"\nEjecución: https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{run}")
+L.append("\nModelos: Animagine XL 4.0 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), "
+         "Depth Anything V2 Small (Apache 2.0). Detalle de licencias en el README.")
+open(f"{t}/informe.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
+print("\n".join(L))

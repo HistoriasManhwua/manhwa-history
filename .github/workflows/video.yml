@@ -1,0 +1,207 @@
+name: Vídeo (guion, imágenes, voz y montaje)
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Ruta del pedido, por ejemplo pedidos/prueba-1min.json"
+        required: true
+  push:
+    branches: [main]
+    paths: ["pedidos/**.json"]
+permissions:
+  contents: write
+concurrency: { group: video, cancel-in-progress: false }
+env:
+  PY: "3.11"
+
+jobs:
+  guion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      pedido: ${{ steps.p.outputs.pedido }}
+      id: ${{ steps.p.outputs.id }}
+      motor: ${{ steps.p.outputs.motor }}
+      canal: ${{ steps.p.outputs.canal }}
+      escenas: ${{ steps.plan.outputs.escenas }}
+      n_escenas: ${{ steps.plan.outputs.n_escenas }}
+      fichas: ${{ steps.plan.outputs.fichas }}
+      n_fichas: ${{ steps.plan.outputs.n_fichas }}
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PY }}" }
+      - id: p
+        name: Qué pedido toca
+        run: |
+          P="${{ github.event.inputs.pedido }}"
+          if [ -z "$P" ]; then P=$(git diff --name-only HEAD~1 HEAD -- 'pedidos/*.json' | head -1); fi
+          test -f "$P" || { echo "No hay pedido"; exit 1; }
+          echo "pedido=$P" >> $GITHUB_OUTPUT
+          python -c "import json;d=json.load(open('$P'));print('id='+d['id']);print('motor='+d.get('motor_imagen','actions'));print('canal='+str(d.get('canal',False)).lower())" >> $GITHUB_OUTPUT
+          cat $GITHUB_OUTPUT
+      - name: Guion con Gemini
+        run: python pasos/guion.py "${{ steps.p.outputs.pedido }}"
+      - id: plan
+        run: python pasos/plan.py "trabajos/${{ steps.p.outputs.id }}" 20
+      - name: Guardar guion en el repo
+        run: |
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add historias trabajos && git commit -qm "Guion: ${{ steps.p.outputs.id }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+
+  fichas:
+    needs: guion
+    if: needs.guion.outputs.motor == 'actions'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { parte: "${{ fromJson(needs.guion.outputs.fichas) }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/acciones/preparar-ia
+      - name: Ficha de personaje (retrato de referencia)
+        run: python pasos/imagenes.py fichas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_fichas }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fichas-${{ matrix.parte }}
+          path: |
+            trabajos/${{ needs.guion.outputs.id }}/medios/fichas
+            trabajos/${{ needs.guion.outputs.id }}/medios/tiempos_*.json
+          retention-days: 30
+
+  escenas:
+    needs: [guion, fichas]
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { parte: "${{ fromJson(needs.guion.outputs.escenas) }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/acciones/preparar-ia
+      - uses: actions/download-artifact@v4
+        with: { pattern: "fichas-*", merge-multiple: true, path: "trabajos/${{ needs.guion.outputs.id }}/medios" }
+      - name: Imágenes de escena + profundidad
+        run: python pasos/imagenes.py escenas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_escenas }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: escenas-${{ matrix.parte }}
+          path: |
+            trabajos/${{ needs.guion.outputs.id }}/medios/imagenes
+            trabajos/${{ needs.guion.outputs.id }}/medios/tiempos_escenas_*.json
+          retention-days: 30
+
+  kaggle:
+    needs: guion
+    if: needs.guion.outputs.motor == 'kaggle'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PY }}" }
+      - run: pip install -q "kaggle>=2.2" && bash herramientas/kaggle_env.sh
+      - name: Imágenes y animación en GPU de Kaggle
+        run: python herramientas/kaggle_lote.py "trabajos/${{ needs.guion.outputs.id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kaggle
+          path: |
+            trabajos/${{ needs.guion.outputs.id }}/medios
+          retention-days: 30
+
+  canal:
+    needs: guion
+    if: needs.guion.outputs.canal == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      matrix: { parte: [0, 1] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/acciones/preparar-ia
+      - run: python pasos/imagenes.py canal "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes 2
+      - uses: actions/upload-artifact@v4
+        with: { name: "canal-${{ matrix.parte }}", path: "trabajos/${{ needs.guion.outputs.id }}/medios/canal" }
+
+  voz:
+    needs: guion
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PY }}" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q espeak-ng
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9" soundfile faster-whisper numpy
+      - name: Narración y tiempos
+        run: python pasos/voz.py "trabajos/${{ needs.guion.outputs.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voz
+          path: |
+            trabajos/${{ needs.guion.outputs.id }}/medios/audio/narracion.wav
+            trabajos/${{ needs.guion.outputs.id }}/tiempos.json
+
+  montaje:
+    needs: [guion, escenas, kaggle, voz, canal]
+    if: always() && needs.voz.result == 'success' && (needs.escenas.result == 'success' || needs.kaggle.result == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PY }}" }
+      - run: pip install -q numpy opencv-python-headless pillow
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/art }
+      - name: Reunir piezas
+        run: |
+          T="trabajos/${{ needs.guion.outputs.id }}"
+          mkdir -p $T/medios
+          for d in /tmp/art/*/; do
+            if [ -d "$d/medios" ] || [ -f "$d/tiempos.json" ]; then cp -r "$d"/. "$T/"; else cp -r "$d"/. "$T/medios/"; fi
+          done
+          find $T -maxdepth 3 | head -50
+      - name: Montaje
+        run: |
+          T="trabajos/${{ needs.guion.outputs.id }}"
+          M=$(python -c "import json;print(json.load(open('${{ needs.guion.outputs.pedido }}')).get('musica',''))")
+          python pasos/montaje.py "$T" ${M:+--musica "$M"}
+      - name: Imágenes del canal (avatar y banner)
+        if: needs.guion.outputs.canal == 'true'
+        run: python pasos/canal_imagenes.py "trabajos/${{ needs.guion.outputs.id }}"
+      - name: Informe y publicación
+        run: |
+          T="trabajos/${{ needs.guion.outputs.id }}"
+          python pasos/informe.py "$T" "${{ github.run_id }}"
+          TAG="video-${{ needs.guion.outputs.id }}-${{ github.run_number }}"
+          FILES="$T/salida/video.mp4 $(ls $T/salida/corto_*.mp4 2>/dev/null) $(ls $T/salida/canal_*.png 2>/dev/null) $T/salida/subs.ass"
+          gh release create "$TAG" $FILES --repo "${{ github.repository }}" \
+             --title "$(python -c "import json;print(json.load(open('$T/escenas.json'))['titulo'] or '${{ needs.guion.outputs.id }}')") (${{ needs.guion.outputs.id }})" \
+             --notes-file "$T/informe.md"
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > "$T/enlace_release.txt"
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$T/informe.md" "$T/enlace_release.txt" "$T/tiempos.json" && git commit -qm "Vídeo listo: ${{ needs.guion.outputs.id }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

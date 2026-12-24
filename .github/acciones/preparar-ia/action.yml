@@ -1,0 +1,18 @@
+name: Preparar IA en CPU
+description: Python, memoria de intercambio extra y librerías de difusión (CPU)
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: { python-version: "3.11" }
+    - name: Memoria de intercambio (SDXL en CPU necesita unos 17 GB)
+      shell: bash
+      run: |
+        sudo swapoff -a || true
+        sudo fallocate -l 14G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile
+        free -g
+    - name: Librerías
+      shell: bash
+      run: |
+        pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+        pip install -q diffusers transformers accelerate safetensors pillow numpy "huggingface_hub[hf_xet]"

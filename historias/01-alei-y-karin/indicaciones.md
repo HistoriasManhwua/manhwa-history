@@ -1,0 +1,11 @@
+# Indicaciones de Adrian para la historia 1 (no se pueden perder)
+
+- Protagonistas: Alei (narra en primera persona) y Karin. El resto de personajes (el primo de Alei, el amigo de Alei, la amiga mentirosa de Karin, la pareja que deja embarazada a Karin y luego la abandona) se nombran de forma coherente con el mundo.
+- Empieza en GUL, un pueblo de menos de 500 habitantes. Después: ciudad, universidad, extranjero, oficinas.
+- Orden de hechos: infancia; reencuentro de adultos; el primo (Alei se aparta para que su primo no sufra); Karin acepta al primo; vuelve; el amigo de Alei la pretende y ella lo acepta; Alei se centra en la universidad; ella vuelve otra vez; la amiga de Karin miente y los separa justo cuando Alei cree que por fin pueden construir algo estable; Karin tiene otro novio, vuelve a buscar a Alei; Alei descubre el embarazo por bromas de sus amigos; ruptura definitiva («siempre estaré si me necesitas, pero mi corazón se cerró para ti»); nace la hija de Karin; la pareja la abandona y se va del país; Karin trabaja en un centro comercial.
+- Alei: termina la carrera con excelentes resultados, trabaja y ahorra, máster en tecnología e inteligencia artificial, doctorado interdisciplinario en IA y ciencias computacionales, posdoctorado en una institución de prestigio, funda una empresa internacional de tecnología e IA, éxito internacional. Nunca vuelve a enamorarse.
+- MUY IMPORTANTE: Alei no lo consigue para demostrarle nada a Karin. Al principio el dolor lo empuja, pero luego descubre que tiene una vida propia que merece ser vivida.
+- Rasgos: Alei inteligente, reservado, sensible, muy perseverante; su defecto es anteponer la felicidad de los demás a la suya. Karin espontánea, afectuosa, emocionalmente contradictoria; años después comprende que quien siempre volvía ya no estará.
+- Tono: recuerdos sensoriales (su olor, sus ojos, su cabello, los lugares que compartían, los lugares tristes donde la vio con otros, las indiferencias, los desprecios, el amor, el estar presente).
+- Drama romántico realista, sin poderes ni regresión. Contenido personal y sensible: con respeto, sin morbo, sin culpar con crueldad a Karin; final sereno.
+- Duración objetivo del vídeo completo: 1 hora o más.

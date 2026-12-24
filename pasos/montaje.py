@@ -1,0 +1,203 @@
+#!/usr/bin/env python3
+"""Paso 4: montaje final con ffmpeg.
+
+- Cada escena dura lo que dura su narración.
+- Si la escena tiene clip animado (medios/clips/<id>.mp4, hecho con Wan en Kaggle) se usa ese clip.
+- Si no, se anima la imagen con movimiento 2.5D: mapa de profundidad + paralaje + zoom suave de cámara.
+- Subtítulos en MAYÚSCULAS, blancos con borde negro grueso, abajo, frase a frase.
+- Música opcional (musica/<archivo> con licencia apuntada en musica/LICENCIAS.md), muy baja bajo la voz.
+- Además del vídeo horizontal 16:9 genera cortos verticales 9:16 (máx. 59 s) a partir del mismo material.
+
+Uso: python pasos/montaje.py trabajos/<id> [--musica musica/archivo.mp3]
+"""
+import argparse, json, math, os, subprocess, sys
+import numpy as np
+import cv2
+
+W, H, FPS = 1920, 1080, 24
+FUENTE = os.environ.get("FUENTE_SUBS", "Luckiest Guy")
+
+
+def cargar_img(p, w, h):
+    im = cv2.cvtColor(cv2.imread(p, cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
+    return cv2.resize(im, (w, h), interpolation=cv2.INTER_LANCZOS4)
+
+
+def movimiento(idx, plano):
+    """Elige un movimiento de cámara variado según el plano."""
+    tipos = {"primer_plano": ["acercar", "acercar_lado"], "detalle": ["acercar", "alejar"],
+             "plano_general": ["paneo_der", "paneo_izq", "alejar"], "plano_medio": ["acercar_lado", "paneo_der", "acercar"],
+             "sobre_hombro": ["paneo_izq", "acercar"]}
+    op = tipos.get(plano, ["acercar", "paneo_der", "alejar", "paneo_izq"])
+    return op[idx % len(op)]
+
+
+def frames_25d(img_p, prof_p, n, tipo):
+    """Genera n fotogramas uint8 con paralaje por profundidad."""
+    M = 1.12  # margen para poder mover la cámara
+    bw, bh = int(W * M), int(H * M)
+    src = cargar_img(img_p, bw, bh)
+    if prof_p and os.path.exists(prof_p):
+        d = cv2.imread(prof_p, cv2.IMREAD_GRAYSCALE)
+        d = cv2.resize(d, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+        d = cv2.GaussianBlur(d, (0, 0), 3)
+        d = cv2.resize(d, (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255.0 - 0.5
+    else:
+        d = np.zeros((H, W), np.float32)
+    ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
+    cx, cy = W / 2, H / 2
+    xs -= cx
+    ys -= cy
+    for i in range(n):
+        u = i / max(1, n - 1)
+        u = 0.5 - 0.5 * math.cos(math.pi * u)  # suavizado
+        z, ox, oy, par = 1.0, 0.0, 0.0, 0.0
+        if tipo == "acercar":
+            z, par = 1.0 + 0.07 * u, 10 * u
+        elif tipo == "acercar_lado":
+            z, ox, par = 1.0 + 0.05 * u, 30 * u - 15, 14 * (u - 0.5)
+        elif tipo == "alejar":
+            z, par = 1.07 - 0.07 * u, 10 * (1 - u)
+        elif tipo == "paneo_der":
+            z, ox, par = 1.02, -60 + 120 * u, 22 * (u - 0.5)
+        elif tipo == "paneo_izq":
+            z, ox, par = 1.02, 60 - 120 * u, -22 * (u - 0.5)
+        mx = (xs / z + bw / 2 + ox + par * d).astype(np.float32)
+        my = (ys / z + bh / 2 + oy + 0.35 * abs(par) * d * (1 if tipo.startswith("acercar") else -1)).astype(np.float32)
+        yield cv2.remap(src, mx, my, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+def frames_clip(clip_p, n):
+    """Lee un clip animado, lo reescala y lo ajusta a n fotogramas (ralentiza un poco y congela al final)."""
+    p = subprocess.run(["ffmpeg", "-v", "error", "-i", clip_p, "-vf",
+                        f"scale={W}:{H}:flags=lanczos,fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                       capture_output=True, check=True)
+    fr = np.frombuffer(p.stdout, np.uint8).reshape(-1, H, W, 3)
+    m = len(fr)
+    estira = min(max(n / m, 1.0), 1.35)
+    for i in range(n):
+        j = min(int(i / estira), m - 1)
+        yield fr[j]
+
+
+def ass_tiempo(t):
+    h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+
+
+def escribir_ass(subs, ruta, w, h, tam, margen):
+    cab = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {w}
+PlayResY: {h}
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,{FUENTE},{tam},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,{max(5, tam // 9)},1,2,60,60,{margen},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lineas = []
+    for s in subs:
+        t = s["texto"].upper().replace("\n", " ")
+        lineas.append(f"Dialogue: 0,{ass_tiempo(s['t0'])},{ass_tiempo(s['t1'] + 0.08)},Sub,,0,0,0,,{t}")
+    open(ruta, "w", encoding="utf-8").write(cab + "\n".join(lineas) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("tdir")
+    ap.add_argument("--musica")
+    ap.add_argument("--salida", default=None)
+    a = ap.parse_args()
+    tdir = a.tdir
+    esc = json.load(open(f"{tdir}/escenas.json", encoding="utf-8"))
+    tm = json.load(open(f"{tdir}/tiempos.json", encoding="utf-8"))
+    med = f"{tdir}/medios"
+    sal = a.salida or f"{tdir}/salida"
+    os.makedirs(sal, exist_ok=True)
+
+    # 1. vídeo sin subtítulos (imagen en movimiento), fotograma a fotograma por tubería
+    base = f"{sal}/base.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
+                           "-pix_fmt", "yuv420p", base], stdin=subprocess.PIPE)
+    total_frames, usados = 0, {"clip": 0, "2.5d": 0, "sin_imagen": 0}
+    for i, e in enumerate(esc["escenas"]):
+        t = tm["escenas"][e["id"]]
+        fin_frame = round(t["t1"] * FPS)
+        n = max(1, fin_frame - total_frames)
+        clip = f"{med}/clips/{e['id']}.mp4"
+        img = f"{med}/imagenes/{e['id']}.png"
+        if os.path.exists(clip):
+            gen = frames_clip(clip, n); usados["clip"] += 1
+        elif os.path.exists(img):
+            gen = frames_25d(img, f"{med}/imagenes/{e['id']}_prof.png", n, movimiento(i, e.get("plano")))
+            usados["2.5d"] += 1
+        else:
+            gen = (np.zeros((H, W, 3), np.uint8) for _ in range(n)); usados["sin_imagen"] += 1
+        for f in gen:
+            ff.stdin.write(np.ascontiguousarray(f).tobytes())
+        total_frames += n
+        print(f"{e['id']} {n} fotogramas", flush=True)
+    ff.stdin.close()
+    ff.wait()
+
+    # 2. audio: narración + música opcional (muy baja y con fundidos)
+    audio = f"{tdir}/{tm['audio']}"
+    mezcla = f"{sal}/audio.m4a"
+    dur = total_frames / FPS
+    if a.musica and os.path.exists(a.musica):
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-stream_loop", "-1", "-i", a.musica,
+                        "-filter_complex",
+                        f"[1:a]volume=0.10,afade=t=in:d=3,afade=t=out:st={max(0, dur-4):.2f}:d=4[m];"
+                        f"[0:a]apad[v];[v][m]amix=inputs=2:duration=first:normalize=0,atrim=0:{dur:.3f}[o]",
+                        "-map", "[o]", "-c:a", "aac", "-b:a", "192k", mezcla], check=True)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-af", f"apad,atrim=0:{dur:.3f}",
+                        "-c:a", "aac", "-b:a", "192k", mezcla], check=True)
+
+    # 3. vídeo final horizontal con subtítulos
+    escribir_ass(tm["subs"], f"{sal}/subs.ass", W, H, 66, 62)
+    final = f"{sal}/video.mp4"
+    fdir = os.environ.get("DIR_FUENTES", "fuentes")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", base, "-i", mezcla, "-vf",
+                    f"ass={sal}/subs.ass:fontsdir={fdir}", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
+                    "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "-shortest", final], check=True)
+
+    # 4. cortos verticales 9:16: fondo desenfocado + imagen 16:9 en el centro + subtítulos
+    cortos = []
+    escenas_ids = [e["id"] for e in esc["escenas"]]
+    ini_idx = 0
+    while ini_idx < len(escenas_ids) and len(cortos) < int(os.environ.get("MAX_CORTOS", "6")):
+        t0 = tm["escenas"][escenas_ids[ini_idx]]["t0"]
+        fin_idx = ini_idx
+        while fin_idx + 1 < len(escenas_ids) and tm["escenas"][escenas_ids[fin_idx + 1]]["t1"] - t0 <= 58:
+            fin_idx += 1
+        t1 = tm["escenas"][escenas_ids[fin_idx]]["t1"]
+        if t1 - t0 >= 20:
+            cortos.append((t0, t1))
+        ini_idx = fin_idx + 1
+    for k, (t0, t1) in enumerate(cortos):
+        subs = [dict(s, t0=s["t0"] - t0, t1=s["t1"] - t0) for s in tm["subs"] if t0 <= s["t0"] < t1]
+        assv = f"{sal}/subs_corto{k+1}.ass"
+        escribir_ass(subs, assv, 1080, 1920, 74, 560)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-i", base,
+                        "-ss", f"{t0:.3f}", "-to", f"{t1:.3f}", "-i", mezcla, "-filter_complex",
+                        "[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+                        "boxblur=30:2,eq=brightness=-0.12[f];[b]scale=1080:-2[c];[f][c]overlay=0:(H-h)/2-80,"
+                        f"ass={assv}:fontsdir={fdir}[v]",
+                        "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "19",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                        f"{sal}/corto_{k+1}.mp4"], check=True)
+    os.remove(base)
+    info = {"duracion_s": round(dur, 2), "escenas": len(escenas_ids), "movimiento": usados, "cortos": len(cortos)}
+    json.dump(info, open(f"{sal}/montaje.json", "w"), indent=1)
+    print(json.dumps(info))
+
+
+if __name__ == "__main__":
+    main()
