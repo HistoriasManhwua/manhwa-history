@@ -106,6 +106,16 @@ jobs:
             if [ -d "$d/medios" ] || [ -f "$d/tiempos.json" ]; then cp -r "$d"/. "$T/"; else cp -r "$d"/. "$T/medios/"; fi
           done
           ls $T/medios/imagenes | wc -l
+      - name: Rehacer la voz (si el pedido de completar lo indica)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if python -c "import json,sys;sys.exit(0 if json.load(open('pedidos/completar.json')).get('rehacer_voz') else 1)"; then
+            sudo apt-get install -y -q espeak-ng
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "kokoro>=0.9" soundfile faster-whisper
+            bash herramientas/ejecutar.sh python pasos/voz.py "trabajos/${{ needs.revisar.outputs.id }}"
+          fi
       - name: Montaje
         run: |
           T="trabajos/${{ needs.revisar.outputs.id }}"

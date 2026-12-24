@@ -101,7 +101,12 @@ Style: Sub,{FUENTE},{tam},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lineas = []
-    for s in subs:
+    subs = sorted(subs, key=lambda x: x["t0"])
+    for i, s in enumerate(subs):
+        fin = s["t1"] + 0.08
+        if i + 1 < len(subs):
+            fin = min(fin, subs[i + 1]["t0"] - 0.02)  # nunca dos subtítulos a la vez
+        s = dict(s, t1=max(fin, s["t0"] + 0.3) - 0.08)
         t = s["texto"].upper().replace("\n", " ")
         lineas.append(f"Dialogue: 0,{ass_tiempo(s['t0'])},{ass_tiempo(s['t1'] + 0.08)},Sub,,0,0,0,,{t}")
     open(ruta, "w", encoding="utf-8").write(cab + "\n".join(lineas) + "\n")

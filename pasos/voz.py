@@ -22,8 +22,7 @@ GEMINI_VOZ = os.environ.get("GEMINI_VOZ", "Charon")
 GEMINI_TTS = [m for m in os.environ.get("GEMINI_TTS_MODELOS",
               "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts").split(",") if m]
 ESTILO = os.environ.get("VOZ_ESTILO",
-    "Narra en español, con voz masculina cálida y serena de narrador de audiolibro, tono íntimo y nostálgico, "
-    "ritmo pausado, respetando las pausas de las comas y los puntos. Lee exactamente este texto:")
+    "Lee con voz cálida, serena y nostálgica, a ritmo pausado:")
 KOKORO_VOZ = os.environ.get("KOKORO_VOZ", "em_alex")
 KOKORO_VEL = float(os.environ.get("KOKORO_VELOCIDAD", "0.92"))
 
@@ -160,6 +159,18 @@ def via_gemini(escenas, adir, registro):
         sf.write(bp, pcm, SR)
         mis = [w for e in bl for tx in trozos[e["id"]] for w in tx.split()]
         t, ac = alinear(bp, mis)
+        # Si el modelo leyó en voz alta algo antes del texto (por ejemplo las instrucciones de estilo),
+        # se recorta: el audio empieza justo antes de la primera palabra del guion.
+        inicio = max(0.0, t[0][0] - 0.25)
+        if inicio > 0.8:
+            print(f"bloque {bi}: recorto {inicio:.1f}s iniciales que no son del guion", flush=True)
+            registro["recortes_inicio_s"] = registro.get("recortes_inicio_s", 0) + round(inicio, 1)
+            pcm = pcm[int(inicio * SR):]
+            sf.write(bp, pcm, SR)
+            t = [(a_ - inicio, b_ - inicio) for a_, b_ in t]
+        fin = t[-1][1] + 0.6
+        if len(pcm) / SR - fin > 1.0:
+            pcm = pcm[:int(fin * SR)]
         aciertos.append(ac)
         tiempos_pal += [(s + offset, f + offset) for s, f in t]
         pausa = np.zeros(int(0.6 * SR), np.float32)
