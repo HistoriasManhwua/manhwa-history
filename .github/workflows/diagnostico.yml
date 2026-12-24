@@ -30,6 +30,12 @@ jobs:
           echo '```' >> $R
           python herramientas/gemini_modelos.py >> $R 2>&1 || echo "ERROR al listar modelos" >> $R
           echo '```' >> $R
+          echo '## Sonda modelos Gemini (plan gratuito)' >> $R
+          echo '```' >> $R
+          python herramientas/gemini_sonda.py "gemini-3.1-pro-preview,gemini-2.5-pro,gemini-3.5-flash,gemini-3-flash-preview,gemini-2.5-flash" \
+            "gemini-3.1-flash-image,gemini-2.5-flash-image,gemini-3-pro-image" \
+            "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts" >> $R 2>&1 || true
+          echo '```' >> $R
           echo '## Cuota Kaggle' >> $R
           echo '```' >> $R
           kaggle quota >> $R 2>&1 || true
@@ -37,7 +43,7 @@ jobs:
           echo '## Sonda GPU Kaggle' >> $R
           echo '```' >> $R
           python herramientas/kaggle_run.py --script kaggle/sonda/sonda.py --slug mh-sonda \
-             --salida /tmp/sonda --horas 1 --estado /tmp/sonda_estado.json >> /tmp/sonda.log 2>&1 || true
+             --salida /tmp/sonda --horas 1 --acelerador "${ACEL:-NvidiaTeslaT4}" --estado /tmp/sonda_estado.json >> /tmp/sonda.log 2>&1 || true
           tail -c 4000 /tmp/sonda.log >> $R
           cat /tmp/sonda/sonda.json >> $R 2>/dev/null || echo "sin sonda.json" >> $R
           echo '```' >> $R

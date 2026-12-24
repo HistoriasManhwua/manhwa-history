@@ -59,7 +59,8 @@ def main():
 
     estado = {"kernel": a.slug, "inicio": time.time()}
     t0 = time.time()
-    print(kaggle("kernels", "push", "-p", tmp, check=False)[-2000:])
+    extra = [] if a.sin_gpu else ["--accelerator", a.acelerador]
+    print(kaggle("kernels", "push", "-p", tmp, *extra, check=False)[-2000:])
     ultimo = ""
     while True:
         time.sleep(60)
