@@ -1,0 +1,24 @@
+name: Mejorar imagen (Real-ESRGAN x4)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["portada/ref*.png"]
+permissions:
+  contents: write
+jobs:
+  mejorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          pip install -q --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q --no-cache-dir spandrel opencv-python-headless numpy
+          curl -sSLf -o /tmp/x4.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
+          for f in portada/ref*.png; do python portada/mejorar.py /tmp/x4.pth "$f" "${f%.png}_x4.png"; done
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add portada && git commit -qm "Portada: imagen mejorada x4" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
