@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/acciones/preparar-ia
-      - run: python pasos/imagenes.py canal /tmp/canal --parte ${{ matrix.parte }} --partes 5
+      - run: bash herramientas/ejecutar.sh python pasos/imagenes.py canal /tmp/canal --parte ${{ matrix.parte }} --partes 5
       - uses: actions/upload-artifact@v4
         with: { name: "canal-${{ matrix.parte }}", path: /tmp/canal/medios/canal }
   componer:

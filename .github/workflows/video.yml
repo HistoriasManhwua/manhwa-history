@@ -44,7 +44,7 @@ jobs:
           python -c "import json;d=json.load(open('$P'));print('id='+d['id']);print('motor='+d.get('motor_imagen','actions'));print('canal='+str(d.get('canal',False)).lower())" >> $GITHUB_OUTPUT
           cat $GITHUB_OUTPUT
       - name: Guion con Gemini
-        run: python pasos/guion.py "${{ steps.p.outputs.pedido }}"
+        run: bash herramientas/ejecutar.sh python pasos/guion.py "${{ steps.p.outputs.pedido }}"
       - id: plan
         run: python pasos/plan.py "trabajos/${{ steps.p.outputs.id }}" 20
       - name: Guardar guion en el repo
@@ -66,7 +66,7 @@ jobs:
         with: { ref: main }
       - uses: ./.github/acciones/preparar-ia
       - name: Ficha de personaje (retrato de referencia)
-        run: python pasos/imagenes.py fichas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_fichas }}
+        run: bash herramientas/ejecutar.sh python pasos/imagenes.py fichas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_fichas }}
       - uses: actions/upload-artifact@v4
         with:
           name: fichas-${{ matrix.parte }}
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { pattern: "fichas-*", merge-multiple: true, path: "trabajos/${{ needs.guion.outputs.id }}/medios" }
       - name: Imágenes de escena + profundidad
-        run: python pasos/imagenes.py escenas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_escenas }}
+        run: bash herramientas/ejecutar.sh python pasos/imagenes.py escenas "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes ${{ needs.guion.outputs.n_escenas }}
       - uses: actions/upload-artifact@v4
         with:
           name: escenas-${{ matrix.parte }}
@@ -138,7 +138,7 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile faster-whisper numpy
       - name: Narración y tiempos
-        run: python pasos/voz.py "trabajos/${{ needs.guion.outputs.id }}"
+        run: bash herramientas/ejecutar.sh python pasos/voz.py "trabajos/${{ needs.guion.outputs.id }}"
       - uses: actions/upload-artifact@v4
         with:
           name: voz
@@ -173,7 +173,7 @@ jobs:
         run: |
           T="trabajos/${{ needs.guion.outputs.id }}"
           M=$(python -c "import json;print(json.load(open('${{ needs.guion.outputs.pedido }}')).get('musica',''))")
-          python pasos/montaje.py "$T" ${M:+--musica "$M"}
+          bash herramientas/ejecutar.sh python pasos/montaje.py "$T" ${M:+--musica "$M"}
       - name: Informe y publicación
         run: |
           T="trabajos/${{ needs.guion.outputs.id }}"

@@ -4,7 +4,7 @@
  "minutos_historia_completa": 70,
  "capitulos_historia": 14,
  "motor_imagen": "actions",
- "canal": true,
+ "canal": false,
  "prueba": {
   "titulo": "El reencuentro",
   "etapa": "joven",
