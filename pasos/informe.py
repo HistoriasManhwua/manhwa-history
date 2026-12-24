@@ -26,6 +26,8 @@ if os.path.exists(g):
 segs, disp, pasos = {"fichas": [], "escenas": [], "canal": []}, set(), set()
 for f in glob.glob(f"{t}/medios/tiempos_*.json"):
     d = json.load(open(f))
+    if d.get("modo") not in segs:
+        continue  # p. ej. tiempos_clips_*.json, que se resumen más abajo
     segs[d["modo"]] += list(d["segundos"].values())
     disp.add(d["dispositivo"]); pasos.add(d["pasos"])
 for k, v in segs.items():
