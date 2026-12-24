@@ -1,8 +1,8 @@
 """Cliente mínimo de la API gratuita de Gemini, con reintentos y recuento de errores de cupo."""
 import json, os, time, urllib.request, urllib.error
 
-PREFERENCIA = ["gemini-3.1-pro-preview", "gemini-2.5-pro", "gemini-pro-latest", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite",
-               "gemini-2.0-flash", "gemini-flash-lite-latest", "gemini-2.0-flash-lite"]
+PREFERENCIA = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-flash-latest",
+               "gemini-3.1-pro-preview", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"]
 BASE = "https://generativelanguage.googleapis.com/v1beta"
 
 class Gemini:
@@ -49,9 +49,10 @@ class Gemini:
         if sistema:
             body["systemInstruction"] = {"parts": [{"text": sistema}]}
         ultimo = None
+        lista = self.modelos if calidad else [m for m in self.modelos if "pro" not in m] or self.modelos
+        im, fallos = 0, 0
         for intento in range(max_intentos):
-            lista = self.modelos if calidad else [m for m in self.modelos if "pro" not in m] or self.modelos
-            modelo = lista[min(intento // 2, len(lista) - 1)]
+            modelo = lista[min(im, len(lista) - 1)]
             self.reg["llamadas"] += 1
             try:
                 d = self._req(f"{BASE}/models/{modelo}:generateContent", body)
@@ -65,12 +66,18 @@ class Gemini:
                 return res
             except urllib.error.HTTPError as e:
                 ultimo = f"HTTP {e.code}"
+                cuerpo = e.read().decode(errors="ignore")
+                fallos += 1
                 if e.code == 429:
                     self.reg["errores_cupo_429"] += 1
-                    espera = 30 * (intento + 1)
+                    espera = 20 * fallos
+                    if "limit: 0" in cuerpo or fallos >= 2:
+                        im, fallos, espera = im + 1, 0, 2
                 else:
                     self.reg["otros_errores"] += 1
-                    espera = 10
+                    espera = 5
+                    if e.code in (400, 403, 404) or fallos >= 2:
+                        im, fallos = im + 1, 0
                 print(f"Gemini {modelo}: {ultimo}, reintento en {espera}s", flush=True)
                 self._guardar()
                 time.sleep(espera)
