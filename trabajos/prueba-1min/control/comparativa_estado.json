@@ -1,7 +1,7 @@
 {
- "kernel": "mh-comparativa",
- "inicio": 1798103871.3352678,
- "estado_kaggle": "<usuario>/mh-comparativa has status \"KernelWorkerStatus.COMPLETE\"",
- "minutos": 12.1,
+ "kernel": "mh-comparativa-2",
+ "inicio": 1798110927.9847162,
+ "estado_kaggle": "<usuario>/mh-comparativa-2 has status \"KernelWorkerStatus.COMPLETE\"",
+ "minutos": 26.2,
  "resultado": "ok"
 }
