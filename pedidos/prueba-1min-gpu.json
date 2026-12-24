@@ -1,0 +1,9 @@
+{
+ "id": "prueba-1min-gpu",
+ "historia": "01-alei-y-karin",
+ "reutilizar": "prueba-1min",
+ "motor_imagen": "kaggle",
+ "modelo_imagen": "stabilityai/stable-diffusion-xl-base-1.0",
+ "animar": "todas",
+ "canal": false
+}

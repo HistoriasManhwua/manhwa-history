@@ -24,7 +24,8 @@ ESTILO = ("korean webtoon style, modern korean manhwa, korean characters, semi-r
 NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, fewer digits, extra digits, "
             "text, speech bubble, letters, logo, signature, watermark, username, error, cropped, jpeg artifacts, "
             "worst quality, low quality, low score, bad score, average score, blurry, deformed face, "
-            "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed")
+            "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed, "
+            "clone, duplicate person, twins, character sheet, reference sheet")
 PLANOS = {
     "primer_plano": "close-up, face focus, upper body",
     "plano_medio": "medium shot, cowboy shot",
@@ -84,11 +85,40 @@ class Generador:
         from diffusers import StableDiffusionXLPipeline
         te = StableDiffusionXLPipeline.from_pretrained(MODELO, unet=None, vae=None, torch_dtype=self.dtype,
                                                        use_safetensors=True).to(self.dev)
-        with self.torch.inference_mode():
+        torch = self.torch
+
+        def trozos(texto):
+            """Codifica un texto largo por trozos de 75 tokens (sin cortar el prompt a 77 tokens)."""
+            ids1 = te.tokenizer(texto, add_special_tokens=False).input_ids
+            ids2 = te.tokenizer_2(texto, add_special_tokens=False).input_ids
+            n = max(1, -(-max(len(ids1), len(ids2)) // 75))
+            return ids1, ids2, n
+
+        def codifica(texto, n):
+            ids1, ids2, _ = trozos(texto)
+            embs, pooled = [], None
+            for c in range(n):
+                partes = []
+                for tok, enc, ids in ((te.tokenizer, te.text_encoder, ids1), (te.tokenizer_2, te.text_encoder_2, ids2)):
+                    trozo = ids[c * 75:(c + 1) * 75]
+                    pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
+                    x = [tok.bos_token_id] + trozo + [tok.eos_token_id]
+                    x = x + [pad] * (77 - len(x))
+                    out = enc(torch.tensor([x], device=self.dev), output_hidden_states=True)
+                    partes.append(out.hidden_states[-2])
+                    if enc is te.text_encoder_2 and c == 0:
+                        pooled = out[0]
+                embs.append(torch.cat(partes, dim=-1))
+            return torch.cat(embs, dim=1), pooled
+
+        with torch.inference_mode():
             for p in prompts:
                 if p not in self.emb:
-                    self.emb[p] = te.encode_prompt(prompt=p, negative_prompt=NEGATIVO, device=self.dev,
-                                                   num_images_per_prompt=1, do_classifier_free_guidance=True)
+                    n = max(trozos(p)[2], trozos(NEGATIVO)[2])
+                    pe, ppe = codifica(p, n)
+                    npe, nppe = codifica(NEGATIVO, n)
+                    self.emb[p] = (pe, npe, ppe, nppe)
+                    print(f"prompt en {n} trozos de 75 tokens", flush=True)
         del te
         gc.collect()
 

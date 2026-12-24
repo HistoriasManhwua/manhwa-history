@@ -38,7 +38,25 @@ if k:
     L.append(f"- Kaggle: {json.dumps(d, ensure_ascii=False)}")
 if run:
     L.append(f"\nEjecución: https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{run}")
-L.append("\nModelos: Animagine XL 4.0 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), "
-         "Depth Anything V2 Small (Apache 2.0). Detalle de licencias en el README.")
+ped = {}
+for f in os.listdir("pedidos"):
+    if f.endswith(".json"):
+        try:
+            d = json.load(open(f"pedidos/{f}"))
+            if d.get("id") == esc["pedido"]:
+                ped = d
+        except Exception:
+            pass
+modelo = ped.get("modelo_imagen") or "cagliostrolab/animagine-xl-4.0"
+L.append(f"\nModelo de imagen: {modelo} (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), "
+         "Depth Anything V2 Small (Apache 2.0)"
+         + (", Wan 2.2 TI2V-5B (Apache 2.0)" if ped.get("motor_imagen") == "kaggle" else "")
+         + ". Detalle de licencias en el README.")
+for f in sorted(glob.glob(f"{t}/medios/tiempos_clips_*.json")):
+    d = json.load(open(f))
+    v = [x for k, x in d["segundos"].items() if not k.endswith("_fallo")]
+    if v:
+        L.append(f"- Animación Wan (GPU {d['parte']}): {len(v)} clips, media {sum(v)/len(v):.0f} s por clip "
+                 f"({d['res']}, {d['pasos']} pasos)")
 open(f"{t}/informe.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
 print("\n".join(L))
