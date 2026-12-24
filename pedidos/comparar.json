@@ -1,0 +1,9 @@
+{
+ "trabajo": "prueba-1min",
+ "escenas": ["e0003", "e0006", "e0012"],
+ "modelos": [
+  {"id": "animagine", "tipo": "sdxl", "repo": "cagliostrolab/animagine-xl-4.0", "etiqueta": "Animagine XL 4.0 | OpenRAIL++-M"},
+  {"id": "sdxlbase", "tipo": "sdxl", "repo": "stabilityai/stable-diffusion-xl-base-1.0", "etiqueta": "SDXL base 1.0 | OpenRAIL++-M"},
+  {"id": "flux", "tipo": "flux", "repo": "black-forest-labs/FLUX.1-schnell", "etiqueta": "FLUX.1-schnell nf4 | Apache 2.0"}
+ ]
+}
