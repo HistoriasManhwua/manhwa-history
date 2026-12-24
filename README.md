@@ -97,4 +97,19 @@ Diagnóstico: cambiar `pedidos/diagnostico.txt` (o lanzar el flujo «Diagnóstic
 
 ## Tiempos medidos
 
-(Se completa con cada prueba; ver también `trabajos/<id>/informe.md`.)
+Prueba de 1 minuto (`pedidos/prueba-1min.json`, 15 escenas, diciembre de 2026), sin GPU de Kaggle (cuenta sin verificar):
+
+| Paso | Dónde | Tiempo real |
+|---|---|---|
+| Biblia + capítulo de prueba + escenas | Gemini Flash (gratuito) | unos 15 min la primera vez (8 errores de cupo con reintentos); después se reutiliza |
+| Ficha de personaje 1024x1024, 28 pasos | CPU de GitHub Actions | media 47 min por imagen |
+| Imagen de escena 1344x768, 28 pasos, IP-Adapter | CPU de GitHub Actions | media 36 min por imagen (unas 1 h 45 min en total con 15 trabajos en paralelo) |
+| Imágenes del canal (5 bases) | CPU de GitHub Actions | 28 a 51 min por imagen |
+| Voz (Gemini TTS) + alineación whisper medium | CPU de GitHub Actions | 72 s para 1 minuto de audio, alineación 96 % |
+| Montaje 2.5D + subtítulos + 2 cortos | CPU de GitHub Actions | unos 3 min |
+| Animación Wan 2.2 en Kaggle | T4 | sin medir todavía (requiere la verificación por teléfono) |
+
+Lecciones de la prueba:
+- La CPU de GitHub sirve para pruebas y para las imágenes del canal, pero es demasiado lenta para iterar la calidad y para un vídeo de 1 hora: hace falta la GPU de Kaggle.
+- Gemini TTS a veces lee en voz alta las instrucciones de estilo: por eso se le envía solo el texto, se recorta lo que lea antes del guion y, si la alineación baja del 85 %, se pide otra lectura (y si no mejora, se usa Kokoro).
+- Si una escena falla (por ejemplo, el runner se queda sin memoria), el flujo **Completar vídeo** (`pedidos/completar.json`) reutiliza todo lo ya generado en una ejecución anterior, rehace solo lo que falte y publica de nuevo.
