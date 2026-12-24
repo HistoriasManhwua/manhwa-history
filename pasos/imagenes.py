@@ -190,7 +190,8 @@ def main():
     gen = Generador()
 
     if a.modo == "fichas":
-        usadas = sorted({resolver(k, pers) for e in esc["escenas"] for k in e.get("personajes", [])} - {None})
+        usadas = sorted({resolver(e["personajes"][0], pers) for e in esc["escenas"]
+                     if len(e.get("personajes", [])) == 1 and e.get("plano") != "detalle"} - {None})
         mias = reparto(usadas, a.parte, a.partes)
         ptxt = {k: (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, "
                     f"neutral expression, simple background, white background, {ESTILO}, {CALIDAD}") for k in mias}

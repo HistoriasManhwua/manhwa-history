@@ -8,7 +8,8 @@ esc = json.load(open(f"{tdir}/escenas.json", encoding="utf-8"))
 biblia = json.load(open(f"historias/{esc['historia']}/biblia.json", encoding="utf-8"))
 from imagenes import personajes_de, resolver
 pers = personajes_de(biblia)
-claves = sorted({resolver(k, pers) for e in esc["escenas"] for k in e.get("personajes", [])} - {None})
+claves = sorted({resolver(e["personajes"][0], pers) for e in esc["escenas"]
+                     if len(e.get("personajes", [])) == 1 and e.get("plano") != "detalle"} - {None})
 n_esc = len(esc["escenas"])
 p_esc = max(1, min(max_partes, n_esc))
 p_fic = max(1, min(max_partes, len(claves)))
