@@ -7,7 +7,7 @@ on:
         required: true
   push:
     branches: [main]
-    paths: ["pedidos/**.json", "!pedidos/completar.json"]
+    paths: ["pedidos/**.json", "!pedidos/completar.json", "!pedidos/comparar.json"]
 permissions:
   contents: write
 concurrency: { group: video, cancel-in-progress: false }
