@@ -70,7 +70,7 @@ def frames_25d(img_p, prof_p, n, tipo):
 def frames_clip(clip_p, n):
     """Lee un clip animado, lo reescala y lo ajusta a n fotogramas (ralentiza un poco y congela al final)."""
     p = subprocess.run(["ffmpeg", "-v", "error", "-i", clip_p, "-vf",
-                        f"scale={W}:{H}:flags=lanczos,fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                        f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                        capture_output=True, check=True)
     fr = np.frombuffer(p.stdout, np.uint8).reshape(-1, H, W, 3)
     m = len(fr)

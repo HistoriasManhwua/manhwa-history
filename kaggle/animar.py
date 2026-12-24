@@ -17,6 +17,7 @@ MODELO = os.environ.get("MODELO_VIDEO", "Wan-AI/Wan2.2-TI2V-5B-Diffusers")
 ALTO, ANCHO = int(os.environ.get("WAN_ALTO", "480")), int(os.environ.get("WAN_ANCHO", "832"))
 FRAMES = int(os.environ.get("WAN_FRAMES", "73"))       # 73 fotogramas a 24 fps = 3 s
 PASOS = int(os.environ.get("WAN_PASOS", "30"))
+MAX_FRAMES = int(os.environ.get("WAN_MAX_FRAMES", "97"))  # 4 s
 NEG = ("static, still image, frozen, blurry, distorted face, deformed hands, extra fingers, text, watermark, "
        "subtitles, low quality, jpeg artifacts, flicker, morphing, overexposed")
 ESTILO = "anime style animation, consistent character, smooth natural motion, same art style as the first frame, "
@@ -64,6 +65,7 @@ def clips(tdir, parte, partes, criterio):
     pipe = WanImageToVideoPipeline.from_pretrained(MODELO, vae=vae, text_encoder=None, tokenizer=None,
                                                    torch_dtype=torch.float16)
     pipe.to("cuda")
+    pipe.vae.enable_tiling()
     pipe.set_progress_bar_config(disable=True)
     neg = torch.load(f"{tdir}/medios/emb/_neg.pt").to("cuda", torch.float16)
     os.makedirs(f"{tdir}/medios/clips", exist_ok=True)
@@ -75,11 +77,22 @@ def clips(tdir, parte, partes, criterio):
             continue
         img = Image.open(img_p).convert("RGB").resize((ANCHO, ALTO), Image.LANCZOS)
         emb = torch.load(f"{tdir}/medios/emb/{e['id']}.pt").to("cuda", torch.float16)
+        # fotogramas según lo que dura la escena (24 fps; el montaje puede estirar hasta 1,35x)
+        nf = FRAMES
+        if e.get("dur"):
+            nf = int(min(MAX_FRAMES, max(FRAMES, e["dur"] * 24 / 1.3)))
+            nf = (nf - 1) // 4 * 4 + 1
         t0 = time.time()
         with torch.inference_mode():
             fr = pipe(image=img, prompt_embeds=emb, negative_prompt_embeds=neg, height=ALTO, width=ANCHO,
-                      num_frames=FRAMES, num_inference_steps=PASOS, guidance_scale=5.0,
+                      num_frames=nf, num_inference_steps=PASOS, guidance_scale=5.0,
                       generator=torch.Generator("cpu").manual_seed(abs(hash(e["id"])) % 2**31)).frames[0]
+        import numpy as np
+        arr = np.asarray(fr)
+        if not np.isfinite(arr).all() or arr.mean() < 0.02:
+            print(f"clip {e['id']}: salida vacía o NaN (fp16), se descarta", flush=True)
+            tiempos[e["id"] + "_fallo"] = round(time.time() - t0, 1)
+            continue
         export_to_video(fr, dst, fps=24)
         tiempos[e["id"]] = round(time.time() - t0, 1)
         print(f"clip {e['id']}: {tiempos[e['id']]:.0f}s", flush=True)

@@ -18,6 +18,8 @@ td = "trabajo"
 ngpu = int(subprocess.run("nvidia-smi -L | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or 1)
 marcas = {"gpus": ngpu}
 
+if cfg.get("modelo_imagen"):
+    os.environ["MODELO_IMAGEN"] = cfg["modelo_imagen"]
 t = time.time()
 sh(f"python pasos/imagenes.py fichas {td}")
 marcas["fichas_min"] = round((time.time() - t) / 60, 1)

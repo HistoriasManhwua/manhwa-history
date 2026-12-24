@@ -134,6 +134,18 @@ def main():
     hdir = f"historias/{hist}"
     tdir = f"trabajos/{pid}"
     os.makedirs(tdir, exist_ok=True)
+    if pedido.get("reutilizar") and not os.path.exists(f"{tdir}/escenas.json"):
+        # reutiliza el guion de otro trabajo (mismo texto y escenas) para comparar solo imagen/animación
+        import shutil
+        src = f"trabajos/{pedido['reutilizar']}"
+        for f in os.listdir(src):
+            if f.endswith((".json", ".md")) and f not in ("tiempos.json", "informe.md"):
+                shutil.copy(f"{src}/{f}", f"{tdir}/{f}")
+        d = cargar(f"{tdir}/escenas.json")
+        d["pedido"] = pid
+        guardar(f"{tdir}/escenas.json", d)
+        print("Guion reutilizado de", src)
+        return
     g = Gemini(registro_path=f"{tdir}/registro_gemini.json")
     print("Modelos Gemini en orden de preferencia:", g.modelos)
 

@@ -17,6 +17,14 @@ pedido = next((json.load(open(f"pedidos/{f}")) for f in os.listdir("pedidos")
                if f.endswith(".json") and json.load(open(f"pedidos/{f}")).get("id") == pid), {})
 n = len(esc["escenas"])
 tam = -(-n // a.lotes)
+# duración prevista de cada escena (de una narración ya hecha, si existe) para ajustar la animación
+for cand in [f"{a.tdir}/tiempos.json"] + ([f"trabajos/{pedido['reutilizar']}/tiempos.json"] if pedido.get("reutilizar") else []):
+    if os.path.exists(cand):
+        tm = json.load(open(cand, encoding="utf-8"))["escenas"]
+        for e in esc["escenas"]:
+            if e["id"] in tm:
+                e["dur"] = round(tm[e["id"]]["t1"] - tm[e["id"]]["t0"], 2)
+        break
 sub = dict(esc, escenas=esc["escenas"][a.lote * tam:(a.lote + 1) * tam])
 biblia_p = f"historias/{esc['historia']}/biblia.json"
 datos = {
@@ -26,7 +34,8 @@ datos = {
         "pasos/imagenes.py": open("pasos/imagenes.py", encoding="utf-8").read(),
         "kaggle/animar.py": open("kaggle/animar.py", encoding="utf-8").read(),
     },
-    "config": {"animar": pedido.get("animar", "importantes"), "wan": pedido.get("wan", {})},
+    "config": {"animar": pedido.get("animar", "importantes"), "wan": pedido.get("wan", {}),
+               "modelo_imagen": pedido.get("modelo_imagen", "")},
 }
 os.makedirs("/tmp/kg", exist_ok=True)
 json.dump(datos, open("/tmp/kg/datos.json", "w"), ensure_ascii=False)
