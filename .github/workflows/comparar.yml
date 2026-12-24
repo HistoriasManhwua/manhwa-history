@@ -1,0 +1,31 @@
+name: Comparativa de modelos de imagen (Kaggle GPU)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pedidos/comparar.json"]
+permissions:
+  contents: write
+jobs:
+  comparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q "kaggle>=2.2" && bash herramientas/kaggle_env.sh
+      - run: python herramientas/comparar.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: comparativa, path: /tmp/cmp/x, retention-days: 30 }
+      - name: Guardar mosaico
+        if: always()
+        run: |
+          sed -i "s/${KAGGLE_USERNAME}/<usuario>/g" trabajos/*/control/comparativa_* 2>/dev/null || true
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add trabajos/*/control && git commit -qm "Comparativa de modelos de imagen" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
