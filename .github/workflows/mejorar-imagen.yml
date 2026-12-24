@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["portada/ref*.png"]
+    paths: ["portada/ref*.png", ".github/workflows/mejorar-imagen.yml"]
 permissions:
   contents: write
 jobs:
@@ -18,7 +18,7 @@ jobs:
           pip install -q --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q --no-cache-dir spandrel opencv-python-headless numpy
           curl -sSLf -o /tmp/x4.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
-          for f in portada/ref*.png; do python portada/mejorar.py /tmp/x4.pth "$f" "${f%.png}_x4.png"; done
+          for f in portada/ref*.png; do case "$f" in *_x4.png) continue;; esac; [ -f "${f%.png}_x4.png" ] && continue; python portada/mejorar.py /tmp/x4.pth "$f" "${f%.png}_x4.png"; done
           git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
           git add portada && git commit -qm "Portada: imagen mejorada x4" || true
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
