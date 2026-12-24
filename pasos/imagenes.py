@@ -17,12 +17,14 @@ import argparse, gc, hashlib, json, os, time
 
 MODELO = os.environ.get("MODELO_IMAGEN", "cagliostrolab/animagine-xl-4.0")
 CALIDAD = "masterpiece, high score, great score, absurdres"
-ESTILO = ("anime screencap, modern manhwa style, clean lineart, soft cel shading, soft natural lighting, "
-          "detailed background, cinematic composition")
+# 24/12/2026: Adrian quiere estilo coreano (webtoon/manhwa coreano), no anime japonés
+ESTILO = ("korean webtoon style, modern korean manhwa, korean characters, semi-realistic proportions, "
+          "beautiful detailed face, detailed eyes, clean lineart, soft painterly shading, soft natural lighting, "
+          "detailed korean background, cinematic composition")
 NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, fewer digits, extra digits, "
             "text, speech bubble, letters, logo, signature, watermark, username, error, cropped, jpeg artifacts, "
             "worst quality, low quality, low score, bad score, average score, blurry, deformed face, "
-            "multiple views, comic panels, split screen, nsfw, chibi")
+            "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed")
 PLANOS = {
     "primer_plano": "close-up, face focus, upper body",
     "plano_medio": "medium shot, cowboy shot",
@@ -194,7 +196,7 @@ def main():
                      if len(e.get("personajes", [])) == 1 and e.get("plano") != "detalle"} - {None})
         mias = reparto(usadas, a.parte, a.partes)
         ptxt = {k: (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, "
-                    f"neutral expression, simple background, white background, {ESTILO}, {CALIDAD}") for k in mias}
+                    f"neutral expression, simple background, soft grey gradient background, {ESTILO}, {CALIDAD}") for k in mias}
         gen.codificar(list(ptxt.values()))
         gen.cargar(con_ip=False)
         for k in mias:

@@ -9,3 +9,4 @@
 - Tono: recuerdos sensoriales (su olor, sus ojos, su cabello, los lugares que compartían, los lugares tristes donde la vio con otros, las indiferencias, los desprecios, el amor, el estar presente).
 - Drama romántico realista, sin poderes ni regresión. Contenido personal y sensible: con respeto, sin morbo, sin culpar con crueldad a Karin; final sereno.
 - Duración objetivo del vídeo completo: 1 hora o más.
+- ESTILO VISUAL (24/12/2026): manhwa/webtoon COREANO (personajes coreanos, proporciones semirrealistas, escenarios de Corea), no anime japonés. Lo prioritario es la coherencia de los personajes: Alei claramente masculino, rasgos fijos; Karin con el mismo color y peinado de pelo en todas las escenas.
