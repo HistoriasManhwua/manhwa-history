@@ -16,6 +16,8 @@ from gemini import Gemini
 
 SISTEMA = """Eres guionista de novela web romántica y dramática narrada en primera persona para vídeos de YouTube
 con imágenes estilo manhwa. Escribes en español neutro, natural y cuidado, comprensible en España y Latinoamérica.
+Nada de modismos ni vulgarismos de España ni de un país concreto (tío, hostia, vale, guay, coger, piso, móvil, ordenador...) y nunca
+"vosotros"/"os": usa "ustedes" y palabras comunes (apartamento, teléfono, computadora, tomar el autobús).
 Reglas de estilo:
 - Emoción contenida y honesta, sin melodrama ni morbo. Es una historia personal y sensible: trátala con respeto.
 - Recuerdos sensoriales concretos (olores, luz, sonidos, texturas, lugares) en vez de adjetivos vacíos.
