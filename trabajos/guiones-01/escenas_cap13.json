@@ -1,0 +1,842 @@
+[
+ {
+  "texto": "Los primeros años en el extranjero tuvieron la disciplina exacta",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "Alei at 35 years old, standing in front of a prestigious stone university building, autumn leaves falling, soft dawn light, tall and composed",
+  "movimiento": "Slow pan from the ground up to Alei's face, leaves drifting slowly in the wind",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "y despiadada que mi mente necesitaba para sanar.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "primer_plano",
+  "visual": "Alei's face, calm and focused, dark brown eyes looking ahead with determination, soft morning light hitting his side profile",
+  "movimiento": "Slow push-in on Alei's eyes as he blinks once with resolve",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "El laboratorio de la universidad olía a café cargado,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "detalle",
+  "visual": "A steaming cup of black coffee on a wooden desk next to a stack of scientific papers, soft morning light through a window",
+  "movimiento": "Steam rising from the coffee in slow motion, camera focuses on the cup",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "a circuitos tibios y al aroma acre del papel fresco",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei sitting at a desk filled with open laptops, electronic components, and printed papers, he is focused on a screen",
+  "movimiento": "Slow pan across the desk showing the clutter of hard work",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "de los artículos científicos que imprimía antes de que despuntara el alba.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei standing by a printer in a dimly lit room, the blue light of the printer's screen illuminating his face, holding a stack of papers",
+  "movimiento": "Alei takes the papers from the tray and looks at them with a tired but satisfied expression",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "En esas salas frías, bajo la luz blanca de los monitores,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "A large empty computer lab at night, only Alei's station is glowing with multiple monitors, cold blue atmosphere",
+  "movimiento": "Slow zoom out showing Alei's small figure in the vast, quiet room",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "no había espacio para los fantasmas del pasado",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "primer_plano",
+  "visual": "Alei's face reflected in a dark monitor screen, his expression is stoic, no hint of sadness",
+  "movimiento": "The reflection becomes clearer as the screen turns on, Alei's gaze is sharp",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "ni para repasar en la memoria las decisiones erráticas de los demás.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "detalle",
+  "visual": "Alei's hand typing rapidly on a mechanical keyboard, the keys are lit with a soft white glow",
+  "movimiento": "Fast-paced finger movement, camera follows the rhythm of the typing",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "El rigor del doctorado me exigió una entrega absoluta;",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei standing in front of a large whiteboard covered in complex mathematical formulas and diagrams, holding a marker",
+  "movimiento": "Alei adds a final stroke to a formula and steps back to examine his work",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "cada línea de código que afinaba y cada modelo matemático",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "detalle",
+  "visual": "Extreme close-up of a computer screen showing lines of code scrolling down rapidly",
+  "movimiento": "Smooth vertical scroll of the text, reflecting in Alei's glasses",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "que estructuraba se convirtieron en el cimiento sólido",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei leaning back in his chair, looking at a complex 3D data visualization on his monitor, arms crossed",
+  "movimiento": "Slow push-in on Alei's face showing a faint, proud smile",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "sobre el cual volví a ponerme de pie.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "Alei walking out of the university library at sunrise, his silhouette is tall and confident against the orange sky",
+  "movimiento": "Alei walks toward the camera, his posture straight and firm",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "Defendí mi tesis doctoral una mañana gris de otoño.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei in a tailored charcoal suit, standing behind a podium in a wood-paneled hall, looking professional and mature",
+  "movimiento": "Alei adjusts his tie and looks up at an unseen audience with confidence",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Cuando el tribunal leyó el dictamen y me otorgó la máxima distinción,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "sobre_hombro",
+  "visual": "View from behind Alei's shoulder, looking at three professors sitting at a long table, one is handing him a diploma",
+  "movimiento": "Alei reaches out to take the diploma, a slight nod of his head",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "no sentí una explosión de euforia, sino una serenidad limpia y profunda.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "primer_plano",
+  "visual": "Close-up of Alei's face, he is not cheering, just a calm and peaceful expression, eyes soft",
+  "movimiento": "Alei exhales slowly, a look of true relief and peace washes over him",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "Era la sensación reconfortante de haber completado un largo ciclo",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei standing by a window in the university hall, holding his diploma, looking at the rain outside",
+  "movimiento": "Camera pans from the diploma to Alei's face looking at the horizon",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "de reconstrucción personal. Sin embargo, no me detuve ahí.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "Alei walking through a modern airport terminal with a suitcase, looking forward, morning light through glass walls",
+  "movimiento": "Alei walks past the camera with a steady, fast pace",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "El postdoctorado en la misma institución de élite",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "A modern high-tech research facility building with glass and steel, bright daylight",
+  "movimiento": "Slow tilt up from the entrance to the top of the building",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "me abrió las puertas a proyectos de mayor envergadura internacional,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei in a meeting room with international colleagues, pointing at a digital map on a large screen",
+  "movimiento": "Alei gestures with his hand, the others nod in agreement",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "donde la inteligencia artificial dejaba de ser un mero ejercicio teórico",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "A robotic arm moving precisely in a lab, controlled by a tablet Alei is holding",
+  "movimiento": "The robotic arm performs a delicate task, focus on the precision",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "para transformarse en arquitecturas capaces de resolver problemas complejos",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei looking at a massive server room through a glass partition, blue lights blinking in the dark",
+  "movimiento": "Slow pan across the server racks, reflecting in the glass near Alei",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "a gran escala. Fue durante esos meses de trabajo ininterrumpido",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face under warm office lighting, he looks tired but his eyes are full of ideas, hand on his chin",
+  "movimiento": "Alei looks up as if having a sudden realization, light in his eyes",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "cuando germinó la idea de crear mi propia compañía.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "Alei's hand drawing a logo and a business plan on a clean notepad, elegant pen",
+  "movimiento": "The pen moves decisively across the paper, camera follows the tip",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Lo que comenzó en una modesta oficina alquilada",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "A small, messy office with two desks, computers, and whiteboards, Alei and two colleagues working intensely",
+  "movimiento": "Slow zoom in on Alei working at his desk in the small space",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "junto a dos colegas apasionados evolucionó a un ritmo vertiginoso.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Alei and his two colleagues high-fiving in front of a computer screen showing a successful launch",
+  "movimiento": "The characters move with energy, a sense of shared triumph",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Logramos convencer a inversores de capital de riesgo",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_medio",
+  "visual": "Alei in a dark navy suit, sitting at a table with men in suits, he is speaking with confidence, city lights in the background",
+  "movimiento": "Alei leans forward to emphasize a point, the investors look impressed",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "y, en cuestión de tres años, nuestra firma se consolidó",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "The entrance of a modern skyscraper with a large tech company logo, people walking in and out",
+  "movimiento": "Slow tilt up showing the height of the building against a clear sky",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "como una referencia global en el sector tecnológico.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei walking through a bright, minimalist office, employees looking at him with respect as he passes",
+  "movimiento": "Tracking shot following Alei as he walks with authority",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Hoy, desde el amplio ventanal de mi oficina en la sede principal,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei standing with his back to the camera, looking out of a floor-to-ceiling window at a massive city skyline",
+  "movimiento": "Slow push-in towards Alei's back, the city lights starting to twinkle",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "contemplo la inmensidad de la metrópoli. El brillo del sol",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Wide shot of the city at sunset, golden light reflecting off the glass buildings",
+  "movimiento": "Slow pan across the horizon, showing the scale of the city",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "reflejado en las paredes de cristal del rascacielos baña el espacio",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Golden sunset light flooding Alei's minimalist office, creating long shadows and bright highlights",
+  "movimiento": "Camera moves slowly through the office, capturing the warm glow",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "de líneas sencillas, iluminando las pantallas encendidas",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "Close-up of several monitors on a desk showing complex data and graphs, glowing in the sunset light",
+  "movimiento": "Slow focus pull from one screen to another",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "y las mesas donde decenas de jóvenes investigadores",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "A group of young people in a modern open-plan office, working on computers and talking in small groups",
+  "movimiento": "Slow pan across the busy but quiet office floor",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "diseñan los algoritmos del mañana. Al acomodar los puños de mi camisa",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "Close-up of Alei's hands adjusting the cuffs of his white dress shirt, a silver watch on his wrist",
+  "movimiento": "Alei's fingers move with precision, the fabric of the suit is visible",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "y sentir la textura firme de su traje a medida",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei smoothing the front of his charcoal suit jacket, looking at his reflection in the window",
+  "movimiento": "Alei stands tall, his hands resting at his sides, looking impeccable",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "al contemplar la ciudad, reconozco a un hombre radicalmente distinto",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face in the window reflection, he looks mature, confident, and at peace, the city lights behind him",
+  "movimiento": "Alei's reflection smiles very slightly, a look of self-recognition",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "al joven inseguro que alguna vez creyó que su valía dependía",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei looking at the horizon, his expression is thoughtful as he remembers his younger self",
+  "movimiento": "Slow zoom in on Alei's eyes, showing depth and wisdom",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "del afecto movedizo de alguien más. El éxito comercial",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei walking through the glass-walled corridor of his company, looking at the city below",
+  "movimiento": "Alei walks away from the camera towards the light of the sunset",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "vino acompañado del prestigio académico. Pronto empezaron las invitaciones",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "An elegant physical invitation card on a desk, with gold lettering: 'Keynote Speaker: Dr. Alei'",
+  "movimiento": "Camera pans over the card, focusing on Alei's name",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "a los congresos más importantes del mundo. Recuerdo la primera vez",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_medio",
+  "visual": "Alei backstage at a large conference, adjusting his microphone, looking focused",
+  "movimiento": "Alei takes a deep breath and steps forward towards a bright light",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "que subí al escenario del auditorio principal en Zúrich",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_general",
+  "visual": "Alei standing on a large stage in a massive, modern auditorium filled with people, a giant screen behind him",
+  "movimiento": "Slow zoom out showing the scale of the event and Alei's presence",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "para presentar nuestras patentes. El murmullo de admiración",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "sobre_hombro",
+  "visual": "View from Alei's perspective on stage, looking at the blurred faces of hundreds of people in the audience",
+  "movimiento": "A slight camera shake to simulate the energy of the room",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "en conferencias internacionales de tecnología recorría la sala",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_medio",
+  "visual": "People in the audience whispering and nodding, looking at the screen with interest",
+  "movimiento": "Slow pan across the engaged faces of the audience",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "cada vez que demostrábamos la precisión de nuestros sistemas.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_medio",
+  "visual": "Alei pointing at a complex graph on the screen, speaking with passion and clarity",
+  "movimiento": "Alei's hands move expressively as he explains his work",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "Los aplausos resonaban con fuerza, pero el verdadero triunfo",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "restaurante_elegante",
+  "plano": "plano_general",
+  "visual": "The whole auditorium standing up and clapping, Alei standing center stage with a humble nod",
+  "movimiento": "Flashbulbs from cameras going off, Alei remains calm in the center",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "no residía en las ovaciones del público ni en las portadas",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "A stack of business magazines on a coffee table, Alei's face is on the cover of one",
+  "movimiento": "Camera pans past the magazines without stopping, showing they are not the focus",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "de las revistas de negocios. El auténtico triunfo era pacífico e interior.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei sitting in his office chair at night, looking at a small photo of the river in Gul on his desk, smiling softly",
+  "movimiento": "Slow push-in on Alei's peaceful face, the office is quiet",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "En los primeros años, llegué a preguntarme si todo este empeño",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei standing by the window again, the city lights reflecting in his eyes, he looks contemplative",
+  "movimiento": "Alei tilts his head slightly, lost in thought",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "desmedido por destacar había sido motivado por el despecho,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face, a shadow of an old pain crosses his eyes for a second before vanishing",
+  "movimiento": "Alei closes his eyes for a moment and then opens them, clear and focused",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "por el deseo inconsciente de demostrarle a Karin el error de sus elecciones.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei looking out at the vast city, his figure small but strong against the glass, the moon is visible",
+  "movimiento": "Slow zoom out, showing Alei's isolation as a choice of strength",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Sin embargo, el paso del tiempo y la madurez me otorgaron",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei turning away from the window and walking towards his desk, his movements are slow and deliberate",
+  "movimiento": "Tracking shot from the side as Alei walks with grace",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "una claridad cristalina. Si en los momentos más oscuros",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face illuminated by a single lamp on his desk, he looks wise and settled",
+  "movimiento": "Alei looks directly into the camera with a look of absolute clarity",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "existió un destello de orgullo herido, este se disipó muy pronto",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "detalle",
+  "visual": "Alei's hand brushing away a stray dust particle from his desk, a symbolic gesture of letting go",
+  "movimiento": "The hand moves smoothly, the dust disappears into the light",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "ante la inmensidad de mi propio presente. No levanté este imperio",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei standing in the center of his large, modern office, arms open slightly, looking at his achievements",
+  "movimiento": "Slow circular camera movement around Alei, showing the whole office",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "para ser admirado por quien me dejó atrás,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei shaking his head slightly, a faint smile of disbelief at his past self's thoughts",
+  "movimiento": "Alei's expression is one of gentle dismissal of the past",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "sino porque descubrí que tenía una vida propia, valiosa",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei sitting at his desk, looking at a complex project on his screen with genuine interest and joy",
+  "movimiento": "Alei leans in, his face lit by the screen, showing true passion for his work",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "y llena de metas independientes que merecían ser transitadas con plenitud.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei walking through the office at night, the cleaning crew in the distance, he looks like he belongs there",
+  "movimiento": "Alei walks towards his private office, the door closing softly behind him",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "Entendí que la verdadera sanación no consiste en borrar el pasado,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei looking at a small wooden carving of a pine tree on his shelf, a memory of Gul",
+  "movimiento": "Alei touches the carving gently with one finger, a look of fond but distant memory",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "sino en quitarle a los recuerdos el poder de condicionar el futuro.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei standing tall, looking at a digital calendar full of future appointments and projects",
+  "movimiento": "Alei swipes the screen, moving forward through the months",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Había dejado atrás aquella perniciosa costumbre de anteponer",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face, firm and resolute, his jawline defined, looking like a man who knows his worth",
+  "movimiento": "Alei sets his jaw and looks ahead with iron-clad certainty",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "el bienestar ajeno a mi propia dignidad. Mis aspiraciones profesionales",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei signing an important contract, his signature is bold and clear",
+  "movimiento": "Alei puts the pen down and closes the folder with a firm 'thud'",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "ya no eran un premio de consolación tras una ruptura amorosa;",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei looking at his reflection again, he doesn't see a victim, he sees a victor",
+  "movimiento": "Alei straightens his posture, looking taller and more imposing",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "eran el reflejo genuino de mi capacidad y de mi vocación.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei standing in front of a giant screen showing his company's global impact, he is the architect of it all",
+  "movimiento": "Slow zoom out showing Alei as the central figure of his own world",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "Me convertí en científico y empresario no para llenar una carencia,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei looking at a complex AI model, his eyes sparkling with intellectual curiosity",
+  "movimiento": "Alei smiles at a breakthrough on the screen, a pure, happy smile",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "sino para habitar mi propio destino. Al mirar hacia atrás",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "sobre_hombro",
+  "visual": "Alei looking out the window at the city one last time before leaving the office",
+  "movimiento": "Alei turns away from the window, the camera stays on the city view for a second",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "desde esta cumbre profesional, no guardo rencor por los desengaños",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei's face, completely serene, no lines of anger or bitterness, just peace",
+  "movimiento": "Alei takes a deep, calm breath, his shoulders relaxed",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "ni por el dolor acumulado. Cada frustración funcionó",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "Alei picking up his black wool coat and putting it on, ready to face the world",
+  "movimiento": "Alei puts on the coat with a smooth, practiced motion",
+  "importancia": 1,
+  "capitulo": 13
+ },
+ {
+  "texto": "como un cincel insustituible que moldeó la templanza de mi espíritu.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "Alei looking at his hands, then up to the camera, his expression is like stone—strong and beautiful",
+  "movimiento": "Slow push-in on Alei's face until his eyes fill the frame",
+  "importancia": 3,
+  "capitulo": 13
+ },
+ {
+  "texto": "Hoy sé con certeza que la paz serena con la que contemplo",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei walking out of the building into the cool night air, the city lights all around him",
+  "movimiento": "Alei walks towards the city, his steps firm and rhythmic",
+  "importancia": 2,
+  "capitulo": 13
+ },
+ {
+  "texto": "el horizonte es la única victoria que realmente importa.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "Alei's silhouette walking into the distance, the vast city skyline glowing under a starry sky",
+  "movimiento": "Slow fade to black as Alei disappears into the light of the city",
+  "importancia": 3,
+  "capitulo": 13
+ }
+]

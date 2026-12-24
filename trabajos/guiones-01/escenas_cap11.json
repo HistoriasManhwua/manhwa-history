@@ -1,0 +1,982 @@
+[
+ {
+  "texto": "El trayecto desde el bar hasta el edificio donde vivía Karin",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, 1boy, alei@joven in charcoal wool coat, walking hurriedly down wet city sidewalk at night, damp reflections of orange streetlamps, distant buildings",
+  "movimiento": "Slow pan following his fast strides, mist exhaling from his mouth",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "lo recorrí sin ser plenamente consciente de mis pasos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven side view, walking under streetlamp, focused troubled expression, dark messy bangs over brow, coat collar turned up against chill",
+  "movimiento": "Tracking shot alongside him, steady paced walking motion",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "El aire helado de medianoche me golpeaba las mejillas,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, close-up of alei@joven, pale cheeks reddened slightly by freezing wind, sharp jawline, dark brown eyes wide with suppressed shock",
+  "movimiento": "Slow push-in toward his intense gaze, hair fluttering gently in the breeze",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "pero el zumbido sordo que había comenzado en mis oídos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, tight focus on alei@joven ear and temple, furrowed brow, blurred city lights bokeh in background, cold harsh night lighting",
+  "movimiento": "Subtle camera tilt up to his tense temple and furrowed brow",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "durante la conversación con mis amigos rehusaba desaparecer.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, over the shoulder of alei@joven, looking down the lonely dark avenue towards an old brick apartment building",
+  "movimiento": "Slow forward dolly over his shoulder toward the looming apartment entrance",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Las palabras pronunciadas entre risas desconsideradas continuaban flotando en el ambiente:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing frozen at the doorway of the building, hands clenched inside coat pockets, dark silhouette against rainy street",
+  "movimiento": "Static shot with rain drops falling softly around him",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Karin estaba embarazada de Darío. Cada metro que avanzaba",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, extreme close-up of alei@joven dark brown eyes, constricted pupils, heartbreak and deep disbelief reflected in the pupils",
+  "movimiento": "Slow zoom into his eyes, subtle blink of restrained pain",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "sobre el pavimento húmedo era una lucha interna entre la incredulidad",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, low angle on alei@joven boots stepping firmly onto wet pavement reflecting warm streetlamps, water splashing softly",
+  "movimiento": "Downward tilt following his heavy determined footsteps",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "y la aplastante sospecha de que, muy en el fondo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven entering the dim apartment building stairwell, aged yellowish wall sconce lighting, somber mood",
+  "movimiento": "Upward tilt as he ascends the narrow wooden stairs",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "siempre me había visto venir un desenlace absurdo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven face in profile climbing the stairs, bitter faint smirk born of disillusion, shadows cast across his cheek",
+  "movimiento": "Slow tracking shot following his rising profile",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Subí los tres tramos de escalera del edificio masticando una mezcla",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, high angle shot of alei@joven climbing the winding staircase of the apartment, casting long lonely shadows on worn stairs",
+  "movimiento": "Crane shot descending slowly as he rounds the landing",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "de indignación y un dolor tan denso que ahogaba mi respiración.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing in the dim third-floor hallway, paused before a wooden apartment door, chest rising heavily",
+  "movimiento": "Slow push-in toward his still figure standing before the door",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Cuando llamé al timbre, la puerta tardó unos segundos en abrirse.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, close-up of alei@joven pale finger pressing the small brass doorbell button beside the worn doorframe",
+  "movimiento": "Static close-up, finger pulling back into his coat pocket",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "Karin apareció al otro lado con un jersey gris",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven opening the apartment door, wearing an oversized knit grey sweater, warm apartment light glowing behind her",
+  "movimiento": "Door creaks open slowly, revealing her relaxed stance",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "de lana holgado y el cabello recogido sin esmero.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven with messy low ponytail, soft bangs, delicate face illuminated by warm hallway lamp, sleepy gentle aura",
+  "movimiento": "Her head tilts slightly in curiosity, loose strands of hair moving",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "Su rostro, iluminado por la débil luz del pasillo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, soft focus on karin@joven delicate face, faint gentle curve on her lips, unaware of what is to come",
+  "movimiento": "Soft focus pulling into sharp clarity on her smiling lips",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "mostraba la calidez tibia de quien no espera ninguna tormenta.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven resting a hand on the doorframe, soft welcoming posture, cozy home environment inside",
+  "movimiento": "Slow push-in toward her calm unsuspecting eyes",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "Sin embargo, en cuanto sus ojos tropezaron con la frialdad de mi mirada,",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, view over alei@joven rigid dark shoulder looking at karin@joven, her eyes meeting his icy expression",
+  "movimiento": "Subtle shift in focus from alei coat to karin widening eyes",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "la leve sonrisa que comenzaba a esbozar se desvaneció al instante.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven smiling lips parting slightly and instantly falling flat, her warm gaze turning to apprehension",
+  "movimiento": "Her mouth twitches as the smile fades into a stunned silence",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Una palidez repentina y absoluta se adueñó de sus facciones,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, dramatic manhwa lighting, karin@joven face draining of all color, wide terrified brown eyes staring forward",
+  "movimiento": "Rapid slow-zoom into her pale wide eyes, pupils trembling",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "como si la sangre se le hubiera escurrido de golpe hacia el suelo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven trembling slightly, gripping the edge of the door, her skin ghostly pale under the light",
+  "movimiento": "Her knuckles whitening as she grips the wooden door edge",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "No hizo falta pronunciar una sola palabra para que ella comprendiera",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, two-shot across the doorway threshold, alei@joven towering tall and cold, karin@joven shrinking back in dread",
+  "movimiento": "Static tense composition, heavy stillness between both characters",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "que la mentira se había desmoronado por completo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven lowering her chin in sheer panic and guilt, trembling lips unable to speak",
+  "movimiento": "Her eyelashes flutter downwards, head dropping slightly",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Dio un paso atrás, dejando la puerta abierta.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, karin@joven taking a hesitant step back into the entryway, leaving the door wide open, shadows falling across the hallway",
+  "movimiento": "Her slippers shuffle backwards slowly, camera panning slightly",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "Entré apenas un par de metros en el recibidor,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven stepping just across the threshold, standing erect and unmoving in the narrow apartment entryway",
+  "movimiento": "He steps into frame and stops dead, rigid posture",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "manteniendo las manos en los bolsillos de mi abrigo de lana oscura,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, close-up of alei@joven hands shoved deep into the pockets of his tailored charcoal coat, fists clenched through fabric",
+  "movimiento": "The fabric tenses as his fists tighten inside the pockets",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "sin intención alguna de ponerme cómodo ni de prolongar lo inevitable.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing by the closed apartment door, coat buttoned up, impenetrable stoic expression",
+  "movimiento": "Slow pan from his polished shoes up to his cold face",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "El aroma a manzanilla y papel viejo de su apartamento,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, warm cozy apartment living room visible in background with bookshelf, small ceramic teacup, steam fading",
+  "movimiento": "Slow drift of steam from the teacup on the wooden table",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "que en otro tiempo me resultaba acogedor, en ese momento me pareció sofocante.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven jaw tensing, eyes darkened with emotional exhaustion, harsh contrast between his cold presence and the warm room",
+  "movimiento": "Subtle twitch of his jaw muscle, looking away briefly",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "La miré fijamente, buscando en su rostro alguna grieta de negación,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven piercing calm gaze, searching intently, completely devoid of sentimentality",
+  "movimiento": "Slow push-in toward his deep dark brown eyes",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "pero solo encontré la confirmación muda de quien ha sido descubierta antes de tiempo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven standing frozen, tears welling in corners of eyes, overwhelmed by shame, guilty silence",
+  "movimiento": "Her tear line shines under the lamp as she swallows hard",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "«¿Es verdad?», pregunté. Mi voz sonó tan pausada",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven lips parting, speaking calm and steady words, eyes unblinking, chilling dignity",
+  "movimiento": "His lips move gently as he speaks, no anger on his face",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "y firme que ni yo mismo la reconocí.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing motionless, perfect posture, calm resolute demeanor against the dim hall wallpaper",
+  "movimiento": "Slow lateral pan around his firm silhouette",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "No había en ella rabia descontrolada ni reproches desgarradores,",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, over alei shoulder towards karin@joven, her hands slowly rising to cover her trembling mouth",
+  "movimiento": "Her hands tremble as they reach her mouth in anguish",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "solo la serenidad helada de quien ha llegado al límite exacto",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, extreme close-up of alei@joven cold eyes, total emotional closure, absolute calm resolve",
+  "movimiento": "Static shot emphasizing his cold unchanging stare",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "de su capacidad de resistencia. Karin bajó la mirada",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven eyes dropping downward, unable to endure his direct stare, chin shaking slightly",
+  "movimiento": "Her gaze drops sharply towards the floorboards",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "hacia el suelo de madera gastada. No intentó formular ninguna excusa,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, close-up of karin@joven bare feet in cloth slippers on the worn varnished wooden floor, head hung low",
+  "movimiento": "Her slippers press tight against each other, motionless",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "ni atribuir el asunto a un error de interpretación,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven hugging her own arms over her oversized grey sweater, defeated and curled into herself",
+  "movimiento": "Her shoulders hunch inward as she wraps her arms tighter",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "ni culpar a los demás como solía hacer cuando las cosas se complicaban.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven downcast eyes, glistening with heavy unshed tears, bitter sorrow etched on her face",
+  "movimiento": "A single heavy tear forms and glistens in the corner of her eye",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Su silencio, denso y pesado, fue la respuesta más rotunda que pudo haberme dado.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, wide view of the quiet apartment entryway, long distance between alei@joven and karin@joven, heavy shadows",
+  "movimiento": "Slow crane down between them, highlighting the insurmountable chasm",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "Le hablé entonces con una claridad que me quemaba las entrañas,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven speaking with absolute precision, quiet determination on his brow, dignified restraint",
+  "movimiento": "Subtle head tilt as he begins his solemn speech",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "pero sin alzar la voz. Le recordé la serie interminable",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven speaking calmly while karin@joven listens with bowed head, painful atmosphere",
+  "movimiento": "Slow pan from alei composed face to karin bowed head",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "de idas y venidas a la que me había sometido durante años:",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven face in shadow, recalling the past with profound remorse, lips trembling",
+  "movimiento": "Her face flinches slightly as each word lands",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "los regresos cuando sus relaciones fallaban, las llamadas buscando consuelo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, karin@joven fingers desperately clutching the wool sleeves of her cardigan, knuckles stark white",
+  "movimiento": "Her fingers tighten so hard the wool stretches",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "las miradas que prometían una estabilidad que jamás estuvo dispuesta",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven speaking without rancor, calm eyes reflecting ten years of unreciprocated devotion",
+  "movimiento": "Slow push-in toward his steady, unbroken gaze",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "a construir conmigo. Le expuse la deslealtad de mantenerme cerca,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, over karin trembling shoulder looking at alei@joven, standing firm like a granite statue",
+  "movimiento": "Camera pans slowly, framing his unyielding stature",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "dejándome creer que aún existía una oportunidad entre los dos,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, tears breaking over karin@joven eyelids and rolling down her cheeks, overwhelmed by true guilt",
+  "movimiento": "Tears spill over her lashes, tracing down both pale cheeks",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "mientras llevaba en su vientre la prueba irrefutable de que su vida",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven instinctively bringing one trembling hand over her stomach, hunched posture",
+  "movimiento": "Her hand hovers and rests gently against her lower abdomen",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "discurría por un camino del que yo solo era un espectador recurrente.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven eyes reflecting absolute acceptance of reality, devoid of self-pity or illusions",
+  "movimiento": "Slow exhale, shoulders settling in permanent peace",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Mientras me escuchaba, Karin comenzó a llorar en un silencio absoluto.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, close-up of karin@joven crying silently, open eyes staring at floor, tears streaming nonstop",
+  "movimiento": "Tears cascading continuously down her pale skin",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "No hubo sollozos dramáticos ni súplicas desesperadas; las lágrimas",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven silent grief, lips slightly parted in breathlessness, tear-streaked face",
+  "movimiento": "Subtle shudder of her chin, no sound escaping her lips",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "simplemente rodaban por sus mejillas pálidas y caían sobre el cuello",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, macro detail of heavy tears dripping from karin@joven jawline onto the coarse grey wool of her sweater collar",
+  "movimiento": "A tear drop falls in slow motion, darkening the grey wool",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "de su jersey. Había en su postura un abatimiento completo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven slumped against the wooden wall of the hallway, utterly broken and stripped of pride",
+  "movimiento": "Her back slides an inch down against the wallpaper",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "la forma de inclinarse de quien comprende, demasiado tarde,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven face showing the crushing realization of loss, eyes hollow and sorrowful",
+  "movimiento": "Slow tilt down matching her bowed forehead",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "el peso irreversible de sus propias decisiones. Por primera vez",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, both characters framed together, alei@joven unmoved and tall, karin@joven fragile and crushed by her truth",
+  "movimiento": "Slow dolly backwards, increasing the spatial divide",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "en todos los años que la conocí, la vi despojada de su carisma",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven without her radiant smile or charm, bare raw human vulnerability and remorse",
+  "movimiento": "Her eyes close slowly in defeat, letting tears flow freely",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "y de esa habilidad nata para esquivar las consecuencias de sus impulsos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, karin@joven standing in harsh hallway shadow, head hung low in complete surrender",
+  "movimiento": "Her shoulders drop in complete resignation",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Cuando terminé de hablar, la miré por última vez a los ojos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven final piercing gaze, eyes full of solemn peace, looking straight into hers",
+  "movimiento": "Slow push-in to his dark eyes filled with dignified resolution",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "para entregarle la resolución que había madurado durante la larga caminata",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing perfectly balanced, chest still, dignified aura of closure",
+  "movimiento": "Subtle breathing motion, steady camera",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "bajo las farolas. «Si alguna vez te encuentras en una situación extrema",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven speaking with gravity and human kindness, no cruelty in his tone",
+  "movimiento": "His lips move deliberately, enunciating each word",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "y necesitas ayuda como ser humano, estaré ahí», le dije,",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, over karin shoulder, alei@joven speaking with noble compassion and unshakeable boundaries",
+  "movimiento": "Focus rests squarely on alei serene, firm expression",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "fijando cada palabra con una gravedad incontestable. «Pero mi corazón",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, extreme close-up of alei@joven lips pronouncing the definitive boundary, jaw locked with resolve",
+  "movimiento": "Camera holds steady with cinematic weight",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "se ha cerrado para ti para siempre».",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, karin@joven eyes widening in utter devastation, hearing the irrevocable sentence, tears freezing on her cheeks",
+  "movimiento": "Her mouth falls open slightly, a silent gasp of finality",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "No esperé a escuchar lo que pudiera decir. Me di la vuelta",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven turning sharply away from her, dark coat sweeping around him, heading for the apartment exit",
+  "movimiento": "Smooth pivot as he turns his back on her without hesitation",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "y crucé el umbral de la vivienda. El sonido seco de la puerta",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, alei@joven walking out into the apartment landing, pulling the heavy wooden door shut behind him",
+  "movimiento": "He steps into the dim hallway as the door swings closed",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "al cerrarse a mis espaldas retumbó en el descansillo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, close-up of the apartment door latch snapping into the heavy brass strike plate with a definitive lock",
+  "movimiento": "Latch clicks firmly shut, vibrating slightly",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "con la contundencia de un cerrojo de piedra encajando en su sitio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven standing in the dim landing with his back to the closed door, head held high, dark silhouette",
+  "movimiento": "Slow pan downward along his tall, solitary figure",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Fue un chasquido definitivo, el punto final a diez años de esperas,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven walking down the stairs, calm relief washing over his tense features, eyes looking forward",
+  "movimiento": "Slow tracking shot moving with him down the steps",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "sacrificios silenciosos y postergaciones en nombre de un afecto",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "webtoon manhwa style, view over alei shoulder descending the dimly lit staircase toward the street door",
+  "movimiento": "Dolly shot descending the staircase smoothly",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "que siempre había corrido en una sola dirección.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven pushing open the glass exit door of the building, cool night air rushing inside",
+  "movimiento": "Glass door opens and cold mist swirls inward",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "Al salir a la calle, el aire nocturno",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, alei@joven emerging onto the empty city street at night, rain-slicked pavement, orange streetlights glowing",
+  "movimiento": "Wide tracking shot as he emerges onto the sidewalk",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "volvió a golpear mi rostro con dureza. El alumbrado público",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven facing the icy midnight breeze, cold mist around his mouth, sharp focused eyes",
+  "movimiento": "Breeze lifts his dark bangs, revealing his clear forehead",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "dibujaba reflejos anaranjados sobre las charcas del asfalto gastado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, puddles on dark asphalt reflecting warm orange streetlamps and dark night sky with raindrops ripples",
+  "movimiento": "Ripples expand gently across the illuminated water surface",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "Al levantar la mano para subirme el cuello del abrigo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven raising his hand to pull up the dark wool collar of his coat against the chilling wind",
+  "movimiento": "His hand reaches up and adjusts the wool lapel",
+  "importancia": 1,
+  "capitulo": 11
+ },
+ {
+  "texto": "y resguardarme del viento, noté un temblor incontrolable en mis dedos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "webtoon manhwa style, close-up of alei@joven pale fingers gripping his coat lapel, trembling slightly under the amber lamplight",
+  "movimiento": "Subtle tremble of his fingers against the dark fabric",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "No era consecuencia del frío ni del arrepentimiento,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, alei@joven gazing into the night, calm realization dawning in his dark eyes, no trace of guilt",
+  "movimiento": "Slow push-in toward his steady, serene gaze",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "sino la sacudida física de quien acaba de romper las cadenas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, alei@joven walking forward through the night, his posture straightening with newly recovered dignity",
+  "movimiento": "His trembling fingers curl into a firm, relaxed fist",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "de un barco que ya no tenía rumbo. Caminé de regreso",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, wide shot of alei@joven walking down the wet glowing avenue alone, vast night city skyline ahead",
+  "movimiento": "Slow crane up into the misty night sky as he walks forward",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "a mi departamento con pasos firmes, sabiendo que la tristeza",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "webtoon manhwa style, tracking shot of alei@joven walking with steady, rhythmic strides, shoulders squared, eyes fixed on the path",
+  "movimiento": "Tracking camera keeps pace alongside his firm strides",
+  "importancia": 2,
+  "capitulo": 11
+ },
+ {
+  "texto": "me acompañaría un tiempo, pero con la certeza inquebrantable",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "webtoon manhwa style, close-up of alei@joven serene profile under the lamplight, a soft peaceful calm on his lips",
+  "movimiento": "Slow pan across his peaceful, resolute profile",
+  "importancia": 3,
+  "capitulo": 11
+ },
+ {
+  "texto": "de que me había devuelto a mí mismo la dignidad postergada durante tanto tiempo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "webtoon manhwa style, alei@joven solitary silhouette walking into the warm golden light of distant streetlamps, free and unbroken",
+  "movimiento": "Slow zoom out as his figure disappears gracefully into the misty night",
+  "importancia": 3,
+  "capitulo": 11
+ }
+]

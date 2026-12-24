@@ -1,9 +1,10 @@
 {
- "llamadas": 23,
- "errores_cupo_429": 0,
- "otros_errores": 11,
+ "llamadas": 70,
+ "errores_cupo_429": 25,
+ "otros_errores": 16,
  "modelos_usados": {
-  "gemini-3.5-flash": 4,
-  "gemini-3.8-flash": 8
+  "gemini-3.5-flash": 16,
+  "gemini-3.8-flash": 12,
+  "gemini-3-flash-preview": 1
  }
 }

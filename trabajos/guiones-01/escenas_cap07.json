@@ -1,0 +1,797 @@
+[
+ {
+  "texto": "El dolor de la traición de Hugo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, dark brown eyes looking down in quiet sorrow, defined jawline clenched, shadows cast across his face, dim desk lamp lighting, moody atmosphere, evening",
+  "movimiento": "Slow subtle push-in toward Alei's somber eyes as his eyelashes flutter softly in contemplation",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "no se tradujo en gritos ni en reproches públicos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven, sitting silently at a wooden desk, wearing navy blue sweater, hands clasped together, quiet stillness, dark room background, glowing computer screen",
+  "movimiento": "Slow pan from his clasped hands up to his composed, stoic expression",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Se convirtió en un silencio espeso que ocupó cada rincón de mi pequeño departamento.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "cozy tiny apartment room, stacks of textbooks, disassembled computer parts on floor, alei@joven sitting alone at desk, solitary silhouette, cold blue night tones",
+  "movimiento": "Slow pull-back revealing the lonely expanse of the cramped, dimly lit room",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Para no pensar en el vacío que dejaban su ausencia",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "over the shoulder shot of alei@joven, looking at an empty chair near the window, dark city lights visible through rain-speckled glass",
+  "movimiento": "Subtle rack focus from Alei's shoulder to the empty chair in the shadowy corner",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "y la de Karin, me entregué por completo a la única constante",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, profile shot, determined yet exhausted gaze, light from monitor illuminating his pale skin, short neat black hair with bangs, late night",
+  "movimiento": "Slow tilt down from his focused eyes to his parted lips as he exhales softly",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "que podía controlar: los números y la lógica.",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "glowing computer monitor, dense code and mathematical equations scrolling, green and white terminal font, sharp reflections on glasses of water",
+  "movimiento": "Fast subtle scroll of code lines reflected on the glossy desk surface with a slow drift",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Las computadoras desarmadas y las montañas de libros",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "circuit boards, open hardware components, thick calculus textbooks stacked high, warm desk lamp light casting long geometric shadows",
+  "movimiento": "Smooth horizontal tracking shot across the stacked technical volumes and motherboards",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "de cálculo se convirtieron en mi trinchera.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven, leaning forward over a notebook, holding a pen, surrounded by books and hardware, engrossed in problem solving, quiet resolve",
+  "movimiento": "Slow push-in toward his determined face as he quickly writes a formula",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "El tacto frío del teclado durante madrugadas interminables",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close-up of young male slender fingers typing rapidly on a mechanical keyboard, blue backlight under keys, nocturnal ambiance",
+  "movimiento": "Close-up tracking motion following the steady, rhythmically tapping fingers",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "me daba una certeza que las personas me habían negado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, dark brown eyes reflecting code on screen, calm unyielding expression, quiet strength masking inner ache, dawn light beginning to seep through curtains",
+  "movimiento": "Gentle slow push-in as subtle morning light shifts across his cheekbone",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Cada línea de código que escribía, cada algoritmo de inteligencia artificial",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "view over alei@joven's shoulder, algorithmic neural network graphs and code compiling on two desktop monitors, dark room, glowing blue hues",
+  "movimiento": "Slow crane movement slightly rising above his shoulder showing the complex screen data",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "que intentaba perfeccionar, era una forma de anestesiar la incertidumbre.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven, rubbing the bridge of his nose in exhaustion, blinking tired eyes, glowing screens illuminating his calm features, early dawn",
+  "movimiento": "Slow pan around him as he lowers his hand and stares steadily ahead",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Pasé meses sumergido en esa disciplina rígida.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "university campus library exterior, red brick walls, autumn leaves falling from large oak trees, students walking in coats, overcast daytime sky",
+  "movimiento": "Slow downward tilt from the cloudy sky down to the bustling autumn courtyard",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Mientras el resto de los estudiantes ocupaban los pasillos del campus",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "university hallway, red brick arches, cheerful college students chatting and laughing in groups, backpacks, warm afternoon light streaming through high windows",
+  "movimiento": "Tracking camera drifting past happy oblivious students talking among themselves",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "entre risas y planes de fin de semana,",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "blurred background of cheerful students walking out the heavy wooden doors, bright social atmosphere, golden sunset glow",
+  "movimiento": "Slow pan across lively groups of friends exiting the building into the golden hour",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "yo me quedaba en las aulas nocturnas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven, alone inside a large empty university classroom, sitting at front row desk, books open, dark night windows behind him",
+  "movimiento": "Slow dolly push-in isolating Alei in the center of the vast empty lecture hall",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "hasta que el conserje venía a apagar las luces.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "empty university lecture hall, single row of fluorescent ceiling lights humming, alei@joven gathering papers as an elderly janitor silhouette stands at the doorway",
+  "movimiento": "Wide static view as the far lights click off one by one, leaving Alei in soft shadow",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "El chirrido metálico de la tiza sobre la pizarra y la luz fluorescente",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "male hand writing complex mathematical formulas on a giant green chalkboard with white chalk, chalk dust drifting in the air, pale harsh fluorescent light",
+  "movimiento": "Close lateral tracking shot following the tip of chalk tracing clean mathematical curves",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "zumbando sobre mis cuadernos de apuntes eran mis únicos acompañantes.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "looking down at open spiral notebook covered in neat handwriting and code, shadows of alei@joven's pen moving steadily, fluorescent reflections",
+  "movimiento": "Slow tilt up from the detailed notes to Alei's focused, tired jawline",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Aprendí a canalizar la desilusión en un rendimiento académico impecable.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, neat black hair parted softly, calm and composed expression, sharp analytical brown eyes, serene maturity, soft classroom background",
+  "movimiento": "Slow subtle push-in highlighting his quiet transformation and sharp resolve",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "No lo hacía por orgullo ni por despecho;",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven, standing by high arched university windows, holding heavy textbooks against his chest, looking outside into the grey autumn rain",
+  "movimiento": "Slow pan from the rain trickling down the glass to Alei's pensive profile",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "era simplemente la necesidad biológica de mantener la mente ocupada",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up of face, eyes reflecting deep internal struggle kept under strict control, faint breath fogging slightly against cold window",
+  "movimiento": "Slow push-in as his calm gaze softens with deep introspection",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "para que el pecho no tuviera espacio por donde sangrar.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "alei@joven's hand resting over the lapel of his charcoal wool coat, fingers tightening slightly against the thick fabric, overcast window light",
+  "movimiento": "Subtle close-up camera hold as his hand slowly relaxes its grip",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "El tiempo, implacable y sereno, continuó su marcha. Llegó el día de la graduación.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "grand university auditorium, red brick campus decorated with banners, crowds of graduating students in black gowns, autumn trees with golden leaves falling",
+  "movimiento": "Sweeping cinematic crane shot descending toward the historic ceremony hall",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "La ceremonia tuvo lugar en el paraninfo principal",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "spacious university auditorium, wooden carved balconies, stained glass windows, rows of graduates sitting together, solemn academic celebration",
+  "movimiento": "Slow pan across the rows of seated graduates facing the ornate wooden stage",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "de la universidad, bajo un cielo plomizo de otoño.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "exterior of the majestic university brick building under a dramatic overcast slate grey sky, autumn leaves swirling on wet pavement",
+  "movimiento": "Gentle upward tilt capturing the grand clock tower against the leaden autumn clouds",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Recibí el título con máximos honores ante el aplauso educado de profesores y compañeros.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven, on stage, wearing dark suit and academic graduation sash, bowing respectfully, receiving his degree from an elderly dean, polite applause in background",
+  "movimiento": "Slow tracking shot from the stage dean to Alei standing tall and dignified",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Cuando sostuve en mis manos el pergamino suave de mi diploma universitario,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "young male hands holding an elegant cream parchment diploma with gold ribbon seal and embossed lettering, soft daylight falling on paper",
+  "movimiento": "Slow tilt up from the embossed diploma ribbon to Alei's thumb gently brushing the parchment",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "sentí una extraña mezcla de orgullo y tranquilidad.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, faint serene smile gracing his lips, dark brown eyes clear and peaceful, gentle side-swept bangs, dignified calm countenance",
+  "movimiento": "Slow push-in capturing the subtle warmth returning to his composed face",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Mi primo Mateo no estuvo allí, ni tampoco Hugo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "looking over alei@joven's shoulder at groups of happy graduating families taking photos together, noticeable absence of familiar faces",
+  "movimiento": "Slow horizontal pan across smiling stranger families in the distance",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "cuya amistad se había disuelto en la incomodidad de los pasillos meses atrás.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven, standing amidst moving crowds of graduates, solitary and composed in charcoal coat, holding his leather portfolio, looking into the distance",
+  "movimiento": "Slow subtle circular drift around Alei as people walk past him in soft blur",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Pero entre la multitud que abandonaba el recinto,",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "bustling courtyard outside graduation hall, students hugging parents, umbrellas folded, autumn breeze shaking tree branches, busy pedestrian movement",
+  "movimiento": "Tracking camera drifting through the crowd of chatting graduates and parents",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "vi una figura familiar que aguardaba en silencio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, stopping in his tracks, dark brown eyes widening slightly with surprise and recognition, soft wind stirring his black hair",
+  "movimiento": "Sudden slight stop and slow push-in on his changing expression",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Karin estaba allí, al margen del bullicio, vistiendo un sencillo abrigo beige.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven, standing alone by a stone pillar, wearing a light beige trench coat, long straight glossy dark brown hair with soft bangs, holding a small handbag, delicate figure",
+  "movimiento": "Slow reveal pan from behind the stone pillar to Karin standing quietly",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Supe después que su noviazgo con Hugo había durado apenas un par de meses",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, delicate fine facial features, looking downward with bittersweet melancholy, pale lips slightly parted, autumn wind blowing strands of hair",
+  "movimiento": "Slow push-in toward her downcast, remorseful eyes",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "antes de colapsar por la propia inconsistencia sobre la que se había construido.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "view from behind karin@joven, her hands gripping the strap of her bag tightly, looking at the distant celebratory university crowd in silence",
+  "movimiento": "Subtle rack focus from her trembling hands on the strap to the blurred crowd ahead",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Ella no intentó acercarse durante la entrega de diplomas; se limitó a mirarme",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "wide shot showing alei@joven standing twenty paces away from karin@joven in the stone courtyard, other graduates moving between them, eye contact across distance",
+  "movimiento": "Slow lateral dolly shot maintaining the unbroken line of sight between them across the crowd",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "desde la distancia con unos ojos grandes que cargaban una tristeza contenida.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, large expressive brown eyes with long lashes gazing softly, vulnerable look filled with quiet regret and unspoken apology",
+  "movimiento": "Slow push-in to a tight close-up of her shimmering, sorrowful brown eyes",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "La tarde de ese mismo día, la lluvia comenzó a caer",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "university courtyard in late afternoon, rain ripples splashing into puddles, grey overcast sky, wet stone pathways, golden leaves floating in water",
+  "movimiento": "Downward tilt following raindrops falling into a large puddle on cobblestones",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "sobre la ciudad de manera constante, convirtiendo el asfalto",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "close-up of wet dark asphalt, steady rain pouring down, droplets creating concentric circles on reflective water surface",
+  "movimiento": "Slow pan across the glistening dark wet street surface",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "en un espejo oscuro donde se reflejaban los faroles.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "city street at twilight, warm glowing orange street lamps reflected in the glossy black wet ground, soft bokeh, steady rainfall",
+  "movimiento": "Slow rising pan from the puddle reflections to the glowing vintage streetlamps",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Al salir de la biblioteca con mis carpetas guardadas en el bolso,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven, charcoal wool coat over white shirt, leather bag slung across shoulder, pushing open heavy glass library doors, calm expression",
+  "movimiento": "Tracking camera moving backwards as Alei steps outside onto the covered porch",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "la encontré esperándome bajo el alero de cristal del edificio.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven, waiting under modern glass awning, raindrops streaming down glass roof above her, clutching a closed umbrella, looking up as Alei emerges",
+  "movimiento": "Slow pan following her gaze as she lifts her head with hopeful hesitation",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "«Felicidades, Alei», me dijo. Su voz era dulce y pausada, casi un susurro",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, speaking with gentle tender lips, faint trembling smile, soft warm lighting from library windows behind her, rain falling behind",
+  "movimiento": "Slow push-in as her lips softly move and her eyes search his face",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "amortiguado por el ruido de las gotas al chocar contra las baldosas.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "heavy rain splashing aggressively against stone entrance steps and tiles, water mist rising under street lamp illumination",
+  "movimiento": "Slow motion close-up of water drops bursting upon impact on stone tiles",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "Nos quedamos frente a frente durante un largo momento.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven and karin@joven standing two paces apart under the glass overhang, rain falling heavily around them, gazing into each other's eyes in silent tension",
+  "movimiento": "Slow circular orbit around both characters framing their quiet standoff",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "El aire olía a tierra mojada y a café cargado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, taking a calm breath, cool rain mist catching on his coat collar, composed face, dark brown eyes observing her carefully",
+  "movimiento": "Subtle slow push-in as his chest rises and falls with a deep breath",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "No había rencor en mi mirada, solo una cautela construida a base de desengaños.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, steady and serene gaze, no anger, guarded yet soft dark brown eyes, raindrops blurred in the background",
+  "movimiento": "Slow push-in on his clear, cautious and mature expression",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Le pregunté con serenidad qué hacía allí. Karin dio un paso hacia mí",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven taking a deliberate step forward toward alei@joven, her beige coat rustling, eyes brimming with emotion and tears, closing the distance",
+  "movimiento": "Tracking camera following her step forward as she reaches toward him",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "y me rodeó con un abrazo tembloroso bajo la lluvia de la ciudad.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven wrapping her arms around alei@joven's chest, burying her head against him, alei@joven standing still in surprise, rain pouring behind them",
+  "movimiento": "Smooth push-in as her arms close around him and hold on tightly",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Podía sentir el temblor ligero de sus hombros contra mi pecho y la frialdad",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven's trembling hands gripping the back of alei@joven's dark coat, her shoulders quivering softly, rain falling in bokeh behind them",
+  "movimiento": "Slow tilt up from her gripping knuckles to her trembling shoulder",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "de su rostro buscando refugio en la solapa de mi abrigo de lana.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven pressing her cold cheek against the dark charcoal wool collar of alei@joven's coat, eyes squeezed shut, eyelashes damp with tears",
+  "movimiento": "Subtle slow drift camera hold capturing the intimacy and emotional weight",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "«Me equivoqué, Alei», murmuró contra la tela de mi chaqueta, con la respiración agitada.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "view looking over alei@joven's shoulder, karin@joven whispering against his chest, tears escaping down her pale cheek, genuine heartbreak and remorse",
+  "movimiento": "Slow push-in toward Karin's tearful face as she murmurs her confession",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "«Fui inmadura y me dejé llevar por la confusión.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven looking up at Alei, large wet brown eyes shining under the lamplight, delicate features filled with earnest vulnerability and sorrow",
+  "movimiento": "Slow tilt up as she raises her head to look directly into his eyes",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Dañé lo único sincero que tenía en mi vida.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, lips trembling, tears running down her cheek, desperate sincerity, soft rain reflections shimmering on her skin",
+  "movimiento": "Gentle slow push-in emphasizing her raw emotional openness",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Si me lo permites... quiero intentar hacer las cosas bien. Esta vez de verdad».",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven holding Alei's hand between both of hers, pleading look, alei@joven looking down at her with a gentle, deeply touched expression",
+  "movimiento": "Slow pan from their joined hands up to Alei's softening gaze",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "En aquel momento, la cautela luchó contra el afecto",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, internal conflict visible in his dark brown eyes, jaw relaxing, the fortress of discipline cracking under old affection, rain sound",
+  "movimiento": "Slow push-in as his guarded expression slowly gives way to quiet warmth",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "que nunca se había extinguido por completo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "alei@joven's hand slowly rising and gently resting on Karin's trembling shoulder over her beige coat, comforting gesture, soft city lights",
+  "movimiento": "Subtle downward tracking shot landing on his gentle, reassuring touch",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Escuchándola hablar, creí sinceramente que el tiempo transcurrido",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven looking down at Karin with gentle compassion, soft warm street lamp halo behind them, the relentless rain falling outside the shelter",
+  "movimiento": "Slow pan between their matching tender expressions",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "y las caídas pasadas nos habían enseñado a ambos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven wiping away a tear with the back of her sleeve, small hopeful smile breaking through her sorrow, relieved expression",
+  "movimiento": "Slow push-in as a faint smile of relief illuminates her face",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Pensé que su regreso no era un tropiezo repetido,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, a faint hopeful light returning to his eyes, honest belief, soft breeze rustling his hair, raindrops catching golden street lamp glow",
+  "movimiento": "Subtle push-in capturing his earnest willingness to believe in her change",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "sino la madurez que finalmente había florecido tras la tormenta.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "looking past alei@joven at karin@joven opening a dark blue umbrella, stepping beside him with serene affection, rain pouring around their shared space",
+  "movimiento": "Smooth upward tilt from the umbrella opening to both of them smiling softly",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "Creí que el aprendizaje mutuo nos permitiría estar juntos de forma definitiva.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven taking the handle of the umbrella to shield her, standing close shoulder to shoulder, warm harmonious atmosphere amidst cold rain",
+  "movimiento": "Slow dolly backwards framing both of them united under the umbrella",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "Esa noche, mientras caminábamos despacio bajo el mismo paraguas",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven and karin@joven walking slowly side by side under a single dark umbrella, rain falling, wet street reflecting city shopfronts, autumn night",
+  "movimiento": "Smooth tracking shot following them as they walk away down the glistening wet avenue",
+  "importancia": 2,
+  "capitulo": 7
+ },
+ {
+  "texto": "por las calles iluminadas del centro, decidimos darnos una oportunidad real y seria.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven and karin@joven walking together, their hands occasionally brushing against each other, peaceful resolved expressions, golden bokeh of city lights",
+  "movimiento": "Tracking camera moving in front of them capturing their synchronized calm steps",
+  "importancia": 3,
+  "capitulo": 7
+ },
+ {
+  "texto": "No con la inocencia impulsiva del pueblo,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "close-up of their boots stepping in sync on the wet stone sidewalk, water splashing lightly, reflections of streetlights glowing on wet cobbles",
+  "movimiento": "Low angle tracking camera keeping pace with their steady footsteps",
+  "importancia": 1,
+  "capitulo": 7
+ },
+ {
+  "texto": "sino con el compromiso consciente de construir un futuro estable.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "wide distant view of alei@joven and karin@joven disappearing into the warm luminous city street under the rain, holding the shared umbrella, quiet hope",
+  "movimiento": "Slow pull-back and upward tilt toward the glowing rain-streaked night sky",
+  "importancia": 3,
+  "capitulo": 7
+ }
+]

@@ -1,0 +1,800 @@
+[
+ {
+  "texto": "La noticia del nacimiento me llegó a través de comentarios cruzados entre conocidos del pueblo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei as handsome young adult, dark navy knit sweater over white t-shirt, sitting alone at a wooden coffee shop table, looking down thoughtfully at a warm mug, soft golden bokeh background",
+  "movimiento": "slow camera zoom-in toward Alei's reflective face as he holds the warm coffee cup with both hands",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "La hija de Karin nació una mañana fría de finales de otoño.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "1girl, Karin as young mother in a humble dimly lit room, holding a tiny wrapped newborn baby tenderly, pale morning autumn light coming through a small window",
+  "movimiento": "slow pan across the quiet room focusing on Karin gently cradling her newborn daughter",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Sin embargo, la brevedad de esa vida recién llegada",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin close up face, tired expressive brown eyes, pale skin, holding her baby close to her chest, soft morning daylight, quiet melancholy",
+  "movimiento": "slow push-in on Karin's tired, emotional eyes looking down at her child",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "vino acompañada por otra certeza aplastante: Darío se había ido.",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_general",
+  "visual": "1boy, Dario walking away into the dark rainy night carrying a single black duffel bag, back view, wet asphalt, street lamps reflecting in puddles",
+  "movimiento": "camera remains static as Dario's silhouette slowly disappears down the dark rainy street",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "No hubo explicaciones ni despedidas formales.",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "autobus_noche",
+  "plano": "plano_medio",
+  "visual": "1boy, Dario sitting by a wet bus window at night, looking out with a cold distant expression, city lights blurred in background",
+  "movimiento": "slow pan right tracking Dario looking out the rain-streaked bus window",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Empacó una mochila, vendió lo poco que tenía de valor",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of an empty apartment table, key placed next to an empty wallet and discarded car keys, dim overhead light",
+  "movimiento": "slow tilt up from the empty table towards the open dark doorway",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "y abordó un transporte hacia la frontera",
+  "personajes": [],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_general",
+  "visual": "long distance red tail lights of a bus driving away on a dark wet country highway at night, misty atmosphere",
+  "movimiento": "slow pan following the red tail lights of the bus vanishing into the foggy distance",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "para eludir cualquier responsabilidad legal y económica.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of Karin's hands trembling slightly while holding unpaid utility bills and past-due notices on a small wooden table",
+  "movimiento": "slow push-in on the stack of paper bills held in Karin's trembling fingers",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "El hombre que se mostraba tan seguro al volante de su coche",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Dario in past memory, dark leather jacket, charming arrogant smirk, sitting inside a sports car at dusk",
+  "movimiento": "slow fade back from the vibrant memory frame into shadow",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "se esfumó en la sombra de su propia cobardía,",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "1boy, Dario's shadow cast on a wet brick wall at night under an orange street lamp, slowly dissolving into darkness",
+  "movimiento": "slow pan left across the empty rainy alley where Dario's shadow disappears",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "dejando tras de sí deudas, un contrato de alquiler vencido",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of a landlord's official eviction notice pinned to an old wooden door frame, dim hall lighting",
+  "movimiento": "slow downward tilt focusing on the official red stamp on the document",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "y a una madre joven con una recién nacida en brazos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin in simple cardigan, sitting on the edge of a small bed in a tiny room, cradling her sleeping infant tenderly, exhausted gentle smile",
+  "movimiento": "slow push-in on Karin gently rocking the sleeping baby in her arms",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "La realidad cayó sobre Karin con un peso descompresivo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin close up face, dark brown hair in a loose ponytail, eyes heavy with stress, looking down at a small budget ledger",
+  "movimiento": "slow pan down from Karin's exhausted eyes to her tight hand posture",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Sin haber terminado sus estudios universitarios, sin ahorros propios",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "1girl, Karin standing far away outside the university campus gates in autumn, watching students walk by while holding a baby blanket",
+  "movimiento": "slow pull-back camera motion widening the distance between Karin and the university entrance",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "y sin el respaldo económico de su familia, tuvo que suspender definitivamente la carrera.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "close up of an official student withdrawal form being signed with a ballpoint pen on a wooden counter, outdoor autumn leaves in background",
+  "movimiento": "slow push-in on the pen completing the signature on the withdrawal document",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Abandonó el pequeño departamento que compartía y alquiló un cuarto diminuto",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "1girl, Karin holding her baby while walking into a small humble room with peeled wallpaper and a single window",
+  "movimiento": "slow pan right across the cramped, dimly lit room as Karin steps inside",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "en un edificio antiguo de las afueras.",
+  "personajes": [],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "exterior view of an old worn brick apartment building in the suburban outskirts under a grey overcast sky",
+  "movimiento": "slow tilt up from the damp street to the high narrow windows of the building",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "A través de las paredes delgadas de yeso,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin sitting on a narrow bed at night, leaning her back against the thin plaster wall, looking up tiredly",
+  "movimiento": "slow push-in towards Karin resting her head against the wall in shadow",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "el llanto distante e incesante del bebé",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of a small wooden crib in twilight shadows, soft blanket gently moving as a baby rests",
+  "movimiento": "slow pan left across the crib bathed in dim blue room light",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "se convirtió en el único sonido que marcaba sus madrugadas.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin face close up in dark room, softly illuminated by the faint moon glow, brown eyes awake and looking at the ceiling with quiet maternal care",
+  "movimiento": "slow pull-back from Karin's tired face in the dark bedroom",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "La chica que solía correr libremente por los senderos de Gul,",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "1girl, Karin as 9 years old child, yellow sundress, long hair with bright red ribbon, running happily along the green grassy riverbank, golden sunbeams",
+  "movimiento": "slow tracking shot following young Karin running joyfully past tall poplar trees",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "riendo bajo la luz dorada del río,",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "1girl, young Karin 9 years old face close up, laughing innocently, bright brown eyes, red hair ribbon fluttering in warm breeze",
+  "movimiento": "slow push-in on young Karin's bright smiling face in memory glow",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "se vio de pronto atrapada en una rutina implacable",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin as adult young woman in simple domestic clothes, preparing a milk bottle in a tiny dark kitchen, tired flat gaze",
+  "movimiento": "slow horizontal pan showing Karin moving mechanically in the small kitchen",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "de biberones, pañales y facturas por pagar.",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of baby formula tins, folded cloth diapers, and handwritten expense notes lined up on a small kitchen counter",
+  "movimiento": "slow tilt down across the items neatly arranged on the counter",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Para sostener la crianza de su hija,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1girl, Karin in simple grey staff cardigan over white blouse, standing outside a large bustling retail shop in a modern mall",
+  "movimiento": "slow push-in towards Karin standing resiliently near the shop doorway",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Karin tuvo que aceptar un puesto de dependienta en una tienda de ropa",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin wearing a staff name tag on her grey cardigan, neatly folding clothes on a store table, bright fluorescent retail lighting around her",
+  "movimiento": "slow pan right tracking Karin's hands folding folded garments repeatedly",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "dentro de un gran centro comercial en el centro de la ciudad.",
+  "personajes": [],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "wide interior view of a multi-level modern shopping mall, glossy floors reflecting bright overhead lights, busy shoppers walking past retail store fronts",
+  "movimiento": "slow elevated pan across the crowded shopping mall concourse",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Su día a día quedó sepultado bajo el brillo metálico de las luces fluorescentes,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "sobre_hombro",
+  "visual": "over the shoulder view of Karin looking out at the endless stream of shoppers walking past the bright glass store window",
+  "movimiento": "slow push-in over Karin's shoulder toward the bustling bright corridor",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "el olor acre a telas sintéticas recién desempacadas",
+  "personajes": [],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of hands opening cardboard boxes filled with newly arrived wrapped clothing merchandise on a backroom table",
+  "movimiento": "slow tilt up from the shipping box to folded shirts on racks",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "y el pitido incesante y monótono de la caja registradora",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of Karin's slender hands scanning price tags at a modern electronic cash register counter",
+  "movimiento": "slow push-in on the glowing screen of the cash register unit",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "repitiéndose en bucle durante jornadas de ocho horas de pie.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin standing straight behind the checkout counter, beige skirt, posture strained from standing long hours, calm exhausted expression",
+  "movimiento": "slow camera zoom-in on Karin standing motionless amidst the busy shop environment",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "La vi una última vez a la distancia, semanas antes de mi partida.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1boy Alei in dark charcoal coat standing far away in the mall corridor, watching 1girl Karin working quietly inside the clothing shop across the hallway",
+  "movimiento": "slow tracking pan from Alei standing silently in shadow to Karin working under bright shop lights",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "Llevaba una tarjeta con su nombre prendida en la solapa",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of a small silver staff name tag reading 'Karin' pinned to the lapel of a simple grey cardigan",
+  "movimiento": "slow push-in on the staff name tag resting against her sweater",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "de un chaleco gris sin forma, doblando camisetas",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin in low ponytail dark brown hair, gently smoothing out a shirt on a wooden retail display display",
+  "movimiento": "slow pan left following Karin's mechanical hand movements",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "con la mirada fija en el suelo pulido.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin close up face looking downwards, brown eyes devoid of enthusiasm, soft gentle features cast in pale indoor light",
+  "movimiento": "slow push-in on Karin's downward gaze and stoic face",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "En sus ojos ya no quedaba rastro",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin face macro close up, large brown eyes looking melancholic and quiet, long dark eyelashes, fair skin",
+  "movimiento": "slow static hold on Karin's quiet eye expression",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "de la chispa habladora que conocí de niños; solo una profunda y silenciosa fatiga.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin standing motionless in the shop aisle, surrounded by bright colorful clothes, a silent shadow of fatigue over her delicate face",
+  "movimiento": "slow pull-back from Karin as crowds of blurred shoppers pass in front of the camera",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "Mi propio camino, mientras tanto, se trazaba en una dirección opuesta y definitiva.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei as young adult, charcoal sweater, sitting at a wooden desk filled with open textbooks and glowing computer monitor at night",
+  "movimiento": "slow push-in toward Alei focused on typing on his keyboard",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Meses atrás había enviado mis trabajos de investigación",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of Alei's hands placing thick research papers into large white mailing envelopes on his desk",
+  "movimiento": "slow pan across the stack of neatly printed academic research papers",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "y propuestas de tesis a varias instituciones académicas internacionales.",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of official international university logos printed on paper proposal cover sheets",
+  "movimiento": "slow upward tilt over the formal academic document headers",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "La carta de aceptación llegó finalmente en un sobre blanco y pesado:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of Alei's hands opening an official thick white paper envelope sealed with a red wax emblem",
+  "movimiento": "slow push-in as his fingers pull out the official acceptance letter",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "me habían otorgado una beca completa para cursar un máster de alto rendimiento",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei close up face, calm dark brown eyes reading the letter text, quiet stoic realization, soft desk lamp light",
+  "movimiento": "slow push-in on Alei's serene expression while reading",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "y continuar directamente hacia un doctorado interdisciplinario",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of the formal acceptance letter text highlighting 'Full Scholarship' and 'Ph.D. Program' in clean elegant print",
+  "movimiento": "slow pan right along the highlighted text lines on the paper",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "en Inteligencia Artificial en una prestigiosa universidad extranjera.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei holding the official letter near his glowing desktop computer screen showing AI algorithms and data models",
+  "movimiento": "slow tilt up from the letter to Alei's calm determined face",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "No sentí un triunfo desmedido ni un alivio vengativo al leer la carta.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei face close up, dark brown eyes looking quietly ahead, devoid of spite or arrogance, composed and mature face",
+  "movimiento": "slow static camera holding Alei's honest, balanced gaze",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Solo percibí una calma sobria,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei standing up slowly from his desk, walking toward the window to look out at the quiet night city",
+  "movimiento": "slow tracking pan as Alei walks over to the window reflection",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "el peso firme de un destino que requería toda mi disciplina.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "over the shoulder view of Alei looking through the glass window at distant city streetlights at midnight",
+  "movimiento": "slow push-in over Alei's shoulder towards the dark city skyline",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Empaqué mi vida entera en dos maletas de lona negra.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "1boy, Alei closing two large black canvas suitcases on the wooden floor of his nearly emptied student room",
+  "movimiento": "slow pan left across the minimalist packed room",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Dejé atrás los libros de texto gastados, los circuitos impresos",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of stacked engineering books and old disassembled computer circuit boards placed neatly in a box to be left behind",
+  "movimiento": "slow downward tilt over the old stacked study materials",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "que solían llenar mi pequeña mesa de noche",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of a bare wooden nightstand under soft dim morning light, empty space left clear",
+  "movimiento": "slow static camera shot on the bare nightstand",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "y las notas manuscritas donde alguna vez anoté las promesas rotas.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close up of Alei dropping a small handwritten note page into a trash bin, cold morning light",
+  "movimiento": "slow push-in as the paper falls softly inside the bin",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "El día del viaje,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "aeropuerto",
+  "plano": "plano_general",
+  "visual": "1boy, Alei standing with a dark wool coat carrying a duffel bag, looking out the massive glass terminal windows of an airport",
+  "movimiento": "slow tracking shot approaching Alei from behind in the wide terminal hall",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "el aeropuerto estaba sumergido en una luz de amanecer pálida y helada.",
+  "personajes": [],
+  "lugar": "aeropuerto",
+  "plano": "plano_general",
+  "visual": "wide shot of the international airport terminal glass facade, pale icy blue dawn light illuminating airplanes parked on the tarmac outside",
+  "movimiento": "slow horizontal pan across the expansive glass windows at sunrise",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "Al subir al avión y ocupar mi asiento junto a la ventanilla,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "autobus_noche",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei sitting by an airplane window seat, pale dawn light touching his sharp profile, calm brown eyes gazing outside",
+  "movimiento": "slow push-in on Alei seated quietly beside the rounded airplane window",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "sentí la vibración profunda de la estructura antes del despegue.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "autobus_noche",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei close up face resting against the window frame, eyes steady and relaxed, subtle reflections of runway lights on the pane",
+  "movimiento": "slow static frame catching the subtle light shifts across his face",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "El estruendo sordo de los motores del avión al ganar elevación",
+  "personajes": [],
+  "lugar": "aeropuerto",
+  "plano": "plano_general",
+  "visual": "exterior view of a large commercial airplane accelerating down the runway towards takeoff under a pale pink dawn sky",
+  "movimiento": "slow pan right following the airplane speeding down the runway",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "cortó el aire de la pista y, mientras la aeronave",
+  "personajes": [],
+  "lugar": "aeropuerto",
+  "plano": "plano_general",
+  "visual": "airplane soaring upwards into the sky, leaving the airport runways far below, golden morning sun breaking through clouds",
+  "movimiento": "slow upward tilt following the aircraft gaining altitude into the morning sky",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "atravesaba la capa densa de nubes,",
+  "personajes": [],
+  "lugar": "aeropuerto",
+  "plano": "plano_general",
+  "visual": "airplane wing slicing through thick fluffy cloud layer bathed in bright sunbeams, clear blue upper atmosphere",
+  "movimiento": "slow push-in through the glowing cloud tops",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "vi cómo la ciudad se reducía a un trazado insignificante de líneas y sombras grises.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "autobus_noche",
+  "plano": "sobre_hombro",
+  "visual": "over Alei's shoulder looking out the airplane oval window at the distant city below turning into small grid patterns",
+  "movimiento": "slow zoom out from the window view to reveal Alei sitting in serene composure",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "El traslado al extranjero marcó el inicio de un aislamiento voluntario y fértil.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "1boy, Alei wearing charcoal coat, walking across a grand autumn university courtyard with historic stone buildings and amber leaves",
+  "movimiento": "slow tracking shot following Alei walking purposefully across the university grounds",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "La universidad me recibió con edificios de piedra antigua,",
+  "personajes": [],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "majestic gothic stone building facades of a prestigious university under bright autumn afternoon sunlight",
+  "movimiento": "slow pan across the old stone architecture and ivy-covered walls",
+  "importancia": 1,
+  "capitulo": 12
+ },
+ {
+  "texto": "árboles de hojas cobrizas y una exigencia académica feroz.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei standing under golden autumn maple trees, holding heavy academic binders, confident calm gaze",
+  "movimiento": "slow push-in on Alei as autumn leaves gently drift down around him",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Las noches en la biblioteca, impregnadas de olor a papel viejo y café cargado,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "1boy, Alei sitting in a grand vintage university library at night, warm lamp light illuminating stacks of old books and his laptop",
+  "movimiento": "slow pan across the quiet grand library hall towards Alei at work",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "reemplazaron cualquier vestigio de mi antigua nostalgia.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei close up face illuminated by desk lamp and laptop glow, concentrated clear dark brown eyes, complete inner peace",
+  "movimiento": "slow camera push-in on Alei's serene and focused expression",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "No me marché para huir de Karin ni para demostrarle lo que había perdido.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei standing on a high university terrace overlooking autumn hills, charcoal wool coat, hands in pockets, looking forward",
+  "movimiento": "slow camera pan around Alei standing firmly against the sky",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Me marché porque entendí que mi existencia no podía seguir siendo una pausa",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei close up profile face, firm jawline, calm dark eyes looking into the horizon, warm breeze moving his hair softly",
+  "movimiento": "slow push-in on Alei's mature and resolute profile",
+  "importancia": 3,
+  "capitulo": 12
+ },
+ {
+  "texto": "a la espera de que alguien más decidiera cambiar.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei taking a deep breath of fresh air on the open campus grounds, calm posture, dignified independence",
+  "movimiento": "slow camera pull-back showing Alei centered in a peaceful open landscape",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "Nuestras vidas, que alguna vez corrieron juntas como el agua del río en Gul,",
+  "personajes": [
+   "alei@nino",
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "2children, young Alei 9 years old and young Karin 9 years old sitting together on mossy river stones in past memory, sunny afternoon light",
+  "movimiento": "slow fade in of the childhood memory frame by the crystal river",
+  "importancia": 2,
+  "capitulo": 12
+ },
+ {
+  "texto": "se habían separado para siempre en dos cauces inconciliables.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "universidad_extranjero",
+  "plano": "plano_general",
+  "visual": "1boy, Alei walking away into the distance along a wide stone pathway lined with golden autumn trees, back view, standing tall and free",
+  "movimiento": "slow camera pull-back as Alei walks forward towards his own bright future, frame fading gracefully",
+  "importancia": 3,
+  "capitulo": 12
+ }
+]

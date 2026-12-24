@@ -1,0 +1,698 @@
+[
+ {
+  "texto": "Hugo era la última persona de la que habría esperado una traición.",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, handsome young man, neat light brown hair parted to the side, gold-rimmed glasses, grey eyes, calm subtle smirk, wearing beige blazer, soft library bokeh background, anime style",
+  "movimiento": "Slow pan left as Hugo adjusts his gold-rimmed glasses with a calm expression.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Compartíamos mesa en la biblioteca del campus, tazas de café frío al amanecer",
+  "personajes": [
+   "alei@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "2boys, Alei sitting across Hugo at a wooden library table, laptops open, two cold paper coffee cups between them, dawn soft light through arched windows, vintage library setting",
+  "movimiento": "Slow zoom out showing both men working silently at the table in dawn light.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "y largas horas de silencio mientras los ordenadores procesaban algoritmos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "close-up of glowing laptop screen displaying lines of programming code, coffee mug, hands typing on keyboard, dark background, anime style",
+  "movimiento": "Static camera with code reflection gently flickering on the dark screen.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Llevaba gafas finas de montura dorada y poseía una voz fluida,",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Hugo talking with confidence, gold-rimmed glasses catching subtle light, light brown hair, grey eyes looking slightly to the side, refined features",
+  "movimiento": "Slow push-in on Hugo's face as he opens his mouth slightly speaking calmly.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "segura y persuasiva, capaz de convencer a cualquiera de que el camino más razonable era siempre el que él proponía.",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, Hugo leaning casually against a red brick university wall, hand in pocket, elegant posture, light blue shirt, confidence in expression",
+  "movimiento": "Slow tilt up from his hand to his confident smile.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Él conocía mi historia con Karin. No porque yo se la hubiera pregonado,",
+  "personajes": [
+   "alei@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "Over the shoulder shot from Alei's perspective looking at Hugo walking beside him along campus path, autumn leaves, soft sunlight",
+  "movimiento": "Slow tracking shot walking forward together along the campus path.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "sino porque Hugo era un observador meticuloso y,",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Hugo looking intently from a distance behind gold-rimmed glasses, sharp calculating grey eyes, subtle tilt of head",
+  "movimiento": "Slow zoom in on Hugo's calculating grey eyes.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "en nuestras charlas tras las clases de cálculo, mi forma de nombrarla dejaba poco margen a la duda.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei looking down wistfully, charcoal coat, dark brown eyes with gentle melancholic gaze, soft ambient university daylight",
+  "movimiento": "Alei blinks slowly and lowers his eyes with a gentle sigh.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Sin embargo, el interés de Hugo hacia Karin no nació del desconocimiento, sino de la oportunidad.",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, Hugo standing in campus hallway watching someone outside the window, thoughtful opportunistic expression, beige blazer",
+  "movimiento": "Slow pan right following Hugo turning his head towards the courtyard.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Comenzó a aparecer de forma aparentemente casual al final de mis clases,",
+  "personajes": [
+   "hugo@joven",
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "Two young men exiting university building, Hugo joining Alei smoothly at the bottom of red brick stairs",
+  "movimiento": "Wide camera tracking side movement as Hugo walks up beside Alei.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "justo cuando Karin me esperaba en la entrada del edificio de ladrillo rojo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1girl, Karin standing outside red brick building entrance, long brown hair, cream cardigan, beige skirt, waiting expectantly, soft daylight",
+  "movimiento": "Karin turns her head towards camera with a soft smile.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Al principio era solo un saludo educado, un comentario ingenioso que la hacía sonreír.",
+  "personajes": [
+   "karin@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1girl, 1boy, Karin laughing lightly at Hugo's remark, Hugo smiling charmingly, red brick wall background, autumn leaves",
+  "movimiento": "Karin covers her mouth laughing slightly while Hugo smiles warm.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Pero Hugo supo leer con precisión la vulnerabilidad que aún existía entre nosotros:",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Hugo's face in profile, watching intently behind gold-rimmed glasses, subtle calculating expression",
+  "movimiento": "Slow push-in on Hugo's profile as his expression hardens slightly.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "la inseguridad que Karin arrastraba y mi propia negativa a presionar o exigir un afecto",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Alei and Karin walking side by side with a slight gap between them, distant looks, autumn leaves falling",
+  "movimiento": "Slow backward tracking shot as the two walk silently in autumn wind.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "que no me fuera entregado de manera espontánea.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei looking straight ahead, calm reserved expression, cool winter sunlight, charcoal wool coat",
+  "movimiento": "Wind blows soft black bangs across Alei's calm face.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Donde yo ofrecía paciencia y una presencia silenciosa, Hugo desplegó una insistencia calculada.",
+  "personajes": [
+   "hugo@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, 1girl, Hugo leaning closer to Karin while walking together, Karin listening attentively, campus courtyard",
+  "movimiento": "Camera pans slowly following them walking side-by-side.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Empezó a invitarla a tomar café a solas entre clases,",
+  "personajes": [
+   "karin@joven",
+   "hugo@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "1girl, 1boy, Karin and Hugo sitting at a cozy cafe table, hot coffee cups, warm ambient light through large window",
+  "movimiento": "Hugo leans forward talking, Karin listens touching her coffee cup.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "a acompañarla a la parada del autobús y a escuchar sus dudas sobre el futuro.",
+  "personajes": [
+   "karin@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "1girl, 1boy, Hugo walking Karin under umbrella during dusk rain near bus stop, streetlights lighting wet pavement",
+  "movimiento": "Slow pan following the couple walking under rain.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Karin, siempre necesitada de una mirada ajena que reafirmara su valor de forma constante,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin's expressive brown eyes looking uncertain yet touched, glowing golden sunset light on soft bangs",
+  "movimiento": "Slow push-in on Karin's eyes blinking softly.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "fue cediendo terreno sin ofrecer resistencia.",
+  "personajes": [
+   "karin@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "Close-up of Hugo's hand gently taking Karin's hand, blur background, emotional anime style",
+  "movimiento": "Hugo's hand gently holds Karin's fingers, Karin doesn't pull away.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "Recuerdo el crujido de las hojas secas en los senderos del campus",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "Low angle shot of dry brown autumn leaves crunching on stone path, cool autumn afternoon lighting",
+  "movimiento": "Slow pan across the dry leaves blown by a cold breeze.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "y cómo la mirada de Karin hacia mí volvió a cambiarse.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin looking away avoidantly, subtle hesitant expression, fair skin, long dark brown hair",
+  "movimiento": "Karin slowly shifts her gaze away from the camera.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Se volvió distante, llena de pausas incómodas y respuestas cortas cuando caminábamos bajo el aire frío de la tarde.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Alei and Karin walking along outdoor university path, heavy silence, distance between them, chilly afternoon light",
+  "movimiento": "Slow tracking camera retreat as both walk forward in silence.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "La confirmación de lo que ocurría a mis espaldas no tardó en llegar.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei looking through window frame inside library, shadow on half his face, dark brown eyes serious",
+  "movimiento": "Slow push-in on Alei's eye profile looking through glass.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Una tarde, desde el ventanal de la biblioteca, los vi cruzar el patio empedrado.",
+  "personajes": [
+   "hugo@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "High angle shot from window looking down at Hugo and Karin walking across cobblestone courtyard, autumn trees",
+  "movimiento": "High angle slow pan following the two figures walking across courtyard.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Hugo le ajustaba a Karin la bufanda con un gesto pausado",
+  "personajes": [
+   "hugo@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, 1girl, Hugo gently wrapping a wool scarf around Karin's neck, standing close, romantic lighting",
+  "movimiento": "Hugo moves his hands adjusting scarf, Karin stands still looking at him.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "y ella lo miraba con la misma sonrisa cálida que, apenas unas semanas atrás, parecía reservada solo para mí.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1girl, Karin smiling warmly upward, bright eyes, blush on cheeks, soft golden hour sunlight",
+  "movimiento": "Slow zoom in on Karin's bright smiling face.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "Pocos días después, un compañero de clase me confirmó en tono casual",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei standing in library corridor, holding notebook, listening to off-screen voice, neutral guarded look",
+  "movimiento": "Alei pauses his movement, eyes tightening slightly.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "lo que yo ya había descifrado: Karin y Hugo habían iniciado un noviazgo formal.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei's face in deep shade, dark brown eyes closing slowly, calm suppressed emotional pain",
+  "movimiento": "Slow push-in as Alei closes his eyes and exhales slowly.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "El encuentro inevitable ocurrió a mitad de semana en el pasillo principal de la facultad.",
+  "personajes": [
+   "alei@joven",
+   "hugo@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "Wide hallway of university, bright fluorescent ceiling lights, Alei walking from left, Hugo and Karin walking from right",
+  "movimiento": "Slow dolly shot down the hallway as characters approach each other.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "El chirrido metálico de la tiza sobre la pizarra en clases nocturnas resonaba a lo lejos desde un aula abierta.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "Empty classroom doorway, blurred green chalkboard with chalk formulas, soft evening indoor lighting",
+  "movimiento": "Static camera focusing on glowing hallway floor light.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "Ninguno de los dos se detuvo. Hugo me sostuvo la mirada unos segundos",
+  "personajes": [
+   "hugo@joven",
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "Over Alei's shoulder, Hugo walking past, holding eye contact with cold calm defiance, carrying books",
+  "movimiento": "Camera pans slowly as Hugo passes by without slowing down.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "con una serenidad fría, casi desafiante, llevando sus libros bajo el brazo.",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Hugo's cold grey eyes looking directly sideways at camera, sharp jawline, gold glasses reflecting hallway light",
+  "movimiento": "Hugo's eyes maintain intense sideways gaze while moving past.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Yo no dije nada. No hubo reproches, ni escenas amargas,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei looking straight ahead, stoic expression, dark brown eyes unblinking, dignified composure",
+  "movimiento": "Alei walks forward smoothly with unwavering eyes.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "ni demandas de explicación. Pasé a su lado como si fuera un desconocido",
+  "personajes": [
+   "alei@joven",
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Alei walking past Hugo and Karin in the corridor, neither stopping, cold distance between them",
+  "movimiento": "Slow cross-tracking shot as they pass each other into opposite directions.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "más bajo la luz fluorescente del pabellón.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "Alei walking away down long university corridor under bright fluorescent lights, back turned to camera",
+  "movimiento": "Slow camera zoom out as Alei walks into distance alone.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "El dolor de esa certeza no fue un golpe estridente,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei sitting alone in dim room, shadow across face, quiet restrained sorrow, dark brown eyes",
+  "movimiento": "Slow tilt up from Alei's clasped hands to his silent face.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "sino una desilusión profunda y seca. No solo me dolía la facilidad",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Alei's hand resting flat on wooden desk surface, fingers clenching slowly into a firm fist",
+  "movimiento": "Fingers slowly tighten into a firm fist on the wood.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "con la que Karin borraba lo que habíamos reconstruido,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "Memory illusion visual: Karin laughing distantly in soft light, long dark brown hair fading into bokeh blur",
+  "movimiento": "Karin's image softly fades into dim lighting.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "sino la lealtad rota de alguien a quien consideraba un amigo cercano.",
+  "personajes": [
+   "hugo@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "Memory illusion visual: Hugo adjusting glasses with slight smirking confidence, dim blue background tint",
+  "movimiento": "Hugo's memory image dissolves smoothly.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Comprendí en ese instante que no podía continuar siendo el puerto de refugio",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei sitting upright at desk, sharp resolute posture, charcoal sweater, calm dark eyes",
+  "movimiento": "Alei lifts his head with determined calm expression.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "al que ella regresara cada vez que sus propias decisiones la desorientaban.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei's face lit by desk lamp glow, decisive firm look, black hair bangs shading brow",
+  "movimiento": "Slow push-in on Alei's determined eyes.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "Esa misma noche cerré la puerta de mi pequeño departamento",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Alei closing heavy wooden door from inside small apartment room, click of door lock, night setting",
+  "movimiento": "Door shuts firmly, locking out the corridor light.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "y me aislando del exterior. Encendí la lámpara de escritorio",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Hand turning on vintage brass desk lamp, warm amber glow illuminating stacks of textbooks and notebooks",
+  "movimiento": "Lamp switch turns on, warm golden light sweeps over desk.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "y dejé que la luz fluorescente sobre mis cuadernos de apuntes",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei leaning over open notebooks filled with calculus equations, lamp light casting long shadows",
+  "movimiento": "Slow camera drift right showing books and laptop on desk.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "a medianoche fuera mi única compañía. El ambiente olía a papel viejo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "Cozy tiny apartment room at night, glowing computer screen, wooden desk, quiet nocturnal study ambiance",
+  "movimiento": "Wide slow pan around quiet night room illuminated by glowing screen.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "y al humo del té caliente. Decidí que, si las personas y sus afectos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Close-up of steaming mug of hot tea next to dense mathematical notes and open laptop keyboard",
+  "movimiento": "Steam rises slowly from the tea mug in desk lamp glow.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "resultaban ser frágiles e inestables, la lógica, el código",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei looking focused at screen, reflection of bright blue code lines dancing across dark eyes",
+  "movimiento": "Reflection of scrolling code glimmers across Alei's eyes.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "y la matemática aplicada poseían una firmeza inmutable que nadie podía quitarme.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei typing with steady fast fingers on laptop keyboard, posture disciplined and firm, quiet room",
+  "movimiento": "Hands typing rapidly on keyboard with high focus.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "Me volqué por completo en mis estudios universitarios,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "1boy, Alei walking fast through campus library aisle filled with tall bookshelves, carrying heavy books",
+  "movimiento": "Tracking camera moves ahead of Alei walking purposefully.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "reduciendo mi vida al ritmo de las aulas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "Alei sitting in front row of large lecture hall, taking meticulous notes, quiet concentration",
+  "movimiento": "Slow pan across lecture hall focusing on Alei's concentrated face.",
+  "importancia": 1,
+  "capitulo": 6
+ },
+ {
+  "texto": "y las madrugadas frente a la pantalla.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Alei working late at night, glowing blue computer screen illuminating room, clock on wall showing late hour",
+  "movimiento": "Time lapse subtle camera zoom in on glowing screen.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "El tacto frío del teclado se convirtió en mi método de escape.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Macro shot of fingers pressing mechanical keyboard keys steadily under cool blue LED screen light",
+  "movimiento": "Rhythmic keypresses in crisp detailed focus.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "Me alejé definitivamente de Karin y de Hugo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Alei walking past university main entrance without turning head, crisp autumn air, coat buttoned up",
+  "movimiento": "Alei walks forward firmly without looking back.",
+  "importancia": 2,
+  "capitulo": 6
+ },
+ {
+  "texto": "cortando cualquier lazo sin buscar explicaciones. Elegí la disciplina severa",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei's calm determined face, dark brown eyes full of quiet inner strength, defined jawline",
+  "movimiento": "Slow push-in on Alei's serene yet resolute face.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "no solo como un camino profesional, sino como la única forma digna",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "Alei standing alone on university building steps at sunset, wind blowing coat slightly, skyline behind",
+  "movimiento": "Camera pulls back slowly revealing wide majestic sunset sky over campus.",
+  "importancia": 3,
+  "capitulo": 6
+ },
+ {
+  "texto": "de reconstruir mi propia tranquilidad.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "1boy, Alei taking a deep calm breath, soft smile of peace on lips, cool evening breeze, anime style",
+  "movimiento": "Alei takes a slow breath and walks forward out of frame into peace.",
+  "importancia": 3,
+  "capitulo": 6
+ }
+]
