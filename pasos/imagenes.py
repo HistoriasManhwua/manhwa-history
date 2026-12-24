@@ -150,7 +150,7 @@ def main():
         usadas = sorted({resolver(k, pers) for e in esc["escenas"] for k in e.get("personajes", [])} - {None})
         gen.cargar(con_ip=False)
         for k in reparto(usadas, a.parte, a.partes):
-            p = (f"{pers[k]['tags']}, solo, portrait, upper body, looking at viewer, front view, neutral expression, "
+            p = (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, neutral expression, "
                  f"simple background, white background, {ESTILO}, {CALIDAD}")
             img, t = gen.generar(p, semilla(k), ancho=1024, alto=1024)
             img.save(f"{fdir}/{k.replace('@', '_')}.png")
@@ -176,7 +176,7 @@ def main():
                 cuenta = cuenta.replace("1boys", "1boy")
             desc_pers = " BREAK ".join(pers[k]["tags"].replace("1boy, ", "").replace("1girl, ", "") for k in claves)
             lugar = lugares.get(e.get("lugar"), {}).get("tags", "")
-            prompt = ", ".join(x for x in [cuenta, "solo" if n == 1 else "", desc_pers, e.get("visual", ""),
+            prompt = ", ".join(x for x in [cuenta, "solo" if n == 1 else "", "safe", desc_pers, e.get("visual", ""),
                                             PLANOS.get(e.get("plano"), ""), lugar, ESTILO, CALIDAD] if x)
             if n == 0:
                 prompt = "no humans, " + prompt
