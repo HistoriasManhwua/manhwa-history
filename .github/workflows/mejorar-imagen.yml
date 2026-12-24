@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: |
-          pip install -q --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q --no-cache-dir spandrel opencv-python-headless numpy
           curl -sSLf -o /tmp/x4.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
           for f in portada/ref*.png; do python portada/mejorar.py /tmp/x4.pth "$f" "${f%.png}_x4.png"; done
