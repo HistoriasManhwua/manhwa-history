@@ -43,7 +43,8 @@ def personajes_de(biblia):
     m = {}
     for p in biblia["personajes"]:
         for etapa, a in p.get("aspectos", {}).items():
-            m[f"{p['id']}@{etapa}"] = {"nombre": p["nombre"], "tags": a["tags"], "edad": a.get("edad")}
+            tags = a["tags"].replace("1man", "1boy, mature male").replace("1woman", "1girl, mature female")
+            m[f"{p['id']}@{etapa}"] = {"nombre": p["nombre"], "tags": tags, "edad": a.get("edad")}
     return m
 
 
