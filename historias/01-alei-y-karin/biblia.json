@@ -1,0 +1,435 @@
+{
+ "titulo": "La persona que nunca pude olvidar",
+ "titulo_alternativo": "Desde el principio conocerte fue un error",
+ "logline": "Alei renuncia repetidamente al amor de Karin por lealtad a los suyos, hasta que el desamor transforma su tristeza en una búsqueda personal de excelencia y paz interior.",
+ "tema": "El crecimiento personal nacido del desamor, el aprendizaje de no anteponer la felicidad ajena a la propia y la aceptación serena del destino.",
+ "narrador": "alei",
+ "personajes": [
+  {
+   "id": "alei",
+   "nombre": "Alei",
+   "rol": "Protagonista y narrador",
+   "personalidad": "Inteligente, reservado, profundamente sensible y perseverante. Su gran defecto inicial es anteponer el bienestar de los demás a los suyos.",
+   "voz_y_forma_de_hablar": "Voz pausada, honesta y reflexiva. Habla con precisión, evocando memorias sensoriales sin amargura.",
+   "aspectos": {
+    "nino": {
+     "edad": 9,
+     "tags": "1boy, 9yo, short messy dark brown hair, deep amber eyes, pale skin, thin build, beige cotton shirt, brown trousers, dusty leather shoes"
+    },
+    "joven": {
+     "edad": 21,
+     "tags": "1boy, 21yo, short messy dark brown hair, deep amber eyes, pale skin, lean build, simple navy blue sweater, denim jeans, canvas shoes"
+    },
+    "adulto": {
+     "edad": 35,
+     "tags": "1man, 35yo, short messy dark brown hair with slight grey temples, deep amber eyes, pale skin, tall lean build, tailored charcoal grey suit, white dress shirt, elegant watch"
+    }
+   }
+  },
+  {
+   "id": "karin",
+   "nombre": "Karin",
+   "rol": "Coprotagonista y primer amor de Alei",
+   "personalidad": "Espontánea, afectuosa, carismática pero contradictoria e inestable en sus decisiones emocionales.",
+   "voz_y_forma_de_hablar": "Voz dulce, directa y expresiva, cargada de matices cambiantes.",
+   "aspectos": {
+    "nino": {
+     "edad": 9,
+     "tags": "1girl, 9yo, long wavy hazel brown hair, light brown eyes, warm fair skin, yellow sundress, red ribbon in hair, sandals"
+    },
+    "joven": {
+     "edad": 21,
+     "tags": "1girl, 21yo, long wavy hazel brown hair, light brown eyes, warm fair skin, slender build, cream knitted cardigan, floral print skirt"
+    },
+    "adulto": {
+     "edad": 35,
+     "tags": "1woman, 35yo, long wavy hazel brown hair tied in a low ponytail, light brown eyes, warm fair skin, tired expression, simple retail uniform, apron"
+    }
+   }
+  },
+  {
+   "id": "mateo",
+   "nombre": "Mateo",
+   "rol": "Primo de Alei y primer pretendiente",
+   "personalidad": "Extrovertido, impulsivo y cariñoso, incapaz de ver el sacrificio de su primo.",
+   "voz_y_forma_de_hablar": "Voz firme, entusiasta y despreocupada.",
+   "aspectos": {
+    "joven": {
+     "edad": 22,
+     "tags": "1boy, 22yo, short black hair, dark brown eyes, athletic build, green flannel shirt, dark jeans"
+    }
+   }
+  },
+  {
+   "id": "hugo",
+   "nombre": "Hugo",
+   "rol": "Amigo universitario de Alei y segundo pretendiente",
+   "personalidad": "Ambicioso, persuasivo y oportuno.",
+   "voz_y_forma_de_hablar": "Voz fluida y segura, tono persuasivo.",
+   "aspectos": {
+    "joven": {
+     "edad": 22,
+     "tags": "1boy, 22yo, neat short blonde hair, clear blue eyes, sharp jawline, grey hoodie, black jeans"
+    }
+   }
+  },
+  {
+   "id": "valeria",
+   "nombre": "Valeria",
+   "rol": "Amiga de Karin que causa el malentendido",
+   "personalidad": "Manipuladora, celosa y calculadora.",
+   "voz_y_forma_de_hablar": "Voz rápida, sugerente y cortante.",
+   "aspectos": {
+    "joven": {
+     "edad": 23,
+     "tags": "1girl, 23yo, medium dark hair bob cut, sharp dark eyes, slender build, burgundy jacket, silver earrings"
+    }
+   }
+  },
+  {
+   "id": "dario",
+   "nombre": "Darío",
+   "rol": "Pareja de Karin y padre de su hija",
+   "personalidad": "Encantador al principio, irresponsable y cobarde al enfrentar la paternidad.",
+   "voz_y_forma_de_hablar": "Voz grave, confiada y distante.",
+   "aspectos": {
+    "joven": {
+     "edad": 25,
+     "tags": "1boy, 25yo, slicked back dark hair, hazel eyes, stylish leather jacket, dark trousers"
+    }
+   }
+  }
+ ],
+ "lugares": [
+  {
+   "id": "gul_plaza",
+   "nombre": "Plaza principal de Gul",
+   "descripcion": "El corazón de un pequeño pueblo de menos de quinientos habitantes, rodeado de colinas verdes, bancos de madera gastada y olor a pino mojado.",
+   "tags": "small rural village square, cobblestone paths, old wooden benches, pine trees, soft misty morning light"
+  },
+  {
+   "id": "gul_rio",
+   "nombre": "La orilla del río en Gul",
+   "descripcion": "Un rincón escondido cerca del agua donde los niños del pueblo se refugiaban bajo el dosel de los álamos.",
+   "tags": "riverbank, crystal clear shallow river, poplar trees, mossy stones, golden afternoon sunlight"
+  },
+  {
+   "id": "ciudad_universidad",
+   "nombre": "Campus universitario de la ciudad",
+   "descripcion": "Edificios de ladrillo rojo, pasillos empedrados y bibliotecas antiguas impregnadas de olor a papel viejo y café cargado.",
+   "tags": "university campus, red brick buildings, autumn leaves on paths, vintage library interiors, soft ambient daylight"
+  },
+  {
+   "id": "departamento_alei",
+   "nombre": "Pequeño apartamento de estudiante",
+   "descripcion": "Un espacio humilde iluminado por una lámpara de escritorio, lleno de libros de cálculo y ordenadores desarmados.",
+   "tags": "cozy tiny apartment room, wooden desk, glowing computer screen, stacks of books, night room lighting"
+  },
+  {
+   "id": "centro_comercial",
+   "nombre": "Centro comercial urbano",
+   "descripcion": "Un espacio amplio de luces fluorescentes, tiendas de ropa y constante bullicio de transeúntes.",
+   "tags": "modern shopping mall interior, bright fluorescent lights, retail shops, glossy floors, busy crowd background"
+  },
+  {
+   "id": "sede_tecnologica",
+   "nombre": "Sede principal de la empresa tecnológica",
+   "descripcion": "Un rascacielos moderno con cristaleras panorámicas, diseños minimalistas e iluminación cálida con vistas a una metrópoli internacional.",
+   "tags": "modern tech company office, glass floor to ceiling windows, skyline views, minimalist interior design, warm sunset glow"
+  }
+ ],
+ "capitulos": [
+  {
+   "n": 1,
+   "titulo": "Las raíces en el barro",
+   "etapa": "nino",
+   "resumen": "Alei evoca sus primeros recuerdos en Gul, un pueblo pequeño envuelto en niebla y aroma a pino. Describe el día en que conoció a Karin junto al río cuando ambos tenían nueve años. La conexión entre ellos es inmediata, sincera y basada en risas compartidas y secretos infantiles. Karin llevaba una cinta roja en su cabello avellana que Alei jamás olvidará. La infancia concluye cuando Karin debe marcharse temporalmente del pueblo con su familia, dejando en Alei una huella imborrable.",
+   "emocion": "Nostalgia luminosa",
+   "recuerdos_sensoriales": [
+    "El olor a pino húmedo tras la lluvia",
+    "El roce del agua fría del río en los pies descalzos",
+    "La cinta roja brillando entre el cabello avellana de Karin"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "gul_plaza",
+    "gul_rio"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 2,
+   "titulo": "El eco de la mirada",
+   "etapa": "joven",
+   "resumen": "Años después, en la juventud, Alei y Karin coinciden nuevamente al regresar a Gul durante unas vacaciones universitarias. El reencuentro en la plaza desata emociones que ambos creían adormecidas. La mirada de Karin conserva el mismo brillo de la infancia y los amigos comunes confirman que ella siente lo mismo. Retoman sus paseos y confidencias, reviviendo la calidez del pasado. Alei siente que ha llegado el momento de dar el paso y confecciona el plan para declararle su amor.",
+   "emocion": "Esperanza y anhelo",
+   "recuerdos_sensoriales": [
+    "El crujido de las hojas secas bajo sus botas",
+    "El calor de la mano de Karin al rozar la suya por accidente",
+    "El sabor dulce del helado compartido en la banca gastada"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "gul_plaza"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 3,
+   "titulo": "La sombra del parentesco",
+   "etapa": "joven",
+   "resumen": "Antes de que Alei pueda confesar sus sentimientos, su primo Mateo llega al pueblo y se enamora perdidamente de Karin a primera vista. Mateo ignora la historia secreta entre Alei y Karin y le confiesa a su primo su entusiasmo. Fiel a su tendencia de anteponer la dicha ajena a la propia, Alei decide dar un paso atrás en silencio para evitar lastimar a Mateo. Mateo comienza a cortejar intensamente a Karin ante la mirada resignada de Alei.",
+   "emocion": "Renuncia melancólica",
+   "recuerdos_sensoriales": [
+    "El peso sofocante del silencio durante las cenas familiares",
+    "La risa estridente de Mateo resonando en la plaza",
+    "El olor a humo de leña en el aire del atardecer"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "mateo"
+   ],
+   "lugares": [
+    "gul_plaza"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 4,
+   "titulo": "La primera elección",
+   "etapa": "joven",
+   "resumen": "Karin manifiesta inicialmente estar enamorada únicamente de Alei y busca explicaciones ante su repentina distancia. Sin embargo, la persistencia de Mateo y la frialdad forzada de Alei la conducen a aceptar el noviazgo con el primo. Alei presenciará el romance desde la barrera, contemplándolos juntos en los mismos senderos donde él solía caminar con ella. A pesar del dolor lacerante, Alei rehúsa buscar el consuelo de otra persona porque su corazón permanece intacto para su primer amor.",
+   "emocion": "Dolor contenido",
+   "recuerdos_sensoriales": [
+    "La vista lejana de Karin caminando del brazo de Mateo",
+    "El tacto frío de las barandillas de madera donde solía esperarla",
+    "El eco de sus propios pasos solitarios de regreso a casa"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "mateo"
+   ],
+   "lugares": [
+    "gul_rio",
+    "gul_plaza"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 5,
+   "titulo": "El retorno inestable",
+   "etapa": "joven",
+   "resumen": "Meses más tarde, la relación entre Karin y Mateo llega a su fin al darse cuenta ella de que no puede correspondere con la misma intensidad. Karin vuelve a buscar inmediatamente a Alei, pidiéndole disculpas por lo sucedido y buscando retomar su vínculo. Alei, impulsado por el afecto incondicional que siente, la recibe de nuevo sin reproches. Comienzan a salir y hablar con frecuencia en la ciudad donde estudian, reviviendo la ilusión de construir algo duradero.",
+   "emocion": "Reconciliación frágil",
+   "recuerdos_sensoriales": [
+    "El aroma del café recién preparado en la cafetería del campus",
+    "El sonido suave de la voz de Karin pidiendo perdón",
+    "La luz dorada de la tarde filtrándose por las ventanas del aula"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "ciudad_universidad"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 6,
+   "titulo": "La grieta en la amistad",
+   "etapa": "joven",
+   "resumen": "Hugo, un amigo cercano de Alei en la universidad, empieza a interesarse abiertamente por Karin. Sabiendo que Alei siente devoción por ella, Hugo aprovecha los momentos de duda de Karin para pretenderla. Desconcertantemente, Karin cede al cortejo de Hugo y acepta iniciar un noviazgo con él. Alei se siente profundamente desilusionado no solo con su amigo, sino con la falta de determinación de Karin. Decide alejarse de ambos y volcarse completamente en sus estudios universitarios.",
+   "emocion": "Desilusión y refugio en la mente",
+   "recuerdos_sensoriales": [
+    "El chirrido metálico de la tiza sobre la pizarra en clases nocturnas",
+    "La luz fluorescente sobre sus cuadernos de apuntes a medianoche",
+    "El encuentro incómodo y silencioso con Hugo en los pasillos"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "hugo"
+   ],
+   "lugares": [
+    "ciudad_universidad",
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 7,
+   "titulo": "El refugio de la disciplina",
+   "etapa": "joven",
+   "resumen": "Alei se sumerge en la programación, la matemática aplicada y la inteligencia artificial para apaciguar el dolor interior. Obtiene calificaciones sobresalientes y se gradúa con máximos honores. Tras romper su efímero noviazgo con Hugo, Karin regresa una vez más a la vida de Alei. Ella le expresa arrepentimiento y esta vez Alei cree sinceramente que el aprendizaje maduro de ambos les permitirá estar juntos de forma definitiva. Deciden intentarlo seriamente.",
+   "emocion": "Determinación y cautela",
+   "recuerdos_sensoriales": [
+    "El tacto frío del teclado durante madrugadas interminables",
+    "El pergamino suave de su diploma universitario",
+    "El abrazo tembloroso de Karin bajo la lluvia de la ciudad"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "ciudad_universidad",
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 8,
+   "titulo": "La telaraña de las mentiras",
+   "etapa": "joven",
+   "resumen": "Cuando la relación parece asentarse, Valeria, una supuesta amiga de Karin, interviene sembrando falsedades. Valeria le inventa a Karin rumores sobre supuestas infidelidades y engaños de Alei. En lugar de confrontar directamente a Alei para escuchar su versión, Karin reacciona impulsivamente con rabia y se distancia de él bruscamente. Alei intenta aclarar la situación, pero Karin se niega a escucharlo y decide cortar todo contacto con él.",
+   "emocion": "Frustración e impotencia",
+   "recuerdos_sensoriales": [
+    "El tono tajante de la voz de Karin por teléfono antes de colgar",
+    "La mirada desafiante y fría de Valeria en la entrada del campus",
+    "La lluvia golpeando los cristales de la habitación en penumbra"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "valeria"
+   ],
+   "lugares": [
+    "ciudad_universidad",
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 9,
+   "titulo": "El laberinto de las sustituciones",
+   "etapa": "joven",
+   "resumen": "Tras la separación, Karin inicia rápidamente una relación formal con Darío, un joven apuesto y llamativo. Mientras tanto, Alei se concentra en ahorrar dinero, iniciar sus proyectos de investigación y prepararse para postular a un máster especializado en inteligencia artificial. Karin y Darío tienen altibajos constantes; en un receso temporal de su relación con Darío, Karin vuelve a buscar a Alei. Alei, débil ante el sentimiento reprimido, vuelve a caer en la dinámica de recibirla.",
+   "emocion": "Cansancio emocional",
+   "recuerdos_sensoriales": [
+    "El motor rugiente del coche de Darío al recoger a Karin",
+    "El olor a tabaco y perfume barato en la chaqueta de Darío",
+    "El tibio vapor de las tazas de té en sus breves reencuentros"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "dario"
+   ],
+   "lugares": [
+    "ciudad_universidad",
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 10,
+   "titulo": "La revelación de la grieta",
+   "etapa": "joven",
+   "resumen": "Durante una reunión informal con viejos conocidos en un bar de la ciudad, los amigos de Alei comienzan a hacer bromas desconsideradas sobre Karin. Entre risas, le revelan casualmente a Alei que Karin está embarazada de Darío. La noticia cae sobre Alei como un golpe aplastante: comprende que la mujer a quien planeaba entregarle su vida estaba esperando un hijo de otro hombre mientras él volvía a ilusionarse. Su mundo idealizado se derrumba definitivamente.",
+   "emocion": "Desolación y quiebre",
+   "recuerdos_sensoriales": [
+    "El tintineo amargo de los vasos de cerveza sobre la mesa de madera",
+    "El zumbido sordo en sus oídos al escuchar la palabra 'embarazada'",
+    "El aire helado de la calle al salir bruscamente del bar"
+   ],
+   "personajes": [
+    "alei"
+   ],
+   "lugares": [
+    "ciudad_universidad"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 11,
+   "titulo": "El candado de piedra",
+   "etapa": "joven",
+   "resumen": "Lleno de indignación y dolor, Alei busca inmediatamente a Karin para enfrentarla. Le expresa la herida profunda que le ha provocado su inconsistencia. Le declara tajantemente que jamás volverá a intentar una relación romántica con ella y pronunciará las palabras decisivas: 'Siempre estaré si me necesitas como ser humano, pero mi corazón se ha cerrado para ti para siempre'. Karin llora en silencio al comprender la gravedad de lo que ha perdido.",
+   "emocion": "Cierre tajante y dignidad",
+   "recuerdos_sensoriales": [
+    "La palidez instantánea en el rostro de Karin al ser descubierta",
+    "El sonido seco de la puerta al cerrarse a sus espaldas",
+    "El temblor de sus propias manos al alejarse caminando bajo el alumbrado público"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 12,
+   "titulo": "Caminos divergentemente trazados",
+   "etapa": "joven",
+   "resumen": "Karin da a luz a su hija. Poco tiempo después del nacimiento, Darío la abandona por completo y abandona el país para eludir responsabilidades. Sin el futuro brillante que pudo haber tenido y sin estudios concluidos, Karin entra a trabajar en una tienda de un centro comercial para mantener a su bebé. Por su parte, Alei se marcha al extranjero tras ser admitido en un prestigioso programa de máster y posterior doctorado interdisciplinario en Inteligencia Artificial.",
+   "emocion": "Contraste de realidades",
+   "recuerdos_sensoriales": [
+    "El pitido incesante de la caja registradora en el centro comercial",
+    "El llanto distante de un bebé entre paredes delgadas",
+    "El estruendo de los motores del avión al despegar hacia el extranjero"
+   ],
+   "personajes": [
+    "alei",
+    "karin",
+    "dario"
+   ],
+   "lugares": [
+    "centro_comercial",
+    "departamento_alei"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 13,
+   "titulo": "La cumbre alcanzada",
+   "etapa": "adulto",
+   "resumen": "Alei completa su doctorado y un postdoctorado en una institución internacional de élite. Funda una compañía global de tecnología e inteligencia artificial que alcanza un éxito rotundo. Se convierte en un reconocido empresario y científico. Aclara en su fuero interno que este enorme esfuerzo no fue para demostrarle nada a Karin ni por despecho, sino porque descubrió que tenía una vida propia, valiosa y llena de metas independientes que merecían ser vividas.",
+   "emocion": "Realización y paz interior",
+   "recuerdos_sensoriales": [
+    "El brillo del sol reflejado en las paredes de cristal del rascacielos",
+    "El murmullo de admiración en conferencias internacionales de tecnología",
+    "La textura firme de su traje a medida al contemplar la ciudad"
+   ],
+   "personajes": [
+    "alei"
+   ],
+   "lugares": [
+    "sede_tecnologica"
+   ],
+   "palabras": 725
+  },
+  {
+   "n": 14,
+   "titulo": "El reflejo en el cristal",
+   "etapa": "adulto",
+   "resumen": "De visita oficial en su país natal años después, Alei pasa casualmente por el centro comercial y divisa a Karin a la distancia, trabajando tras el mostrador de una tienda de ropa con su uniforme sencillo. Ella levanta la vista y lo reconoce en su figura impecable y madura. Ambos cruzan miradas breves. Karin comprende con pesar que aquel chico que siempre regresaba a ella ya no estará jamás disponible. Alei sonríe con serenidad, le desea sinceramente lo mejor en silencio y continúa su camino sin mirar atrás, en paz con su destino y sin haber vuelto a enamorarse.",
+   "emocion": "Aceptación serena y cierre definitivo",
+   "recuerdos_sensoriales": [
+    "El contraste entre la luz brillante del centro comercial y la sombra de su reflejo",
+    "El aroma lejano a pino que de pronto evoca su memoria",
+    "El sonido de sus propios pasos firmes alejándose hacia su libertad"
+   ],
+   "personajes": [
+    "alei",
+    "karin"
+   ],
+   "lugares": [
+    "centro_comercial",
+    "sede_tecnologica"
+   ],
+   "palabras": 725
+  }
+ ]
+}

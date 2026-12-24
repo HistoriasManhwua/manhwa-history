@@ -1,0 +1,206 @@
+{
+ "pedido": "prueba-1min",
+ "historia": "01-alei-y-karin",
+ "titulo": "La persona que nunca pude olvidar",
+ "escenas": [
+  {
+   "texto": "Hay olores que se quedan atascados en la memoria.",
+   "personajes": [
+    "alei@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "primer_plano",
+   "visual": "1boy, 21yo, short messy dark brown hair, deep amber eyes, pale skin, simple navy blue sweater, thoughtful nostalgic expression, looking slightly off-camera, soft evening dusk light, misty background",
+   "movimiento": "slow push-in towards Alei's face as his eyes blink softly with a quiet reflection",
+   "importancia": 1,
+   "capitulo": 0,
+   "id": "e0000"
+  },
+  {
+   "texto": "Para mí, el pueblo de Gul siempre olió a pino húmedo",
+   "personajes": [],
+   "lugar": "gul_plaza",
+   "plano": "plano_general",
+   "visual": "small rural village square, cobblestone paths, old wooden benches, tall pine trees, soft misty evening twilight, damp ground after rain, vintage lamp posts glowing warmly",
+   "movimiento": "slow horizontal pan across the misty village square revealing glowing streetlights",
+   "importancia": 1,
+   "capitulo": 0,
+   "id": "e0001"
+  },
+  {
+   "texto": "y al aroma dulce del jabón que usaba Karin de niña.",
+   "personajes": [
+    "karin@nino"
+   ],
+   "lugar": "gul_rio",
+   "plano": "detalle",
+   "visual": "flashback memory, 1girl, 9yo, long wavy hazel brown hair, red ribbon in hair, yellow sundress, sitting by shallow river water, golden afternoon sun rays, gentle breeze touching river plants",
+   "movimiento": "slow camera tilt up from mossy river stones to Karin's floating red ribbon",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0002"
+  },
+  {
+   "texto": "Tenía veintiún años cuando volví a verla en la fiesta de la plaza.",
+   "personajes": [
+    "alei@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "plano_medio",
+   "visual": "1boy, 21yo, dark brown hair, navy blue sweater, standing amidst crowd in festive square, warm hanging festival lights, colorful bokeh in background, surprised expression",
+   "movimiento": "slow zoom in on Alei standing still while blurred crowd silhouettes pass around him",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0003"
+  },
+  {
+   "texto": "El barullo de la gente se apagó",
+   "personajes": [
+    "alei@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "sobre_hombro",
+   "visual": "over the shoulder view from behind Alei looking toward festive square crowd, warm string lanterns, soft blurred background lights",
+   "movimiento": "slow focus shift from foreground shoulder blur to illuminated background",
+   "importancia": 1,
+   "capitulo": 0,
+   "id": "e0004"
+  },
+  {
+   "texto": "en mi mente en cuanto cruzamos la mirada.",
+   "personajes": [
+    "alei@joven",
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "plano_medio",
+   "visual": "1boy, 21yo, dark brown hair, amber eyes, facing 1girl, 21yo, long wavy hazel brown hair, cream cardigan, locked eye contact across cobblestone path, quiet emotional tension",
+   "movimiento": "slow push-in between the two characters as time seems to freeze around them",
+   "importancia": 3,
+   "capitulo": 0,
+   "id": "e0005"
+  },
+  {
+   "texto": "Llevaba el pelo suelto, ondeando al viento",
+   "personajes": [
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "primer_plano",
+   "visual": "1girl, 21yo, long wavy hazel brown hair blowing softly in wind, light brown eyes, warm fair skin, soft glow from string lights in background",
+   "movimiento": "slow motion hair swaying gently in the evening wind, eyes softening",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0006"
+  },
+  {
+   "texto": "exactamente como en el río donde jugábamos de niños.",
+   "personajes": [
+    "alei@nino",
+    "karin@nino"
+   ],
+   "lugar": "gul_rio",
+   "plano": "plano_general",
+   "visual": "flashback memory, 1boy, 9yo, thin build, 1girl, 9yo, yellow sundress, playing near clear shallow river, lush poplar trees, golden sunlight filtering through canopy",
+   "movimiento": "slow pan across the sunny riverbank capturing innocent childhood memory",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0007"
+  },
+  {
+   "texto": "Ella sonrió con esa torpeza tan suya,",
+   "personajes": [
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "primer_plano",
+   "visual": "1girl, 21yo, hazel brown hair, light brown eyes, shy endearing smile, slight blush on cheekbones, warm lantern lighting",
+   "movimiento": "slow push-in as Karin smiles bashfully and tilts her head slightly",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0008"
+  },
+  {
+   "texto": "reduciendo años de ausencia a un solo paso.",
+   "personajes": [
+    "alei@joven",
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "plano_medio",
+   "visual": "1girl, 21yo, cream knitted cardigan, stepping closer to 1boy, 21yo, navy sweater, closing distance between them on cobblestone path",
+   "movimiento": "slow tracking shot following Karin taking a step forward toward Alei",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0009"
+  },
+  {
+   "texto": "«Has cambiado poco, Alei», dijo, rozando apenas mi brazo.",
+   "personajes": [
+    "alei@joven",
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "detalle",
+   "visual": "close-up shot of Karin's delicate hand gently brushing against Alei's navy blue sweater sleeve, intimate gesture, soft warm bokeh background",
+   "movimiento": "slow camera tilt following Karin's fingers softly touching his arm",
+   "importancia": 3,
+   "capitulo": 0,
+   "id": "e0010"
+  },
+  {
+   "texto": "«Tú sigues teniendo la misma mirada», respondí, sintiendo un nudo en la garganta.",
+   "personajes": [
+    "alei@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "primer_plano",
+   "visual": "1boy, 21yo, deep amber eyes glistening with emotion, parting lips slightly to speak, vulnerable hesitant facial expression, warm ambient lighting",
+   "movimiento": "slow zoom on Alei's face as he swallows nervously and looks gently into her eyes",
+   "importancia": 3,
+   "capitulo": 0,
+   "id": "e0011"
+  },
+  {
+   "texto": "Hablamos apenas unos minutos, pero tuve la absurda certidumbre de que nada había cambiado.",
+   "personajes": [
+    "alei@joven",
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "plano_medio",
+   "visual": "1boy, 21yo, and 1girl, 21yo, standing together talking softly near wooden bench, gentle expressions, peaceful night square background",
+   "movimiento": "slow orbiting camera movement around the two figures chatting warmly",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0012"
+  },
+  {
+   "texto": "Me equivocaba. Aquella noche no lo sabía,",
+   "personajes": [
+    "alei@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "primer_plano",
+   "visual": "1boy, 21yo, dark brown hair, deep amber eyes looking down solemn and reflective, shadow falling across half his face, cool dim atmosphere",
+   "movimiento": "slow camera pull-back as shadow subtly deepens over Alei's countenance",
+   "importancia": 2,
+   "capitulo": 0,
+   "id": "e0013"
+  },
+  {
+   "texto": "pero ese cruce de miradas marcaría el resto de mi existencia.",
+   "personajes": [
+    "alei@joven",
+    "karin@joven"
+   ],
+   "lugar": "gul_plaza",
+   "plano": "plano_general",
+   "visual": "wide cinematic view of village square at night, Alei and Karin standing under hanging festival lanterns, pine trees silhouetted against dark night sky",
+   "movimiento": "slow crane shot pulling back and upward, shrinking the couple within the illuminated square",
+   "importancia": 3,
+   "capitulo": 0,
+   "id": "e0014"
+  }
+ ]
+}
