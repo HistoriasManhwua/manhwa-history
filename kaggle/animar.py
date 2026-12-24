@@ -19,8 +19,11 @@ FRAMES = int(os.environ.get("WAN_FRAMES", "73"))       # 73 fotogramas a 24 fps 
 PASOS = int(os.environ.get("WAN_PASOS", "30"))
 MAX_FRAMES = int(os.environ.get("WAN_MAX_FRAMES", "97"))  # 4 s
 NEG = ("static, still image, frozen, blurry, distorted face, deformed hands, extra fingers, text, watermark, "
-       "subtitles, low quality, jpeg artifacts, flicker, morphing, overexposed")
-ESTILO = "anime style animation, consistent character, smooth natural motion, same art style as the first frame, "
+       "subtitles, low quality, jpeg artifacts, flicker, morphing, overexposed, fast motion, action, fighting, "
+       "camera shake, sudden movement")
+ESTILO = ("romantic korean webtoon animation, same characters and art style as the first frame, subtle emotional acting: "
+          "expressive eyes and gaze, slow blinking, gentle breathing, small hand movements, hair and clothes softly "
+          "moving in a light breeze, slow gentle camera movement, ")
 
 
 def elegidas(escenas, criterio):

@@ -145,6 +145,9 @@ def main():
         d["pedido"] = pid
         guardar(f"{tdir}/escenas.json", d)
         print("Guion reutilizado de", src)
+    if pedido.get("reutilizar"):
+        if pedido.get("gancho"):
+            poner_gancho(tdir, hdir, Gemini(registro_path=f"{tdir}/registro_gemini.json"))
         return
     g = Gemini(registro_path=f"{tdir}/registro_gemini.json")
     print("Modelos Gemini en orden de preferencia:", g.modelos)
@@ -219,6 +222,44 @@ def main():
     guardar(f"{tdir}/escenas.json", {"pedido": pid, "historia": hist, "titulo": biblia.get("titulo"),
                                      "escenas": todas})
     print(f"{len(todas)} escenas en {tdir}/escenas.json")
+    if pedido.get("gancho", not pedido.get("prueba") and (not pedido.get("capitulos") or 1 in pedido["capitulos"])):
+        poner_gancho(tdir, hdir, g)
+
+
+PROMPT_GANCHO = """BIBLIA:
+{biblia}
+
+Escribe el GANCHO con el que empieza el vídeo (lo primero que se oye, antes de volver al principio de la historia).
+Narra {narrador} en primera persona. Máximo 45 palabras en total, repartidas en 3 o 4 escenas visuales.
+La PRIMERA escena debe contener literalmente esta frase dicha por {narrador} a Karin, entre comillas « »:
+«{frase}»
+La última escena tiene que llevar de vuelta a la infancia en GUL (por ejemplo: «Pero para entenderlo, tengo que volver a Gul, cuando aún éramos niños.»), sin desvelar más de la cuenta.
+Ambiente: noche de lluvia, luz cálida de farolas, emoción contenida, nada de melodrama.
+Devuelve {{"escenas": [ {{"texto": "...", "personajes": ["alei@joven"], "lugar": "id", "plano": "primer_plano|plano_medio|plano_general|detalle|sobre_hombro",
+ "visual": "etiquetas EN INGLÉS: pose, expresión, lluvia, luz", "movimiento": "EN INGLÉS: gesto sutil, mirada, pelo y ropa con el viento, respiración, cámara lenta", "importancia": 3}} ]}}"""
+
+
+def poner_gancho(tdir, hdir, g):
+    """Antepone el gancho de apertura (frase de ruptura) a las escenas del trabajo, una sola vez."""
+    d = cargar(f"{tdir}/escenas.json")
+    if any(e.get("gancho") for e in d["escenas"]):
+        return
+    biblia = cargar(f"{hdir}/biblia.json")
+    frase = "Siempre estaré si me necesitas, pero mi corazón se cerró para ti."
+    btxt = json.dumps({k: biblia[k] for k in ("titulo", "narrador", "personajes", "lugares")}, ensure_ascii=False)
+    gan = g.json(PROMPT_GANCHO.format(biblia=btxt, narrador=biblia.get("narrador", "alei"), frase=frase),
+                 sistema=SISTEMA, temperatura=0.7)["escenas"]
+    for e in gan:
+        e["texto"] = sin_rayas(e["texto"]).strip()
+        e["gancho"] = True
+        e["capitulo"] = -1
+        e["importancia"] = max(2, int(e.get("importancia", 3)))
+    todas = gan + d["escenas"]
+    for i, e in enumerate(todas):
+        e["id"] = f"e{i:04d}"
+    d["escenas"] = todas
+    guardar(f"{tdir}/escenas.json", d)
+    print(f"Gancho de {len(gan)} escenas añadido")
 
 
 if __name__ == "__main__":

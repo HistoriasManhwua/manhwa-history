@@ -36,6 +36,8 @@ k = glob.glob(f"{t}/medios/kaggle_tiempos.json")
 if k:
     d = json.load(open(k[0]))
     L.append(f"- Kaggle: {json.dumps(d, ensure_ascii=False)}")
+if os.path.exists("musica/CREDITO.txt"):
+    L.append("\nMúsica (copiar en la descripción del vídeo):\n\n" + open("musica/CREDITO.txt", encoding="utf-8").read())
 if run:
     L.append(f"\nEjecución: https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{run}")
 ped = {}

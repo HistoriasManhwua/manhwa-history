@@ -230,6 +230,43 @@ def via_kokoro(escenas):
     return np.concatenate(piezas), subs, esc_t
 
 
+def pausar(audio, subs, esc_t, escenas, adir, registro):
+    """Voz más pausada: silencio tras los momentos duros (importancia 3) y tempo algo más lento."""
+    import subprocess
+    sil = float(os.environ.get("SILENCIO_MOMENTOS_DUROS", "0.8"))
+    cortes = sorted(esc_t[e["id"]][1] + 0.05 for e in escenas
+                    if int(e.get("importancia", 1)) >= 3 and e["id"] in esc_t)
+    if cortes and sil > 0:
+        piezas, prev = [], 0
+        for c in cortes:
+            k = min(len(audio), int(c * SR))
+            piezas += [audio[prev:k], np.zeros(int(sil * SR), np.float32)]
+            prev = k
+        piezas.append(audio[prev:])
+        audio = np.concatenate(piezas)
+
+        def mover(t):
+            return t + sil * sum(1 for c in cortes if c <= t)
+        subs = [dict(x, t0=round(mover(x["t0"]), 3), t1=round(mover(x["t1"]), 3)) for x in subs]
+        esc_t = {k: [mover(v[0]), mover(v[1])] for k, v in esc_t.items()}
+        registro["silencios_añadidos"] = len(cortes)
+    tempo = float(os.environ.get("VOZ_TEMPO", "0.94"))
+    if tempo != 1.0:
+        a, b = f"{adir}/_t_in.wav", f"{adir}/_t_out.wav"
+        sf.write(a, audio, SR)
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", a, "-filter:a", f"atempo={tempo}", b])
+        if r.returncode == 0:
+            audio = sf.read(b, dtype="float32")[0]
+            f = 1 / tempo
+            subs = [dict(x, t0=round(x["t0"] * f, 3), t1=round(x["t1"] * f, 3)) for x in subs]
+            esc_t = {k: [v[0] * f, v[1] * f] for k, v in esc_t.items()}
+            registro["tempo"] = tempo
+        for x in (a, b):
+            if os.path.exists(x):
+                os.remove(x)
+    return audio, subs, esc_t
+
+
 def main():
     tdir = sys.argv[1]
     escenas = json.load(open(f"{tdir}/escenas.json", encoding="utf-8"))["escenas"]
@@ -250,6 +287,7 @@ def main():
         audio, subs, esc_t = via_kokoro(escenas)
         registro["voz"] = f"Kokoro-82M, voz {KOKORO_VOZ}"
     registro["motor_usado"] = motor
+    audio, subs, esc_t = pausar(audio, subs, esc_t, escenas, adir, registro)
     dur = len(audio) / SR
     sf.write(f"{adir}/narracion.wav", audio, SR)
     # cada escena dura desde su inicio hasta el inicio de la siguiente

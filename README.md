@@ -36,6 +36,16 @@ Campos:
 | `musica` | Ruta opcional a una pista en `musica/` (solo con licencia comercial clara, anotada en `musica/LICENCIAS.md`). |
 | `minutos_historia_completa`, `capitulos_historia` | Solo para la primera vez que se crea la biblia de una historia. |
 
+## Pautas de estilo del canal (aprobadas por Adrian)
+
+1. Webtoon ROMÁNTICO coreano: caras realistas y expresivas, luz cálida, lluvia, cafeterías, autobuses, pueblo y ciudad reales. Nada de efectos de poder ni estética de acción (está en el estilo y en los negativos de `pasos/imagenes.py`).
+2. Expresiones antes que acción: la animación Wan se pide para miradas, parpadeos, manos, pelo y ropa con el viento y respiración (`kaggle/animar.py`).
+3. Ningún plano quieto más de 3,5 s: el montaje parte las escenas largas en tomas de 3,5 s como máximo, con otro encuadre y movimiento de cámara.
+4. Voz pausada y cercana: tempo al 94 % y 0,8 s de silencio tras los momentos duros (escenas de importancia 3). Música triste o melancólica muy suave (volumen 6 %) y solo con licencia comercial clara (`musica/LICENCIAS.md`; con `"musica": "auto"` se usa una pista de Kevin MacLeod, CC BY 4.0, y el crédito sale en las notas de la release).
+5. Gancho en los primeros 30 s: el vídeo largo empieza con la frase de ruptura y vuelve a la infancia (`"gancho": true`, por defecto en el vídeo que incluye el capítulo 1).
+6. Título de conflicto en una frase: opciones en `historias/<h>/titulos.md`.
+7. Toque personal: reflexión final escrita en pantalla, editable en `historias/<h>/reflexion.md`.
+
 ## Qué hace cada paso
 
 1. **Guion** (`pasos/guion.py`, Gemini, plan gratuito). Con la idea del autor crea la *biblia* (`historias/<h>/biblia.json`): personajes con etiquetas visuales fijas por etapa (niño, joven, adulto) para que se reconozcan en todo el vídeo, lugares y capítulos. Después escribe cada capítulo en primera persona (`historias/<h>/capitulos/NN.md`) y lo divide en escenas de 3 a 4 segundos: texto narrado literal, descripción visual, personajes, plano, movimiento e importancia. Usa el mejor modelo Flash disponible en el plan gratuito y cambia de modelo si uno agota el cupo; cuenta llamadas y errores de cupo en `trabajos/<id>/registro_gemini.json`. La biblia y los capítulos se guardan en el repo y se reutilizan: cada historia se escribe una sola vez.

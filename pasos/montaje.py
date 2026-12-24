@@ -62,6 +62,10 @@ def frames_25d(img_p, prof_p, n, tipo):
             z, ox, par = 1.02, -60 + 120 * u, 22 * (u - 0.5)
         elif tipo == "paneo_izq":
             z, ox, par = 1.02, 60 - 120 * u, -22 * (u - 0.5)
+        elif tipo == "cerca":  # plano más cerrado (caras en el tercio superior) con acercamiento lento
+            z, oy, par = 1.24 + 0.07 * u, -0.10 * H, 10 * u
+        elif tipo == "cerca_lado":
+            z, ox, oy, par = 1.26, -50 + 100 * u, -0.08 * H, 16 * (u - 0.5)
         mx = (xs / z + bw / 2 + ox + par * d).astype(np.float32)
         my = (ys / z + bh / 2 + oy + 0.35 * abs(par) * d * (1 if tipo.startswith("acercar") else -1)).astype(np.float32)
         yield cv2.remap(src, mx, my, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -78,6 +82,44 @@ def frames_clip(clip_p, n):
     for i in range(n):
         j = min(int(i / estira), m - 1)
         yield fr[j]
+
+
+MAX_TOMA = int(3.5 * FPS)
+
+
+def frames_reflexion(fondo, texto, n):
+    """Tarjeta final: el último fotograma desenfocado y oscurecido con la reflexión escrita."""
+    from PIL import Image, ImageDraw, ImageFont
+    peq = cv2.resize(fondo, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    peq = cv2.GaussianBlur(peq, (0, 0), 6)
+    base = (cv2.resize(peq, (W, H), interpolation=cv2.INTER_LINEAR) * 0.42).astype(np.uint8)
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    f = ImageFont.truetype(os.path.join(os.environ.get("DIR_FUENTES", "fuentes"), "Lora-Italic.ttf"), 54)
+    lineas = []
+    for par in texto.split("\n"):
+        lin = ""
+        for w in par.split():
+            if d.textlength(f"{lin} {w}".strip(), font=f) > W * 0.7:
+                lineas.append(lin); lin = w
+            else:
+                lin = f"{lin} {w}".strip()
+        if lin:
+            lineas.append(lin)
+        lineas.append("")
+    lineas = lineas[:-1]
+    alto = 78 * len(lineas)
+    y = (H - alto) // 2
+    for l in lineas:
+        w = d.textlength(l, font=f)
+        d.text(((W - w) / 2, y), l, font=f, fill=(255, 255, 255, 255))
+        y += 78
+    txt = np.asarray(capa)
+    alfa = txt[..., 3:4].astype(np.float32) / 255.0
+    for i in range(n):
+        a = min(1.0, i / FPS) * min(1.0, (n - i) / (0.8 * FPS))  # aparece y se funde al final
+        fr = base.astype(np.float32) * min(1.0, (n - i) / (0.8 * FPS)) * (1 - alfa * a) + txt[..., :3] * alfa * a
+        yield fr.astype(np.uint8)
 
 
 def ass_tiempo(t):
@@ -131,6 +173,7 @@ def main():
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
                            "-pix_fmt", "yuv420p", base], stdin=subprocess.PIPE)
     total_frames, usados = 0, {"clip": 0, "2.5d": 0, "sin_imagen": 0}
+    ultimo = np.zeros((H, W, 3), np.uint8)
     for i, e in enumerate(esc["escenas"]):
         t = tm["escenas"][e["id"]]
         fin_frame = round(t["t1"] * FPS)
@@ -143,17 +186,33 @@ def main():
             if os.path.exists(f"{med}/imagenes/{prev}.png"):
                 img = f"{med}/imagenes/{prev}.png"
                 e = dict(e, _prof=f"{med}/imagenes/{prev}_prof.png")
-        if os.path.exists(clip):
-            gen = frames_clip(clip, n); usados["clip"] += 1
-        elif os.path.exists(img):
-            gen = frames_25d(img, e.get("_prof", f"{med}/imagenes/{e['id']}_prof.png"), n, movimiento(i, e.get("plano")))
-            usados["2.5d"] += 1
-        else:
-            gen = (np.zeros((H, W, 3), np.uint8) for _ in range(n)); usados["sin_imagen"] += 1
-        for f in gen:
-            ff.stdin.write(np.ascontiguousarray(f).tobytes())
+        # Ningún plano quieto más de 3,5 s: la escena se parte en tomas de como mucho 3,5 s
+        nseg = max(1, -(-n // MAX_TOMA))
+        largos = [n // nseg + (1 if k < n % nseg else 0) for k in range(nseg)]
+        prof = e.get("_prof", f"{med}/imagenes/{e['id']}_prof.png")
+        for k, m in enumerate(largos):
+            if k == 0 and os.path.exists(clip):
+                gen = frames_clip(clip, m); usados["clip"] += 1
+            elif os.path.exists(img):
+                tipo = movimiento(i, e.get("plano")) if k == 0 else ["cerca", "cerca_lado", "paneo_der"][(i + k) % 3]
+                gen = frames_25d(img, prof, m, tipo)
+                usados["2.5d"] += 1
+            else:
+                gen = (np.zeros((H, W, 3), np.uint8) for _ in range(m)); usados["sin_imagen"] += 1
+            for f in gen:
+                ff.stdin.write(np.ascontiguousarray(f).tobytes())
+                ultimo = f
         total_frames += n
         print(f"{e['id']} {n} fotogramas", flush=True)
+    # Reflexión final escrita (toque personal de Adrian), editable en historias/<h>/reflexion.md
+    refl = f"historias/{esc['historia']}/reflexion.md"
+    if os.path.exists(refl) and os.environ.get("SIN_REFLEXION") != "1":
+        texto = "\n".join(l for l in open(refl, encoding="utf-8").read().split("-->")[-1].strip().splitlines())
+        if texto.strip():
+            nref = int(float(os.environ.get("SEGUNDOS_REFLEXION", "8")) * FPS)
+            for f in frames_reflexion(ultimo, texto, nref):
+                ff.stdin.write(np.ascontiguousarray(f).tobytes())
+            total_frames += nref
     ff.stdin.close()
     ff.wait()
 
@@ -164,7 +223,7 @@ def main():
     if a.musica and os.path.exists(a.musica):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-stream_loop", "-1", "-i", a.musica,
                         "-filter_complex",
-                        f"[1:a]volume=0.10,afade=t=in:d=3,afade=t=out:st={max(0, dur-4):.2f}:d=4[m];"
+                        f"[1:a]volume=0.06,afade=t=in:d=3,afade=t=out:st={max(0, dur-4):.2f}:d=4[m];"
                         f"[0:a]apad[v];[v][m]amix=inputs=2:duration=first:normalize=0,atrim=0:{dur:.3f}[o]",
                         "-map", "[o]", "-c:a", "aac", "-b:a", "192k", mezcla], check=True)
     else:

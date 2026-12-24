@@ -10,3 +10,13 @@
 - Drama romántico realista, sin poderes ni regresión. Contenido personal y sensible: con respeto, sin morbo, sin culpar con crueldad a Karin; final sereno.
 - Duración objetivo del vídeo completo: 1 hora o más.
 - ESTILO VISUAL (24/12/2026): manhwa/webtoon COREANO (personajes coreanos, proporciones semirrealistas, escenarios de Corea), no anime japonés. Lo prioritario es la coherencia de los personajes: Alei claramente masculino, rasgos fijos; Karin con el mismo color y peinado de pelo en todas las escenas.
+
+## Pautas aprobadas por Adrian (24/12/2026) para la prueba y para toda la historia 1
+
+1. Estilo de webtoon ROMÁNTICO coreano: caras realistas y expresivas, luz cálida, lluvia, cafeterías, autobuses, pueblo y ciudad reales. Nada de efectos de poder ni estética de acción.
+2. Expresiones antes que acción: la animación (Wan) se centra en miradas, parpadeos, manos, pelo y ropa movidos por el viento y la respiración; que se note lo que sienten.
+3. Ningún plano quieto más de 3,5 s: si una escena dura más, se divide o se añade movimiento de cámara (lo hace el montaje automáticamente).
+4. Voz pausada y cercana, con silencios en los momentos duros. Música de fondo triste o melancólica, muy suave y con licencia comercial clara; nunca alegre.
+5. Gancho en los primeros 30 s del vídeo largo: empezar con la frase de ruptura («Siempre estaré si me necesitas, pero mi corazón se cerró para ti») y después volver a la infancia en GUL.
+6. Título de conflicto en una frase (opciones en `titulos.md`).
+7. Toque personal de Adrian: una breve reflexión final en pantalla, en `reflexion.md`, que él puede cambiar cuando quiera.

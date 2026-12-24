@@ -136,7 +136,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "${{ env.PY }}" }
       - run: |
-          sudo apt-get update -q && sudo apt-get install -y -q espeak-ng
+          sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile faster-whisper numpy
       - name: Narración y tiempos
@@ -177,6 +177,7 @@ jobs:
         run: |
           T="trabajos/${{ needs.guion.outputs.id }}"
           M=$(python -c "import json;print(json.load(open('${{ needs.guion.outputs.pedido }}')).get('musica',''))")
+          if [ "$M" = "auto" ]; then M=$(python herramientas/musica.py || true); fi
           bash herramientas/ejecutar.sh python pasos/montaje.py "$T" ${M:+--musica "$M"}
       - name: Informe y publicación
         run: |
