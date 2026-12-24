@@ -14,14 +14,14 @@
    "aspectos": {
     "nino": {
      "edad": 9,
-     "tags": "1boy, 9 years old child, short soft black hair, dark brown eyes, gentle calm face, fair skin",
+     "tags": "1boy, male focus, male child, short hair, black hair, brown eyes, 9 years old child, short soft black hair, dark brown eyes, gentle calm face, fair skin",
      "ropa": {
       "pueblo": "plain white t-shirt, beige shorts, canvas sneakers"
      }
     },
     "joven": {
      "edad": 21,
-     "tags": "1boy, handsome young man, 21 years old, tall slim build, short neat black hair with soft side-swept bangs, dark brown eyes, calm gentle gaze, defined jawline, fair skin",
+     "tags": "1boy, male focus, short hair, black hair, brown eyes, adult, handsome young man, 21 years old, tall slim build, short neat black hair with soft side-swept bangs, dark brown eyes, calm gentle gaze, defined jawline, fair skin",
      "ropa": {
       "pueblo": "navy blue knit sweater over white t-shirt, dark jeans",
       "ciudad": "charcoal wool coat, white shirt, dark slacks",
@@ -30,7 +30,7 @@
     },
     "adulto": {
      "edad": 35,
-     "tags": "1boy, handsome mature man, 35 years old, tall, short neat black hair slightly swept back, dark brown eyes, calm confident gaze, defined jawline",
+     "tags": "1boy, male focus, mature male, short hair, black hair, brown eyes, handsome mature man, 35 years old, tall, short neat black hair slightly swept back, dark brown eyes, calm confident gaze, defined jawline",
      "ropa": {
       "ciudad": "long black wool coat over grey turtleneck, dark trousers",
       "elegante": "tailored charcoal suit, white shirt, silver watch",
@@ -48,14 +48,14 @@
    "aspectos": {
     "nino": {
      "edad": 9,
-     "tags": "1girl, 9 years old child, cute face, long straight chestnut brown hair with a red ribbon, large light brown eyes",
+     "tags": "1girl, female child, long hair, straight hair, brown hair, hair ribbon, red ribbon, brown eyes, 9 years old child, cute face, long straight dark brown hair with a red ribbon, large brown eyes",
      "ropa": {
       "pueblo": "yellow sundress, white sandals"
      }
     },
     "joven": {
      "edad": 21,
-     "tags": "1girl, beautiful young woman, 21 years old, delicate fine facial features, large expressive light brown eyes with long lashes, long straight glossy chestnut brown hair with soft bangs, slim graceful figure, fair skin",
+     "tags": "1girl, long hair, straight hair, brown hair, dark brown hair, blunt bangs, brown eyes, adult, beautiful young woman, 21 years old, delicate fine facial features, large expressive brown eyes with long lashes, long straight glossy dark brown hair with soft bangs, slim graceful figure, fair skin",
      "ropa": {
       "pueblo": "cream knit cardigan over white blouse, long beige skirt",
       "ciudad": "light beige trench coat, white blouse, long pleated skirt",
@@ -64,7 +64,7 @@
     },
     "adulto": {
      "edad": 35,
-     "tags": "1girl, beautiful mature woman, 35 years old, delicate fine facial features, large light brown eyes, long straight glossy chestnut brown hair in a low ponytail, slim figure, tired gentle expression",
+     "tags": "1girl, mature female, long hair, brown hair, dark brown hair, low ponytail, brown eyes, beautiful mature woman, 35 years old, delicate fine facial features, large brown eyes, long straight glossy dark brown hair in a low ponytail, slim figure, tired gentle expression",
      "ropa": {
       "ciudad": "simple grey shop staff cardigan over white blouse, name tag",
       "pueblo": "cream knit cardigan, long beige skirt",
@@ -82,7 +82,7 @@
    "aspectos": {
     "joven": {
      "edad": 22,
-     "tags": "1boy, handsome young man, 22 years old, athletic build, short wavy dark brown hair, warm amber eyes, bright friendly smile, tanned skin",
+     "tags": "1boy, male focus, short hair, wavy hair, brown hair, amber eyes, handsome young man, 22 years old, athletic build, short wavy dark brown hair, warm amber eyes, bright friendly smile, tanned skin",
      "ropa": {
       "pueblo": "green flannel shirt over white t-shirt, jeans",
       "ciudad": "brown leather jacket, white t-shirt, jeans",
@@ -100,7 +100,7 @@
    "aspectos": {
     "joven": {
      "edad": 22,
-     "tags": "1boy, handsome young man, 22 years old, tall, neat light brown hair parted to the side, thin gold-rimmed glasses, grey eyes, refined features",
+     "tags": "1boy, male focus, short hair, light brown hair, glasses, grey eyes, handsome young man, 22 years old, tall, neat light brown hair parted to the side, thin gold-rimmed glasses, grey eyes, refined features",
      "ropa": {
       "ciudad": "beige blazer, light blue shirt, grey slacks",
       "elegante": "light grey suit, white shirt",
@@ -118,7 +118,7 @@
    "aspectos": {
     "joven": {
      "edad": 23,
-     "tags": "1girl, attractive young woman, 23 years old, sharp elegant features, almond-shaped dark eyes, glossy black bob cut hair, red lipstick, slim figure",
+     "tags": "1girl, bob cut, black hair, short hair, dark eyes, red lips, attractive young woman, 23 years old, sharp elegant features, almond-shaped dark eyes, glossy black bob cut hair, red lipstick, slim figure",
      "ropa": {
       "ciudad": "burgundy blazer, black turtleneck, silver earrings",
       "pueblo": "black denim jacket, burgundy top",
@@ -136,7 +136,7 @@
    "aspectos": {
     "joven": {
      "edad": 25,
-     "tags": "1boy, handsome young man, 25 years old, slicked back black hair, hazel eyes, light stubble, charming confident smirk",
+     "tags": "1boy, male focus, black hair, slicked back hair, hazel eyes, stubble, handsome young man, 25 years old, slicked back black hair, hazel eyes, light stubble, charming confident smirk",
      "ropa": {
       "ciudad": "black leather jacket, dark grey shirt, black jeans",
       "elegante": "black suit, open collar white shirt",

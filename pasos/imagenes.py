@@ -16,7 +16,9 @@ Uso:
 import argparse, gc, hashlib, json, os, time
 
 MODELO = os.environ.get("MODELO_IMAGEN", "cagliostrolab/animagine-xl-4.0")
-CALIDAD = "masterpiece, high score, great score, absurdres"
+# Etiquetas de calidad recomendadas por cada modelo
+CALIDAD = ("masterpiece, best quality, very aesthetic, absurdres" if "3.1" in MODELO
+           else "masterpiece, high score, great score, absurdres")
 # 24/12/2026: Adrian quiere estilo coreano (webtoon/manhwa coreano), no anime japonés
 # 24/12/2026 (referencia estilo-2): anime de TV de romance adulto de alta calidad, personajes coreanos
 # atractivos y elegantes, escenarios reales de Corea, luz cálida dorada y bokeh de ciudad nocturna.
@@ -31,7 +33,8 @@ NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, few
             "action scene, fighting, power effects, energy aura, glowing eyes, explosion, weapon, "
             "torii, japanese shrine, japanese temple, kimono, japanese architecture, "
             "3d, photorealistic, realistic skin texture, painterly, sketch, rough lineart, "
-            "sexualized, revealing clothes, cleavage, ugly, plain face")
+            "sexualized, revealing clothes, cleavage, large breasts, ugly, plain face, displeasing, oldest, early, "
+            "chromatic aberration, unfinished")
 PLANOS = {
     "primer_plano": "close-up, face focus, upper body",
     "plano_medio": "medium shot, cowboy shot",
@@ -40,7 +43,7 @@ PLANOS = {
     "sobre_hombro": "over the shoulder shot, from behind, depth of field",
 }
 PASOS = int(os.environ.get("PASOS_IMAGEN", "28"))
-CFG = float(os.environ.get("CFG_IMAGEN", "5.0"))
+CFG = float(os.environ.get("CFG_IMAGEN", "7.0" if "3.1" in MODELO else "5.0"))
 ANCHO, ALTO = 1344, 768
 
 

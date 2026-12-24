@@ -1,10 +1,8 @@
 {
  "trabajo": "prueba-1min",
- "slug": "mh-comparativa-2",
+ "slug": "mh-comparativa-3",
  "escenas": ["e0003", "e0006", "e0012"],
  "modelos": [
-  {"id": "animagine4", "tipo": "sdxl", "repo": "cagliostrolab/animagine-xl-4.0", "etiqueta": "Animagine XL 4.0 | OpenRAIL++-M"},
-  {"id": "sdxlbase", "tipo": "sdxl", "repo": "stabilityai/stable-diffusion-xl-base-1.0", "etiqueta": "SDXL base 1.0 | OpenRAIL++-M"},
-  {"id": "animagine31", "tipo": "sdxl", "repo": "cagliostrolab/animagine-xl-3.1", "etiqueta": "Animagine XL 3.1 | Fair AI PL 1.0-SD"}
+  {"id": "animagine31", "tipo": "sdxl", "repo": "cagliostrolab/animagine-xl-3.1", "etiqueta": "Animagine XL 3.1 | Fair AI PL 1.0-SD | ajustes finales"}
  ]
 }
