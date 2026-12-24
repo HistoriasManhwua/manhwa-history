@@ -135,6 +135,23 @@ def main():
     ap.add_argument("--partes", type=int, default=1)
     a = ap.parse_args()
 
+    if a.modo == "canal":
+        trabajos = json.load(open("canal/prompts.json", encoding="utf-8"))
+        cdir = f"{a.tdir}/medios/canal"
+        os.makedirs(cdir, exist_ok=True)
+        gen = Generador()
+        gen.cargar(con_ip=False)
+        tiempos = {}
+        for t in reparto(trabajos, a.parte, a.partes):
+            img, s_ = gen.generar(f"{t['prompt']}, {ESTILO}, {CALIDAD}", semilla(t["nombre"]),
+                                  ancho=t["ancho"], alto=t["alto"])
+            img.save(f"{cdir}/{t['nombre']}_base.png")
+            tiempos[t["nombre"]] = round(s_, 1)
+            print(t["nombre"], f"{s_:.0f}s", flush=True)
+        json.dump({"modo": "canal", "parte": a.parte, "dispositivo": gen.dev, "pasos": PASOS, "segundos": tiempos},
+                  open(f"{cdir}/tiempos_canal_{a.parte}.json", "w"), indent=1)
+        return
+
     esc = json.load(open(f"{a.tdir}/escenas.json", encoding="utf-8"))
     biblia = json.load(open(f"historias/{esc['historia']}/biblia.json", encoding="utf-8"))
     pers = personajes_de(biblia)
@@ -191,22 +208,6 @@ def main():
             json.dump({"prompt": prompt, "ref": bool(ref)}, open(dst.replace(".png", ".json"), "w"))
             tiempos[e["id"]] = round(t, 1)
             print(f"escena {e['id']}: {t:.0f}s", flush=True)
-
-    else:  # canal
-        gen.cargar(con_ip=False)
-        prot = pers.get(resolver(biblia.get("narrador", "") + "@joven", pers) or "", {}).get("tags", "1boy, black hair")
-        trabajos = [
-            ("avatar", 1024, 1024, f"{prot}, solo, portrait, looking at viewer, gentle melancholic smile, "
-                                   f"cherry blossom petals, warm sunset light, bokeh, {ESTILO}, {CALIDAD}"),
-            ("banner", 1344, 768, "no humans, scenery, small mountain village at dusk, warm window lights, "
-                                  f"stone streets, distant city skyline glowing on the horizon, starry sky, {ESTILO}, {CALIDAD}"),
-        ]
-        cdir = f"{a.tdir}/medios/canal"
-        os.makedirs(cdir, exist_ok=True)
-        for nombre, w, h, p in reparto(trabajos, a.parte, a.partes):
-            img, t = gen.generar(p, semilla(nombre), ancho=w, alto=h)
-            img.save(f"{cdir}/{nombre}_base.png")
-            tiempos[nombre] = round(t, 1)
 
     if a.modo == "escenas":
         gen.pipe = None

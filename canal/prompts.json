@@ -1,0 +1,7 @@
+[
+ {"nombre": "avatar_1", "ancho": 1024, "alto": 1024, "prompt": "1boy, solo, safe, short black hair, dark brown eyes, side profile, looking into the distance, melancholic expression, white shirt, upper body, orange and purple sunset sky behind him, sun near horizon, rim light, simple composition, centered"},
+ {"nombre": "avatar_2", "ancho": 1024, "alto": 1024, "prompt": "1boy, 1girl, safe, silhouettes, back view, sitting together on a hill, small village below, large orange sunset, warm sky, cherry blossom petals, simple composition, centered, wide shot"},
+ {"nombre": "avatar_3", "ancho": 1024, "alto": 1024, "prompt": "no humans, safe, open old book with glowing pages, cherry blossom petals floating, warm golden light, dark navy blue background, bokeh, simple composition, centered, still life"},
+ {"nombre": "banner_1", "ancho": 1344, "alto": 768, "prompt": "no humans, safe, scenery, small mountain village at dusk, warm window lights, stone streets, distant city skyline glowing on the horizon, starry sky, wide shot"},
+ {"nombre": "banner_2", "ancho": 1344, "alto": 768, "prompt": "1boy, 1girl, safe, tiny figures, back view, standing apart on a long road at sunset, fields, mountains, warm orange and purple sky, wide shot, scenery, cinematic"}
+]

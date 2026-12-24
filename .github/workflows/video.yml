@@ -122,21 +122,6 @@ jobs:
             trabajos/${{ needs.guion.outputs.id }}/medios
           retention-days: 30
 
-  canal:
-    needs: guion
-    if: needs.guion.outputs.canal == 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy:
-      matrix: { parte: [0, 1] }
-    steps:
-      - uses: actions/checkout@v4
-        with: { ref: main }
-      - uses: ./.github/acciones/preparar-ia
-      - run: python pasos/imagenes.py canal "trabajos/${{ needs.guion.outputs.id }}" --parte ${{ matrix.parte }} --partes 2
-      - uses: actions/upload-artifact@v4
-        with: { name: "canal-${{ matrix.parte }}", path: "trabajos/${{ needs.guion.outputs.id }}/medios/canal" }
-
   voz:
     needs: guion
     runs-on: ubuntu-latest
@@ -162,7 +147,7 @@ jobs:
             trabajos/${{ needs.guion.outputs.id }}/tiempos.json
 
   montaje:
-    needs: [guion, escenas, kaggle, voz, canal]
+    needs: [guion, escenas, kaggle, voz]
     if: always() && needs.voz.result == 'success' && (needs.escenas.result == 'success' || needs.kaggle.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -189,15 +174,12 @@ jobs:
           T="trabajos/${{ needs.guion.outputs.id }}"
           M=$(python -c "import json;print(json.load(open('${{ needs.guion.outputs.pedido }}')).get('musica',''))")
           python pasos/montaje.py "$T" ${M:+--musica "$M"}
-      - name: Imágenes del canal (avatar y banner)
-        if: needs.guion.outputs.canal == 'true'
-        run: python pasos/canal_imagenes.py "trabajos/${{ needs.guion.outputs.id }}"
       - name: Informe y publicación
         run: |
           T="trabajos/${{ needs.guion.outputs.id }}"
           python pasos/informe.py "$T" "${{ github.run_id }}"
           TAG="video-${{ needs.guion.outputs.id }}-${{ github.run_number }}"
-          FILES="$T/salida/video.mp4 $(ls $T/salida/corto_*.mp4 2>/dev/null) $(ls $T/salida/canal_*.png 2>/dev/null) $T/salida/subs.ass"
+          FILES="$T/salida/video.mp4 $(ls $T/salida/corto_*.mp4 2>/dev/null) $T/salida/subs.ass"
           gh release create "$TAG" $FILES --repo "${{ github.repository }}" \
              --title "$(python -c "import json;print(json.load(open('$T/escenas.json'))['titulo'] or '${{ needs.guion.outputs.id }}')") (${{ needs.guion.outputs.id }})" \
              --notes-file "$T/informe.md"

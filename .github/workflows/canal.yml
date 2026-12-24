@@ -1,0 +1,38 @@
+name: Imágenes del canal (perfil y banner)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pedidos/canal.txt", "canal/prompts.json"]
+permissions:
+  contents: write
+jobs:
+  bases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2, 3, 4] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/acciones/preparar-ia
+      - run: python pasos/imagenes.py canal /tmp/canal --parte ${{ matrix.parte }} --partes 5
+      - uses: actions/upload-artifact@v4
+        with: { name: "canal-${{ matrix.parte }}", path: /tmp/canal/medios/canal }
+  componer:
+    needs: bases
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pillow
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/bases }
+      - run: |
+          python pasos/canal_imagenes.py /tmp/bases canal/imagenes
+          mkdir -p canal/imagenes/bases && cp /tmp/bases/*/*_base.png canal/imagenes/bases/ || true
+          cat /tmp/bases/*/tiempos_canal_*.json > canal/imagenes/tiempos.txt || true
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add canal/imagenes && git commit -qm "Imágenes del canal: 3 fotos de perfil y 2 banners" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
