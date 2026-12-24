@@ -43,6 +43,11 @@ slug = f"mh-{pid}-l{a.lote}"[:50]
 r = subprocess.run([sys.executable, "herramientas/kaggle_run.py", "--script", "kaggle/generar.py", "--slug", slug,
                     "--datos", "/tmp/kg/datos.json", "--salida", "/tmp/kg/salida", "--horas", "5.6",
                     "--estado", f"{a.tdir}/kaggle_estado_l{a.lote}.json"])
+logs = [f for f in os.listdir("/tmp/kg/salida") if f.endswith(".log")] if os.path.exists("/tmp/kg/salida") else []
+if logs:
+    os.makedirs(f"{a.tdir}/medios", exist_ok=True)
+    txt = open(f"/tmp/kg/salida/{logs[0]}", errors="ignore").read()
+    open(f"{a.tdir}/medios/kaggle_log_l{a.lote}.txt", "w").write(txt[-60000:])
 tgz = "/tmp/kg/salida/medios.tar.gz"
 if os.path.exists(tgz):
     with tarfile.open(tgz) as t:
