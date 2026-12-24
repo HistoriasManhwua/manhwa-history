@@ -14,15 +14,28 @@
    "aspectos": {
     "nino": {
      "edad": 9,
-     "tags": "1boy, 9yo, short messy dark brown hair, deep amber eyes, pale skin, thin build, beige cotton shirt, brown trousers, dusty leather shoes"
+     "tags": "1boy, 9 years old child, short soft black hair, dark brown eyes, gentle calm face, fair skin",
+     "ropa": {
+      "pueblo": "plain white t-shirt, beige shorts, canvas sneakers"
+     }
     },
     "joven": {
      "edad": 21,
-     "tags": "1boy, 21yo, short messy dark brown hair, deep amber eyes, pale skin, lean build, simple navy blue sweater, denim jeans, canvas shoes"
+     "tags": "1boy, handsome young man, 21 years old, tall slim build, short neat black hair with soft side-swept bangs, dark brown eyes, calm gentle gaze, defined jawline, fair skin",
+     "ropa": {
+      "pueblo": "navy blue knit sweater over white t-shirt, dark jeans",
+      "ciudad": "charcoal wool coat, white shirt, dark slacks",
+      "elegante": "tailored dark navy suit, white dress shirt, no tie"
+     }
     },
     "adulto": {
      "edad": 35,
-     "tags": "1man, 35yo, short messy dark brown hair with slight grey temples, deep amber eyes, pale skin, tall lean build, tailored charcoal grey suit, white dress shirt, elegant watch"
+     "tags": "1boy, handsome mature man, 35 years old, tall, short neat black hair slightly swept back, dark brown eyes, calm confident gaze, defined jawline",
+     "ropa": {
+      "ciudad": "long black wool coat over grey turtleneck, dark trousers",
+      "elegante": "tailored charcoal suit, white shirt, silver watch",
+      "pueblo": "dark grey coat, simple navy sweater"
+     }
     }
    }
   },
@@ -35,15 +48,28 @@
    "aspectos": {
     "nino": {
      "edad": 9,
-     "tags": "1girl, 9yo, long wavy hazel brown hair, light brown eyes, warm fair skin, yellow sundress, red ribbon in hair, sandals"
+     "tags": "1girl, 9 years old child, cute face, long straight chestnut brown hair with a red ribbon, large light brown eyes",
+     "ropa": {
+      "pueblo": "yellow sundress, white sandals"
+     }
     },
     "joven": {
      "edad": 21,
-     "tags": "1girl, 21yo, long wavy hazel brown hair, light brown eyes, warm fair skin, slender build, cream knitted cardigan, floral print skirt"
+     "tags": "1girl, beautiful young woman, 21 years old, delicate fine facial features, large expressive light brown eyes with long lashes, long straight glossy chestnut brown hair with soft bangs, slim graceful figure, fair skin",
+     "ropa": {
+      "pueblo": "cream knit cardigan over white blouse, long beige skirt",
+      "ciudad": "light beige trench coat, white blouse, long pleated skirt",
+      "elegante": "elegant long-sleeved navy blue dress, small pearl earrings"
+     }
     },
     "adulto": {
      "edad": 35,
-     "tags": "1woman, 35yo, long wavy hazel brown hair tied in a low ponytail, light brown eyes, warm fair skin, tired expression, simple retail uniform, apron"
+     "tags": "1girl, beautiful mature woman, 35 years old, delicate fine facial features, large light brown eyes, long straight glossy chestnut brown hair in a low ponytail, slim figure, tired gentle expression",
+     "ropa": {
+      "ciudad": "simple grey shop staff cardigan over white blouse, name tag",
+      "pueblo": "cream knit cardigan, long beige skirt",
+      "elegante": "simple black dress"
+     }
     }
    }
   },
@@ -56,7 +82,12 @@
    "aspectos": {
     "joven": {
      "edad": 22,
-     "tags": "1boy, 22yo, short black hair, dark brown eyes, athletic build, green flannel shirt, dark jeans"
+     "tags": "1boy, handsome young man, 22 years old, athletic build, short wavy dark brown hair, warm amber eyes, bright friendly smile, tanned skin",
+     "ropa": {
+      "pueblo": "green flannel shirt over white t-shirt, jeans",
+      "ciudad": "brown leather jacket, white t-shirt, jeans",
+      "elegante": "dark green blazer, white shirt"
+     }
     }
    }
   },
@@ -69,7 +100,12 @@
    "aspectos": {
     "joven": {
      "edad": 22,
-     "tags": "1boy, 22yo, neat short blonde hair, clear blue eyes, sharp jawline, grey hoodie, black jeans"
+     "tags": "1boy, handsome young man, 22 years old, tall, neat light brown hair parted to the side, thin gold-rimmed glasses, grey eyes, refined features",
+     "ropa": {
+      "ciudad": "beige blazer, light blue shirt, grey slacks",
+      "elegante": "light grey suit, white shirt",
+      "pueblo": "beige knit sweater, light blue shirt collar"
+     }
     }
    }
   },
@@ -82,7 +118,12 @@
    "aspectos": {
     "joven": {
      "edad": 23,
-     "tags": "1girl, 23yo, medium dark hair bob cut, sharp dark eyes, slender build, burgundy jacket, silver earrings"
+     "tags": "1girl, attractive young woman, 23 years old, sharp elegant features, almond-shaped dark eyes, glossy black bob cut hair, red lipstick, slim figure",
+     "ropa": {
+      "ciudad": "burgundy blazer, black turtleneck, silver earrings",
+      "pueblo": "black denim jacket, burgundy top",
+      "elegante": "elegant black dress, silver earrings"
+     }
     }
    }
   },
@@ -95,7 +136,12 @@
    "aspectos": {
     "joven": {
      "edad": 25,
-     "tags": "1boy, 25yo, slicked back dark hair, hazel eyes, stylish leather jacket, dark trousers"
+     "tags": "1boy, handsome young man, 25 years old, slicked back black hair, hazel eyes, light stubble, charming confident smirk",
+     "ropa": {
+      "ciudad": "black leather jacket, dark grey shirt, black jeans",
+      "elegante": "black suit, open collar white shirt",
+      "pueblo": "black hoodie, dark jeans"
+     }
     }
    }
   }
@@ -105,37 +151,92 @@
    "id": "gul_plaza",
    "nombre": "Plaza principal de Gul",
    "descripcion": "El corazón de un pequeño pueblo de menos de quinientos habitantes, rodeado de colinas verdes, bancos de madera gastada y olor a pino mojado.",
-   "tags": "small rural village square, cobblestone paths, old wooden benches, pine trees, soft misty morning light"
+   "tags": "small rural village square, cobblestone paths, old wooden benches, pine trees, soft misty morning light",
+   "ambiente": "pueblo"
   },
   {
    "id": "gul_rio",
    "nombre": "La orilla del río en Gul",
    "descripcion": "Un rincón escondido cerca del agua donde los niños del pueblo se refugiaban bajo el dosel de los álamos.",
-   "tags": "riverbank, crystal clear shallow river, poplar trees, mossy stones, golden afternoon sunlight"
+   "tags": "riverbank, crystal clear shallow river, poplar trees, mossy stones, golden afternoon sunlight",
+   "ambiente": "pueblo"
   },
   {
    "id": "ciudad_universidad",
    "nombre": "Campus universitario de la ciudad",
    "descripcion": "Edificios de ladrillo rojo, pasillos empedrados y bibliotecas antiguas impregnadas de olor a papel viejo y café cargado.",
-   "tags": "university campus, red brick buildings, autumn leaves on paths, vintage library interiors, soft ambient daylight"
+   "tags": "university campus, red brick buildings, autumn leaves on paths, vintage library interiors, soft ambient daylight",
+   "ambiente": "ciudad"
   },
   {
    "id": "departamento_alei",
    "nombre": "Pequeño apartamento de estudiante",
    "descripcion": "Un espacio humilde iluminado por una lámpara de escritorio, lleno de libros de cálculo y ordenadores desarmados.",
-   "tags": "cozy tiny apartment room, wooden desk, glowing computer screen, stacks of books, night room lighting"
+   "tags": "cozy tiny apartment room, wooden desk, glowing computer screen, stacks of books, night room lighting",
+   "ambiente": "ciudad"
   },
   {
    "id": "centro_comercial",
    "nombre": "Centro comercial urbano",
    "descripcion": "Un espacio amplio de luces fluorescentes, tiendas de ropa y constante bullicio de transeúntes.",
-   "tags": "modern shopping mall interior, bright fluorescent lights, retail shops, glossy floors, busy crowd background"
+   "tags": "modern shopping mall interior, bright fluorescent lights, retail shops, glossy floors, busy crowd background",
+   "ambiente": "ciudad"
   },
   {
    "id": "sede_tecnologica",
    "nombre": "Sede principal de la empresa tecnológica",
    "descripcion": "Un rascacielos moderno con cristaleras panorámicas, diseños minimalistas e iluminación cálida con vistas a una metrópoli internacional.",
-   "tags": "modern tech company office, glass floor to ceiling windows, skyline views, minimalist interior design, warm sunset glow"
+   "tags": "modern tech company office, glass floor to ceiling windows, skyline views, minimalist interior design, warm sunset glow",
+   "ambiente": "elegante"
+  },
+  {
+   "id": "gul_parada_autobus",
+   "nombre": "Parada de autobús de Gul",
+   "descripcion": "Parada pequeña junto a la carretera, de noche bajo la lluvia",
+   "tags": "small rural bus stop with a tin roof, country road, rain, warm street lamp, wet asphalt reflections, night",
+   "ambiente": "pueblo"
+  },
+  {
+   "id": "gul_calle_lluvia",
+   "nombre": "Calle de Gul bajo la lluvia",
+   "descripcion": "Calle del pueblo en una noche de lluvia",
+   "tags": "narrow small town street at night, rain, warm orange street lamps, wet pavement reflections, low houses",
+   "ambiente": "pueblo"
+  },
+  {
+   "id": "cafeteria_ciudad",
+   "nombre": "Cafetería de la ciudad",
+   "descripcion": "Cafetería cálida con ventanales",
+   "tags": "cozy modern cafe interior, large windows, warm golden lighting, wooden tables, coffee cups, city street outside, bokeh",
+   "ambiente": "ciudad"
+  },
+  {
+   "id": "autobus_noche",
+   "nombre": "Autobús nocturno",
+   "descripcion": "Interior de autobús de noche con luces de la ciudad",
+   "tags": "inside a city bus at night, window seat, rain drops on the window, city lights bokeh outside, warm interior light",
+   "ambiente": "ciudad"
+  },
+  {
+   "id": "restaurante_elegante",
+   "nombre": "Restaurante elegante",
+   "descripcion": "Restaurante de lujo con vistas a la ciudad de noche",
+   "tags": "luxurious restaurant interior, warm golden lighting, large windows with night city skyline bokeh, white tablecloths, elegant decor",
+   "ambiente": "elegante"
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto internacional",
+   "descripcion": "Terminal amplia al amanecer",
+   "tags": "international airport terminal, large glass windows, airplanes outside, soft dawn light, departure board",
+   "ambiente": "ciudad"
+  },
+  {
+   "id": "universidad_extranjero",
+   "nombre": "Universidad en el extranjero",
+   "descripcion": "Campus prestigioso en otoño",
+   "tags": "prestigious university campus abroad, old stone buildings, autumn trees, golden afternoon light",
+   "ambiente": "ciudad"
   }
  ],
  "capitulos": [
@@ -431,5 +532,6 @@
    ],
    "palabras": 725
   }
- ]
+ ],
+ "vestuario": "La ropa de cada personaje depende del ambiente del lugar (pueblo, ciudad, elegante); una escena puede fijarlo con el campo 'vestuario'."
 }

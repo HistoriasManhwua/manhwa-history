@@ -35,7 +35,7 @@ for tanda in range(0, len(sdxl), 2):
     ps = []
     for g, m in enumerate(sdxl[tanda:tanda + 2]):
         td = preparar(m["id"])
-        env = {**os.environ, "CUDA_VISIBLE_DEVICES": str(g), "MODELO_IMAGEN": m["repo"]}
+        env = {**os.environ, "CUDA_VISIBLE_DEVICES": str(g), "MODELO_IMAGEN": m["repo"], "FICHAS_TODAS": "1"}
         cmd = f"python pasos/imagenes.py fichas {td} && python pasos/imagenes.py escenas {td}"
         ps.append((m["id"], time.time(), subprocess.Popen(cmd, shell=True, env=env)))
     for mid, t0, p in ps:
@@ -111,7 +111,26 @@ for r, m in enumerate(MODELOS):
             im_.thumbnail((CW, CH))
             mos.paste(im_, (LAB + c * CW + (CW - im_.width) // 2, r * CH + (CH - im_.height) // 2))
 mos.save("comparativa.jpg", quality=88)
+
+# hoja de personajes por modelo (todas las fichas, con nombre y etapa)
+biblia = json.load(open(f"historias/{esc['historia']}/biblia.json"))
+claves = [(p_["id"], p_["nombre"], k) for p_ in biblia["personajes"] for k in p_.get("aspectos", {})]
+for m in MODELOS:
+    fs = [(n, k, f"cmp_{m['id']}/medios/fichas/{i}_{k}.png") for i, n, k in claves]
+    fs = [x for x in fs if os.path.exists(x[2])]
+    if not fs:
+        continue
+    T = 360
+    ncol = 5
+    hoja = Image.new("RGB", (T * ncol, (T + 44) * (-(-len(fs) // ncol)) + 60), (24, 24, 30))
+    dh = ImageDraw.Draw(hoja)
+    dh.text((14, 14), m["etiqueta"].replace(" | ", "  ·  "), font=f, fill="white")
+    for i, (n, k, p_) in enumerate(fs):
+        x, y = (i % ncol) * T, 60 + (i // ncol) * (T + 44)
+        hoja.paste(Image.open(p_).convert("RGB").resize((T, T)), (x, y))
+        dh.text((x + 10, y + T + 8), f"{n} ({k})", font=f, fill="white")
+    hoja.save(f"personajes_{m['id']}.jpg", quality=88)
 json.dump(tiempos, open("comparativa_tiempos.json", "w"), indent=1)
 sh("mkdir -p comparativa && for d in cmp_*; do mkdir -p comparativa/$d && cp -r $d/medios/fichas $d/medios/imagenes comparativa/$d/ 2>/dev/null; done")
-sh("tar czf comparativa.tar.gz comparativa comparativa.jpg comparativa_tiempos.json && rm -rf cmp_* pasos historias trabajo comparativa")
+sh("tar czf comparativa.tar.gz comparativa comparativa.jpg personajes_*.jpg comparativa_tiempos.json && rm -rf cmp_* pasos historias trabajo comparativa")
 print(tiempos)

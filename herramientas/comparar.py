@@ -13,7 +13,7 @@ datos = {"modelos": cfg["modelos"], "archivos": {
 os.makedirs("/tmp/cmp", exist_ok=True)
 json.dump(datos, open("/tmp/cmp/datos.json", "w"), ensure_ascii=False)
 r = subprocess.run([sys.executable, "herramientas/kaggle_run.py", "--script", "kaggle/comparar.py",
-                    "--slug", "mh-comparativa", "--datos", "/tmp/cmp/datos.json", "--salida", "/tmp/cmp/salida",
+                    "--slug", cfg.get("slug", "mh-comparativa"), "--datos", "/tmp/cmp/datos.json", "--salida", "/tmp/cmp/salida",
                     "--horas", "5.5", "--estado", f"{t}/control/comparativa_estado.json"])
 tgz = "/tmp/cmp/salida/comparativa.tar.gz"
 os.makedirs(f"{t}/control", exist_ok=True)
@@ -22,6 +22,9 @@ if os.path.exists(tgz):
         f.extractall("/tmp/cmp/x", filter="data")
     shutil.copy("/tmp/cmp/x/comparativa.jpg", f"{t}/control/comparativa.jpg")
     shutil.copy("/tmp/cmp/x/comparativa_tiempos.json", f"{t}/control/comparativa_tiempos.json")
+    import glob
+    for h in glob.glob("/tmp/cmp/x/personajes_*.jpg"):
+        shutil.copy(h, f"{t}/control/{os.path.basename(h)}")
 log = [p for p in os.listdir("/tmp/cmp/salida") if p.endswith(".log")] if os.path.exists("/tmp/cmp/salida") else []
 if log:
     txt = open(f"/tmp/cmp/salida/{log[0]}", errors="ignore").read()

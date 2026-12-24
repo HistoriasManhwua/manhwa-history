@@ -18,18 +18,20 @@ import argparse, gc, hashlib, json, os, time
 MODELO = os.environ.get("MODELO_IMAGEN", "cagliostrolab/animagine-xl-4.0")
 CALIDAD = "masterpiece, high score, great score, absurdres"
 # 24/12/2026: Adrian quiere estilo coreano (webtoon/manhwa coreano), no anime japonés
-ESTILO = ("romantic korean webtoon, emotional romance manhwa, realistic expressive faces, warm lighting, "
-          "korean webtoon style, modern korean manhwa, korean characters, semi-realistic proportions, "
-          "real places in south korea, korean small town, "
-          "beautiful detailed face, detailed eyes, clean lineart, soft painterly shading, soft natural lighting, "
-          "detailed korean background, cinematic composition")
+# 24/12/2026 (referencia estilo-2): anime de TV de romance adulto de alta calidad, personajes coreanos
+# atractivos y elegantes, escenarios reales de Corea, luz cálida dorada y bokeh de ciudad nocturna.
+ESTILO = ("high quality anime screencap, adult romance anime, beautiful detailed eyes, glossy hair with defined strands, "
+          "clean sharp lineart, clean cel shading, attractive elegant characters, korean characters, "
+          "cinematic warm golden lighting, soft bokeh, cinematic composition, real places in south korea")
 NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, fewer digits, extra digits, "
             "text, speech bubble, letters, logo, signature, watermark, username, error, cropped, jpeg artifacts, "
             "worst quality, low quality, low score, bad score, average score, blurry, deformed face, "
             "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed, "
             "clone, duplicate person, twins, character sheet, reference sheet, "
             "action scene, fighting, power effects, energy aura, glowing eyes, explosion, weapon, "
-            "torii, japanese shrine, japanese temple, kimono, japanese architecture")
+            "torii, japanese shrine, japanese temple, kimono, japanese architecture, "
+            "3d, photorealistic, realistic skin texture, painterly, sketch, rough lineart, "
+            "sexualized, revealing clothes, cleavage, ugly, plain face")
 PLANOS = {
     "primer_plano": "close-up, face focus, upper body",
     "plano_medio": "medium shot, cowboy shot",
@@ -51,8 +53,15 @@ def personajes_de(biblia):
     for p in biblia["personajes"]:
         for etapa, a in p.get("aspectos", {}).items():
             tags = a["tags"].replace("1man", "1boy, mature male").replace("1woman", "1girl, mature female")
-            m[f"{p['id']}@{etapa}"] = {"nombre": p["nombre"], "tags": tags, "edad": a.get("edad")}
+            m[f"{p['id']}@{etapa}"] = {"nombre": p["nombre"], "tags": tags, "edad": a.get("edad"),
+                                       "ropa": a.get("ropa", {})}
     return m
+
+
+def ropa_de(pj, ambiente):
+    """Vestuario según el ambiente de la escena (pueblo, ciudad, elegante)."""
+    r = pj.get("ropa") or {}
+    return r.get(ambiente) or r.get("pueblo") or next(iter(r.values()), "")
 
 
 def resolver(clave, pers):
@@ -228,8 +237,11 @@ def main():
     if a.modo == "fichas":
         usadas = sorted({resolver(e["personajes"][0], pers) for e in esc["escenas"]
                      if len(e.get("personajes", [])) == 1 and e.get("plano") != "detalle"} - {None})
+        if os.environ.get("FICHAS_TODAS") == "1":
+            usadas = sorted(pers)
         mias = reparto(usadas, a.parte, a.partes)
-        ptxt = {k: (f"{pers[k]['tags']}, solo, safe, portrait, upper body, looking at viewer, front view, "
+        ptxt = {k: (f"{pers[k]['tags']}, {ropa_de(pers[k], 'ciudad' if 'joven' in k or 'adulto' in k else 'pueblo')}, "
+                    f"solo, safe, portrait, upper body, looking at viewer, front view, "
                     f"neutral expression, simple background, soft grey gradient background, {ESTILO}, {CALIDAD}") for k in mias}
         gen.codificar(list(ptxt.values()))
         gen.cargar(con_ip=False)
@@ -259,7 +271,10 @@ def main():
                 cuenta = ", ".join(x for x in [f"{chicos}boy{'s' if chicos > 1 else ''}" if chicos else "",
                                                 f"{chicas}girl{'s' if chicas > 1 else ''}" if chicas else ""] if x)
                 cuenta = cuenta.replace("1boys", "1boy")
-            desc_pers = " BREAK ".join(pers[k]["tags"].replace("1boy, ", "").replace("1girl, ", "") for k in claves)
+            amb = e.get("vestuario") or lugares.get(e.get("lugar"), {}).get("ambiente") or "pueblo"
+            desc_pers = " BREAK ".join(
+                (pers[k]["tags"] + ", " + ropa_de(pers[k], amb)).replace("1boy, ", "").replace("1girl, ", "")
+                for k in claves)
             lugar = lugares.get(e.get("lugar"), {}).get("tags", "")
             prompt = ", ".join(x for x in [cuenta, "solo" if n == 1 else "", "safe", desc_pers, e.get("visual", ""),
                                             PLANOS.get(e.get("plano"), ""), lugar, ESTILO, CALIDAD] if x)
