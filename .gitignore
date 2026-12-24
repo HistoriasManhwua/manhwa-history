@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/tmp/
+trabajos/*/medios/
+*.mp4
+*.wav

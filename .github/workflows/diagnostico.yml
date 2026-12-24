@@ -1,0 +1,50 @@
+name: Diagnóstico (Kaggle y Gemini)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pedidos/diagnostico.txt"]
+permissions:
+  contents: write
+concurrency: { group: diagnostico, cancel-in-progress: false }
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q "kaggle>=2.2"
+      - run: bash herramientas/kaggle_env.sh
+      - name: Probar
+        run: |
+          mkdir -p informes
+          R=informes/diagnostico.md
+          echo "# Diagnóstico $(date -u +%F' '%H:%M) UTC" > $R
+          echo '## Modelos Gemini (generateContent)' >> $R
+          echo '```' >> $R
+          python herramientas/gemini_modelos.py >> $R 2>&1 || echo "ERROR al listar modelos" >> $R
+          echo '```' >> $R
+          echo '## Cuota Kaggle' >> $R
+          echo '```' >> $R
+          kaggle quota >> $R 2>&1 || true
+          echo '```' >> $R
+          echo '## Sonda GPU Kaggle' >> $R
+          echo '```' >> $R
+          python herramientas/kaggle_run.py --script kaggle/sonda/sonda.py --slug mh-sonda \
+             --salida /tmp/sonda --horas 1 --estado /tmp/sonda_estado.json >> /tmp/sonda.log 2>&1 || true
+          tail -c 4000 /tmp/sonda.log >> $R
+          cat /tmp/sonda/sonda.json >> $R 2>/dev/null || echo "sin sonda.json" >> $R
+          echo '```' >> $R
+          # Que no aparezca el usuario de Kaggle en el informe público
+          sed -i "s/${KAGGLE_USERNAME}/<usuario>/g" $R
+      - name: Guardar informe
+        run: |
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add informes && git commit -m "Informe de diagnóstico" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
