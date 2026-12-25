@@ -23,7 +23,7 @@ CAPÍTULO {n}: «{titulo}». Texto del guion (versión corta para vídeo):
 {texto}
 >>>
 
-Escribe la VERSIÓN NOVELA de este capítulo, de unas {palabras} palabras. Respeta todos los hechos, el orden, los nombres
+Escribe la VERSIÓN NOVELA de este capítulo, de unas {palabras} palabras (nunca menos de {minimo}: si te quedas corto, desarrolla más escenas y diálogos). Respeta todos los hechos, el orden, los nombres
 y las frases clave del guion, pero amplía: más escenas intermedias, diálogos completos, pensamientos de Alei, detalles de
 los lugares y del paso del tiempo. No inventes hechos que contradigan la biblia ni personajes importantes nuevos.
 Divide el texto en párrafos con líneas en blanco entre ellos.
@@ -41,7 +41,7 @@ def main():
         c = json.load(open(f, encoding="utf-8")); n = c["n"]; out = f"{ldir}/{n:02d}.md"
         if not os.path.exists(out):
             r = g.json(PROMPT.format(biblia=btxt, anteriores="\n".join(prev) or "(es el primero)", n=n, titulo=c["titulo"],
-                                     texto=c["texto"], palabras=pal), sistema=SISTEMA, temperatura=0.85)
+                                     texto=c["texto"], palabras=pal, minimo=pal - 600), sistema=SISTEMA, temperatura=0.85)
             if isinstance(r, list): r = r[0]
             t = r["texto"].replace("—", ",").strip()
             open(out, "w", encoding="utf-8").write(f"## Capítulo {n}. {c['titulo']}\n\n{t}\n")
