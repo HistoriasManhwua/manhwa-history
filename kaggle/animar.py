@@ -63,7 +63,10 @@ def clips(tdir, parte, partes, criterio):
     from diffusers.utils import export_to_video
     from PIL import Image
     esc = elegidas(json.load(open(f"{tdir}/escenas.json"))["escenas"], criterio)
+    # primero las escenas clave; si se acaba el tiempo, las demás quedan con movimiento 2.5D en el montaje
+    esc = sorted(esc, key=lambda e: -int(e.get("importancia", 1)))
     mias = [e for i, e in enumerate(esc) if i % partes == parte]
+    fin = float(os.environ.get("FIN_TS", "0"))
     vae = AutoencoderKLWan.from_pretrained(MODELO, subfolder="vae", torch_dtype=torch.float32)
     pipe = WanImageToVideoPipeline.from_pretrained(MODELO, vae=vae, text_encoder=None, tokenizer=None,
                                                    torch_dtype=torch.float16)
@@ -78,6 +81,9 @@ def clips(tdir, parte, partes, criterio):
         img_p = f"{tdir}/medios/imagenes/{e['id']}.png"
         if os.path.exists(dst) or not os.path.exists(img_p):
             continue
+        if fin and time.time() > fin - 600:
+            print("tiempo de animación agotado: el resto queda sin animar", flush=True)
+            break
         img = Image.open(img_p).convert("RGB").resize((ANCHO, ALTO), Image.LANCZOS)
         emb = torch.load(f"{tdir}/medios/emb/{e['id']}.pt").to("cuda", torch.float16)
         # fotogramas según lo que dura la escena (24 fps; el montaje puede estirar hasta 1,35x)

@@ -32,7 +32,7 @@ marcas["escenas_min"] = round((time.time() - t) / 60, 1)
 
 if cfg.get("animar", "importantes") != "ninguna":
     t = time.time()
-    env = {"ANIMAR": cfg.get("animar", "importantes"), **{k: str(v) for k, v in cfg.get("wan", {}).items()}}
+    env = {"FIN_TS": str(T0 + float(cfg.get("horas_kaggle", 5.0)) * 3600), "ANIMAR": cfg.get("animar", "importantes"), **{k: str(v) for k, v in cfg.get("wan", {}).items()}}
     sh(f"python kaggle/animar.py textos {td}", env={**env, "CUDA_VISIBLE_DEVICES": "0"})
     ps = [subprocess.Popen(f"python kaggle/animar.py clips {td} --parte {i} --partes {ngpu}", shell=True,
                            env={**os.environ, **env, "CUDA_VISIBLE_DEVICES": str(i)}) for i in range(ngpu)]
