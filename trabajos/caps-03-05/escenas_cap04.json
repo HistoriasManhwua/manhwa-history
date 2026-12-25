@@ -1,0 +1,800 @@
+[
+ {
+  "texto": "Tres días después de que Mateo me hablara de ella,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven walking slowly along a dirt path, hands in pockets, looking down with a troubled expression, tall trees, autumn afternoon light",
+  "movimiento": "Slow pan following Alei as he walks forward with hesitant steps.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "Karin me esperó junto al puente de madera que cruza el recodo bajo del río.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "karin@joven standing motionless by an old rustic wooden bridge over a shallow river, poplar trees background, soft golden hour mist",
+  "movimiento": "Slow push-in toward the wooden bridge where Karin stands waiting.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "El sol de la tarde apenas calentaba los tablones húmedos.",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of damp wooden bridge planks, fallen dry leaves, faint golden sun reflection on wet timber",
+  "movimiento": "Gentle camera tilt down along the weathered wooden planks.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "Llevaba las manos metidas en los bolsillos de su rebeca beige",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven in beige knit cardigan and long skirt, hands tucked into cardigan pockets, posture tense and expectant, riverside background",
+  "movimiento": "Slight camera push-in showing her shoulders tensing slightly.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "y la respiración le salía en un vaho tenue que se disolvía contra los álamos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven side profile, soft breath mist dissipating in cold autumn air, tall poplar trees blurred in background, melancholy atmosphere",
+  "movimiento": "Subtle focus shift as the faint breath mist fades into the cold air.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Cuando me vio llegar, no sonrió. Tenía los ojos oscuros muy abiertos,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven turning her head, large dark brown expressive eyes wide with concern, unsmiling, serious delicate face",
+  "movimiento": "Karin blinks slowly, her gaze locking onto the camera with quiet intensity.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "cargados de una urgencia que no supe sostener.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking down and averting his gaze, dark brown eyes clouded with guilt, pale calm face, windy hair strands",
+  "movimiento": "Alei slightly lowers his head, eyes shifting away in avoidance.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«¿Qué estás haciendo, Alei?», me preguntó sin preámbulos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven speaking with parted lips, direct urgent look, furrowed brow, autumn river light behind her",
+  "movimiento": "Karin speaks, her lips parting with a sharp, earnest question.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Su voz sonó más seca de lo habitual,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven standing rigid by the wooden railing, wind blowing her dark brown hair bangs, solemn expression",
+  "movimiento": "Slow tracking shot circling slightly around Karin standing firm.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "despojada de la cadencia ligera de nuestras tardes pasadas.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "alei@joven and karin@joven standing a few paces apart on the wooden bridge, wide view of river and poplars, somber distance between them",
+  "movimiento": "Static wide frame emphasizing the quiet emotional chasm between them.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Mateo no para de buscarme. Viene a casa, me espera en la parada,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "over Alei's shoulder, karin@joven talking with frustrated and puzzled expression, hands gesturing slightly outside pockets",
+  "movimiento": "Slow rack focus from Alei's dark sweater shoulder to Karin's distressed face.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "me habla de ti como si fueras un santo que le dio permiso.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven searching gaze, furrowed eyebrows, hurt and confusion clearly visible in her brown eyes",
+  "movimiento": "Camera pushes in gently as Karin's expression softens with deep ache.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Y tú desapareces. Llevas toda la semana esquivándome».",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven stepping one pace forward, demanding answers, wind fluttering her long skirt",
+  "movimiento": "Karin takes an abrupt step forward, closing the space.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Di un paso hacia la barandilla de madera carcomida por el invierno",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven stepping aside toward the old bridge railing, turning half away from her, navy sweater, guarded posture",
+  "movimiento": "Alei moves sideways, turning his back halfway to Karin.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "y apoyé los dedos en el borde.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of Alei's pale hand gripping the weathered, mossy wooden bridge railing, knuckles tensing",
+  "movimiento": "Alei's fingers tighten steadily against the rough wood grain.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "El tacto de la viga estaba helado y áspero,",
+  "personajes": [],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "macro shot of aged wood texture, damp splintered grain, cold autumn moisture on bark",
+  "movimiento": "Extreme slow pan over the cold, rough splintered surface.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "con astillas diminutas que amenazaban con clavarse en la piel si apretaba con fuerza.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "Alei's fingertips pressing down hard on timber splinters, skin whitening from pressure, cold outdoor light",
+  "movimiento": "His fingertips press deeper, trembling faintly under repressed tension.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "Me obligué a mirar el agua turbia que se deslizaba",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "looking past Alei's bowed head down at the rushing cold river water swirling around river stones",
+  "movimiento": "Camera tilts down following the swift current beneath the bridge.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "entre los cantos rodados en lugar de mirarla a ella.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven profile looking strictly downward at the river, jaw set tight, fighting internal heartache",
+  "movimiento": "Alei closes his eyes for a split second, refusing to turn his head.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Mateo es un buen tipo», respondí, con una calma",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven speaking with an unnaturally forced flat expression, lips barely moving, cold restrained demeanor",
+  "movimiento": "Alei speaks quietly, his face remaining a rigid mask.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "que me raspó la garganta por dentro.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "tight close-up on Alei's throat swallowing hard, tense neck muscles, dark sweater collar",
+  "movimiento": "A visible painful swallow moves down his throat.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Solo quiere conocerte. No hay nada malo en eso».",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven maintaining his aloof posture looking at the horizon, distant trees behind him",
+  "movimiento": "Slow pan away from Alei toward Karin's stunned silhouette.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Karin soltó una risa breve, incrédula, que sonó como una rama quebrándose",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven shaking her head with a bitter, incredulous dry laugh, eyes welling with disbelief",
+  "movimiento": "Karin shakes her head in disbelief with a short, bitter chuckle.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "bajo una bota. Dio dos pasos hacia mí y me agarró del brazo.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven stepping forward decisively, reaching out both hands and gripping Alei's sweater sleeve firmly",
+  "movimiento": "Karin steps into frame and urgently grasps Alei's forearm.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "El calor de sus dedos a través de la lana de mi jersey",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "close-up of Karin's slender delicate hand clutching Alei's thick navy blue knit sweater sleeve",
+  "movimiento": "Her hand tightens on the dark fabric, knuckles showing pale.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "fue un castigo inmediato. «No me importa Mateo», me dijo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven staring directly into Alei's eyes from close proximity, fierce and vulnerable look, glistening brown eyes",
+  "movimiento": "Camera pushes in tight on Karin's passionate, desperate gaze.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "y las palabras le salieron casi a trompicones,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven speaking rapidly, trembling lower lip, raw emotional honesty showing across her delicate features",
+  "movimiento": "Her lips tremble slightly as she forces out the choked words.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "con esa sinceridad sin defensas que ya me conquistaba de niño.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven beautiful earnest face, unguarded heartfelt sincerity, soft golden afternoon backlight around her hair",
+  "movimiento": "Subtle golden rim light flickers in Karin's hair as she looks up.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Yo no vine a Gul por tu primo. Vine por ti.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven confessing with immense emotional weight, eyes wide and glistening, bridge railing behind",
+  "movimiento": "Slow dramatic push-in to Karin's eyes speaking her truth.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "Pensé que tú y yo estábamos en el mismo sitio.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven still holding his arm, leaning closer, pleading look full of unspoken childhood history",
+  "movimiento": "Karin searches Alei's closed-off face for any sign of reciprocation.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "Dime si me equivoqué, dímelo ahora mismo a la cara».",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "over Karin's shoulder, facing Alei's stoic yet suffering expression, river flowing below in background",
+  "movimiento": "Camera holds steady in high tension, waiting on Alei's reply.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "La madera bajo mis palmas parecía congelarme las muñecas.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "Alei's hands gripping the icy bridge railing, pale skin against damp grey weathered timber",
+  "movimiento": "Alei's knuckles whiten further under immense self-restraint.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "Tenía la verdad acumulada en el pecho como una piedra pesada,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven chest rising with a sharp caught breath, eyes full of agony, defined jawline clenched tight",
+  "movimiento": "Alei takes a slow, heavy breath, his chest visibly heaving.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "lista para soltarse si solo levantaba la mirada y la envolvía entre mis brazos.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven inches away from karin@joven, his hands twitching toward her waist, palpable romantic tension",
+  "movimiento": "Alei's hand lifts slightly from the railing, hesitating in mid-air.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "Habría bastado una sola frase: quédate conmigo, no lo mires a él.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven staring into space with profound longing, silent agony, cinematic dramatic anime lighting",
+  "movimiento": "Slow optical push-in toward Alei's lips that remain sealed.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "Pero vi el rostro de Mateo la noche anterior, su entusiasmo ingenuo,",
+  "personajes": [
+   "mateo@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "flashback memory, mateo@joven smiling brightly with warm amber eyes, enthusiastic and trusting, evening light",
+  "movimiento": "Dreamy soft-focus pan across Mateo's cheerful, innocent smile.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "su certeza limpia de que el mundo siempre le abría paso sin tropiezos.",
+  "personajes": [
+   "mateo@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "flashback memory, mateo@joven in green flannel shirt laughing carefree, village evening lanterns in background",
+  "movimiento": "Mateo gestures enthusiastically in the warm memory glow.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "En mi cabeza torpe de veintiún años, arrebatarle esa ilusión a mi primo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "present time, alei@joven closing his eyes in self-punishing conviction, brows knit in stubborn moral dilemma",
+  "movimiento": "Alei shuts his eyes firmly, steeling his heart.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "equivalía a una traición imperdonable. Creí, con una arrogancia estúpida",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven straightening his posture, adopting a cold, distant mask, standing rigid against the river wind",
+  "movimiento": "Alei pulls himself upright, masking his vulnerability with cold detachment.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "que aún hoy lamento, que apartarme era un acto noble.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven opening his eyes with sorrowful determination, dark brown eyes dull and emptied of emotion",
+  "movimiento": "Alei opens his eyes, all warmth thoroughly banished from his gaze.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Somos amigos, Karin», mentí. Las dos palabras salieron planas,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "alei@joven speaking with ice-cold expression, mouth barely moving, deliberately indifferent stare",
+  "movimiento": "Alei delivers the cruel lie with a flat, emotionless stare.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "desprovistas de cualquier inflexión que pudiera delatar el temblor de mi estómago.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "alei@joven standing tall and unmoving while karin@joven freezes, shocked by his harsh tone",
+  "movimiento": "Karin recoils slightly, stunned by the sheer emptiness of his tone.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "«Siempre lo hemos sido. Mateo de verdad tiene intenciones serias contigo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "sobre_hombro",
+  "visual": "over Karin's shoulder, Alei looking down coldly at her, resolute and unyielding, overcast river sky",
+  "movimiento": "Camera holds steady on Alei's uncompromising, defensive posture.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "No deberías cerrarle la puerta». Karin retiró la mano despacio,",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "detalle",
+  "visual": "Karin's fingers slowly sliding off Alei's sweater sleeve, letting go of the fabric completely",
+  "movimiento": "Karin's hand pulls back slowly, fingers trembling in air before falling away.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "como si hubiera tocado metal al rojo vivo.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven pulling her hand back to her chest, face pale with acute shock and betrayal",
+  "movimiento": "Karin holds her hand against her heart as if scorched by his rejection.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Sus pestañas temblaron una vez antes de fijar en mí una mirada endurecida,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven blinking, long lashes fluttering, then her brown eyes turning piercing, icy and guarded",
+  "movimiento": "A visible wave of ice washes over Karin's eyes, hardening instantly.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "un muro de orgullo herido que vi levantarse en cuestión de segundos.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "karin@joven jaw clenched tight, delicate chin raised high with defiant pride, refusing to break down",
+  "movimiento": "Karin lifts her chin resolutely, shutting down all outward emotion.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "No lloró. Simplemente apretó la mandíbula, dio media vuelta",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_medio",
+  "visual": "karin@joven spinning around on the wooden bridge, coat swaying, turning her back on Alei with absolute finality",
+  "movimiento": "Karin turns sharply on her heel away from him.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "y subió por el terraplén hacia el pueblo sin mirar atrás ni una sola vez.",
+  "personajes": [
+   "karin@joven",
+   "alei@joven"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "karin@joven walking briskly up the grassy riverbank dirt trail towards village, Alei left standing alone on the wooden bridge",
+  "movimiento": "Wide tracking shot as Karin disappears up the slope, never turning back.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "El final de aquella semana selló lo inevitable.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting alone on a shaded wooden bench in the village square, fallen pine needles around his feet",
+  "movimiento": "Slow pull-back revealing Alei sitting in quiet isolation.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "Karin dejó de rechazar los paseos con Mateo.",
+  "personajes": [
+   "karin@joven",
+   "mateo@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "karin@joven and mateo@joven walking together across the village square cobblestones in distance, autumn trees",
+  "movimiento": "Slow pan across the square following Karin and Mateo walking side by side.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Una tarde los vi desde la terraza de la plaza:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "sobre_hombro",
+  "visual": "over Alei's shoulder, watching Karin and Mateo from the shadow of an old stone terrace cafe",
+  "movimiento": "Rack focus from Alei's tense shoulder to the couple in the sunlit street.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Mateo caminaba a su lado gesticulando con entusiasmo, riendo a carcajadas",
+  "personajes": [
+   "mateo@joven",
+   "karin@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "mateo@joven laughing broadly with radiant smile, talking animatedly, walking beside Karin in the sunlight",
+  "movimiento": "Mateo throws his head back laughing, waving his hands playfully.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "mientras le señalaba las colinas, y ella asentía con una sonrisa cautelosa,",
+  "personajes": [
+   "karin@joven",
+   "mateo@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "mateo@joven pointing toward misty green hills, karin@joven offering a small, polite and cautious smile",
+  "movimiento": "Karin nods gently, her cautious smile lacking its former childhood sparkle.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "tomándole del brazo al cruzar la calle empedrada.",
+  "personajes": [
+   "karin@joven",
+   "mateo@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "detalle",
+  "visual": "Karin's hand taking Mateo's flannel arm as they step together across cobblestones, cobblestone road background",
+  "movimiento": "Close shot of Karin linking her arm through Mateo's arm as they walk.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "Fue una puñalada lenta verla ocupar con otro los mismos senderos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "primer_plano",
+  "visual": "alei@joven watching them from shadows, silent torment in his dark brown eyes, lip bitten softly",
+  "movimiento": "Camera slowly pushes into Alei's hollow, wounded expression.",
+  "importancia": 3,
+  "capitulo": 4
+ },
+ {
+  "texto": "donde apenas unos días antes compartíamos el silencio y el crujido de las hojas secas.",
+  "personajes": [],
+  "lugar": "gul_plaza",
+  "plano": "plano_general",
+  "visual": "the rustic stone path covered in crisp autumn leaves where Alei and Karin used to walk, now deserted under sunset",
+  "movimiento": "Wind sweeps dry leaves across the empty path in a lonely gust.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Mis amigos me preguntaban por qué no buscaba a otra chica del pueblo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_plaza",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting apart from a group of blurry village youths laughing by a railing, Alei quiet and introspective",
+  "movimiento": "Pan from the chatting youths to Alei's quiet, solitary silhouette.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "por qué pasaba las tardes metido en casa",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting by a simple wooden desk, staring out the window into dusky rural village, books untouched",
+  "movimiento": "Slow push-in on Alei motionless at his desk as shadows lengthen.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "o caminando solo hacia las afueras cuando caía la noche.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "alei@joven walking alone along an empty rural road at night, warm street lamp glowing, dark misty countryside",
+  "movimiento": "Alei walks away into the nocturnal distance beneath the solitary lamplight.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "No podía explicarles que mi atención no tenía reemplazo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "primer_plano",
+  "visual": "alei@joven under street lamp, soft orange light hitting half of his face, eyes steady with irrevocable devotion",
+  "movimiento": "Alei pauses under the lamp, breath misting softly in the night chill.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "No había en mí rabia contra Mateo ni despecho hacia ella;",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_medio",
+  "visual": "alei@joven walking with hands buried in dark coat pockets, calm sorrow, no bitterness, serene dark road",
+  "movimiento": "Tracking shot moving alongside Alei as he walks with measured steps.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "solo quedaba un hueco profundo y frío.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "primer_plano",
+  "visual": "alei@joven pale face, eyes reflecting the cold night sky, a quiet emptiness settled deeply within him",
+  "movimiento": "Camera holds steady on his solemn, quiet gaze.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "Cada noche regresaba por el camino de tierra",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "lonely dark country road between pine trees, single silhouette of Alei walking back toward village cottages",
+  "movimiento": "Slow elevated crane shot looking down at the dark, winding dirt path.",
+  "importancia": 1,
+  "capitulo": 4
+ },
+ {
+  "texto": "escuchando el eco rítmico y solitario de mis propias botas en la penumbra,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "detalle",
+  "visual": "close-up of Alei's worn leather boots crunching on gravel and wet earth in the dim lamplight",
+  "movimiento": "Low-angle tracking shot following the steady, lonely rhythm of his steps.",
+  "importancia": 2,
+  "capitulo": 4
+ },
+ {
+  "texto": "sabiendo que yo mismo había construido los barrotes de mi silencio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking up at the dark village sky, bitter acceptance, mature quiet sorrow etched on his face",
+  "movimiento": "Slow dramatic zoom out as Alei is enveloped by the vast, quiet rural night.",
+  "importancia": 3,
+  "capitulo": 4
+ }
+]
