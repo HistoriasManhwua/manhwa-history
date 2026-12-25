@@ -40,7 +40,7 @@ def frames_25d(img_p, prof_p, n, tipo):
     if prof_p and os.path.exists(prof_p):
         d = cv2.imread(prof_p, cv2.IMREAD_GRAYSCALE)
         d = cv2.resize(d, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
-        d = cv2.GaussianBlur(d, (0, 0), 3)
+        d = cv2.GaussianBlur(d, (0, 0), 9)
         d = cv2.resize(d, (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255.0 - 0.5
     else:
         d = np.zeros((H, W), np.float32)
@@ -63,9 +63,10 @@ def frames_25d(img_p, prof_p, n, tipo):
         elif tipo == "paneo_izq":
             z, ox, par = 1.02, 60 - 120 * u, -22 * (u - 0.5)
         elif tipo == "cerca":  # plano más cerrado (caras en el tercio superior) con acercamiento lento
-            z, oy, par = 1.24 + 0.07 * u, -0.10 * H, 10 * u
+            z, oy, par = 1.14 + 0.05 * u, -0.05 * H, 10 * u
         elif tipo == "cerca_lado":
-            z, ox, oy, par = 1.26, -50 + 100 * u, -0.08 * H, 16 * (u - 0.5)
+            z, ox, oy, par = 1.15, -40 + 80 * u, -0.04 * H, 16 * (u - 0.5)
+        par *= 0.4
         mx = (xs / z + bw / 2 + ox + par * d).astype(np.float32)
         my = (ys / z + bh / 2 + oy + 0.35 * abs(par) * d * (1 if tipo.startswith("acercar") else -1)).astype(np.float32)
         yield cv2.remap(src, mx, my, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -80,8 +81,12 @@ def frames_clip(clip_p, n):
     m = len(fr)
     estira = min(max(n / m, 1.0), 1.35)
     for i in range(n):
-        j = min(int(i / estira), m - 1)
-        yield fr[j]
+        x = min(i / estira, m - 1)
+        j = int(x); f_ = x - j
+        if f_ < 0.05 or j + 1 >= m:
+            yield fr[j]
+        else:
+            yield cv2.addWeighted(fr[j], 1 - f_, fr[j + 1], f_, 0)
 
 
 MAX_TOMA = int(3.5 * FPS)

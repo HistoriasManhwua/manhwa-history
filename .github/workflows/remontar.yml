@@ -1,0 +1,67 @@
+name: Remontar (nueva voz y montaje con los medios de una ejecución anterior)
+# Se lanza cambiando remontar/pedido.json: {"id": "caps-01-02", "run": 123, "voz": true}
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["remontar/pedido.json"]
+permissions:
+  contents: write
+concurrency: { group: remontar, cancel-in-progress: false }
+env:
+  PY: "3.11"
+jobs:
+  remontar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PY }}" }
+      - name: Datos del pedido
+        id: p
+        run: |
+          echo "id=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['id'])")" >> $GITHUB_OUTPUT
+          echo "run=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['run'])")" >> $GITHUB_OUTPUT
+          echo "voz=$(python -c "import json;print(str(json.load(open('remontar/pedido.json')).get('voz',True)).lower())")" >> $GITHUB_OUTPUT
+      - name: Medios de Kaggle de la ejecución anterior
+        run: |
+          T="trabajos/${{ steps.p.outputs.id }}"; mkdir -p $T/medios /tmp/k /tmp/v
+          gh run download ${{ steps.p.outputs.run }} -n kaggle -D /tmp/k --repo ${{ github.repository }}
+          cp -r /tmp/k/. $T/medios/
+          if [ "${{ steps.p.outputs.voz }}" != "true" ]; then
+            gh run download ${{ steps.p.outputs.run }} -n voz -D /tmp/v --repo ${{ github.repository }}; cp -r /tmp/v/. $T/
+          fi
+          ls $T $T/medios | head -30
+      - name: Instalar
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+          pip install -q numpy opencv-python-headless pillow
+          if [ "${{ steps.p.outputs.voz }}" = "true" ]; then
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "kokoro>=0.9" soundfile faster-whisper
+          fi
+      - name: Narración nueva
+        if: steps.p.outputs.voz == 'true'
+        run: bash herramientas/ejecutar.sh python pasos/voz.py "trabajos/${{ steps.p.outputs.id }}"
+      - name: Montaje
+        run: |
+          T="trabajos/${{ steps.p.outputs.id }}"
+          P=$(grep -l "\"${{ steps.p.outputs.id }}\"" pedidos/*.json | head -1)
+          M=$(python -c "import json;print(json.load(open('$P')).get('musica',''))")
+          if [ "$M" = "auto" ]; then M=$(python herramientas/musica.py || true); fi
+          bash herramientas/ejecutar.sh python pasos/montaje.py "$T" ${M:+--musica "$M"}
+      - name: Informe y publicación
+        run: |
+          T="trabajos/${{ steps.p.outputs.id }}"
+          python pasos/informe.py "$T" "${{ github.run_id }}"
+          TAG="video-${{ steps.p.outputs.id }}-r${{ github.run_number }}"
+          FILES="$T/salida/video.mp4 $(ls $T/salida/corto_*.mp4 2>/dev/null) $T/salida/subs.ass"
+          gh release create "$TAG" $FILES --repo "${{ github.repository }}" --title "Remontado: ${{ steps.p.outputs.id }}" --notes-file "$T/informe.md"
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > "$T/enlace_release.txt"
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$T/informe.md" "$T/enlace_release.txt" "$T/tiempos.json" && git commit -qm "Remontado: ${{ steps.p.outputs.id }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

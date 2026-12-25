@@ -188,6 +188,10 @@ def via_gemini(escenas, adir, registro):
         if ac < 0.7:
             raise RuntimeError(f"alineación insuficiente en el bloque {bi}: {ac:.0%}")
         aciertos.append(ac)
+        nf_ = min(len(pcm) // 4, int(0.015 * SR))
+        if nf_ > 0:
+            pcm = pcm.copy(); r_ = np.linspace(0, 1, nf_, dtype=np.float32)
+            pcm[:nf_] *= r_; pcm[-nf_:] *= r_[::-1]
         tiempos_pal += [(s + offset, f + offset) for s, f in t]
         pausa = np.zeros(int(0.6 * SR), np.float32)
         piezas += [pcm, pausa]
@@ -238,9 +242,23 @@ def pausar(audio, subs, esc_t, escenas, adir, registro):
                     if int(e.get("importancia", 1)) >= 3 and e["id"] in esc_t)
     if cortes and sil > 0:
         piezas, prev = [], 0
+        def callado(c):
+            # busca el tramo de 20 ms más silencioso entre -0,25 s y +0,35 s para no cortar una palabra
+            a0, a1 = max(0, int((c - 0.25) * SR)), min(len(audio), int((c + 0.35) * SR))
+            v = int(0.02 * SR); mejor, kb = None, int(c * SR)
+            for j in range(a0, max(a0 + 1, a1 - v), v // 2):
+                e_ = float(np.mean(audio[j:j + v] ** 2))
+                if mejor is None or e_ < mejor:
+                    mejor, kb = e_, j + v // 2
+            return kb
+        nfd = int(0.01 * SR); rampa = np.linspace(1, 0, nfd, dtype=np.float32)
+        cortes = [callado(c) / SR for c in cortes]
         for c in cortes:
             k = min(len(audio), int(c * SR))
-            piezas += [audio[prev:k], np.zeros(int(sil * SR), np.float32)]
+            a_ = audio[prev:k].copy(); b_ = audio[k:k + nfd]
+            if len(a_) > nfd: a_[-nfd:] *= rampa
+            piezas += [a_, np.zeros(int(sil * SR), np.float32)]
+            if len(b_) == nfd: audio[k:k + nfd] = b_ * rampa[::-1]
             prev = k
         piezas.append(audio[prev:])
         audio = np.concatenate(piezas)
