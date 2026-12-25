@@ -72,12 +72,49 @@ def frames_25d(img_p, prof_p, n, tipo):
         yield cv2.remap(src, mx, my, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
+def temblor_clip(fr):
+    """Temblor medio (px a 480 de ancho): diferencia de segundo orden del desplazamiento entre fotogramas."""
+    g = [cv2.resize(cv2.cvtColor(f, cv2.COLOR_RGB2GRAY), (480, 270)).astype(np.float32) for f in fr]
+    d = np.array([cv2.phaseCorrelate(g[i], g[i + 1])[0] for i in range(len(g) - 1)])
+    return d, (float(np.abs(np.diff(d, axis=0)).mean()) if len(d) > 2 else 0.0)
+
+
+def estabilizar(fr):
+    """Quita el temblor de los clips animados: suaviza la trayectoria de la cámara y compensa la diferencia."""
+    if len(fr) < 5:
+        return fr
+    d, _ = temblor_clip(fr)
+    tray = np.vstack([[0, 0], np.cumsum(d, axis=0)]) * (W / 480)
+    k = 9; pad = np.pad(tray, ((k // 2, k // 2), (0, 0)), mode="edge")
+    suave = np.stack([np.convolve(pad[:, c], np.ones(k) / k, mode="valid") for c in range(2)], 1)
+    corr = suave - tray
+    out = []
+    for f, (cx, cy) in zip(fr, corr):
+        M = np.float32([[1.03, 0, cx - 0.015 * W], [0, 1.03, cy - 0.015 * H]])  # 3 % de margen para no ver bordes
+        out.append(cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
+    # mezcla temporal suave contra el parpadeo
+    res = [out[0]] + [cv2.addWeighted(out[i], 0.7, cv2.addWeighted(out[i - 1], 0.5, out[i + 1], 0.5, 0), 0.3, 0)
+                      for i in range(1, len(out) - 1)] + [out[-1]]
+    return np.stack(res)
+
+
+def clip_util(clip_p):
+    """Descarta clips que siguen temblando mucho incluso estabilizados (se usará la imagen con movimiento 2.5D)."""
+    try:
+        p = subprocess.run(["ffmpeg", "-v", "error", "-i", clip_p, "-vf", "scale=480:270,fps=24", "-f", "rawvideo",
+                            "-pix_fmt", "rgb24", "-"], capture_output=True, check=True)
+        fr = np.frombuffer(p.stdout, np.uint8).reshape(-1, 270, 480, 3)
+        return temblor_clip(fr)[1] < float(os.environ.get("TEMBLOR_MAX", "0.35"))
+    except Exception:
+        return False
+
+
 def frames_clip(clip_p, n):
     """Lee un clip animado, lo reescala y lo ajusta a n fotogramas (ralentiza un poco y congela al final)."""
     p = subprocess.run(["ffmpeg", "-v", "error", "-i", clip_p, "-vf",
                         f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                        capture_output=True, check=True)
-    fr = np.frombuffer(p.stdout, np.uint8).reshape(-1, H, W, 3)
+    fr = estabilizar(np.frombuffer(p.stdout, np.uint8).reshape(-1, H, W, 3))
     m = len(fr)
     estira = min(max(n / m, 1.0), 1.35)
     for i in range(n):
@@ -196,7 +233,7 @@ def main():
         largos = [n // nseg + (1 if k < n % nseg else 0) for k in range(nseg)]
         prof = e.get("_prof", f"{med}/imagenes/{e['id']}_prof.png")
         for k, m in enumerate(largos):
-            if k == 0 and os.path.exists(clip):
+            if k == 0 and os.path.exists(clip) and clip_util(clip):
                 gen = frames_clip(clip, m); usados["clip"] += 1
             elif os.path.exists(img):
                 tipo = movimiento(i, e.get("plano")) if k == 0 else ["cerca", "cerca_lado", "paneo_der"][(i + k) % 3]
