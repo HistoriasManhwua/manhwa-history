@@ -10,38 +10,39 @@
     "karin@joven"
    ],
    "lugar": "gul_parada_autobus",
-   "plano": "sobre_hombro",
-   "visual": "alei seen from behind talking to karin, karin standing under tin roof bus stop, heavy night rain, warm street lamp glowing, raindrops falling, damp air, melancholic atmosphere",
-   "movimiento": "subtle chest rise from quiet breath, rain falling in slow motion, hair strands shifting in damp breeze",
+   "plano": "primer_plano",
+   "visual": "1boy, 1girl, alei@joven, karin@joven, rainy night, warm street lamp light, solemn dark brown eyes, wet black hair with soft side-swept bangs, dark blue knit sweater, raindrops on skin, emotional restraint",
+   "movimiento": "slow motion rain falling, steady calm gaze, subtle breathing in cold air",
    "importancia": 3,
    "gancho": true,
    "capitulo": -1,
    "id": "e0000"
   },
   {
-   "texto": "El agua resbalaba por su abrigo. No hubo gritos, solo el olor a asfalto frío.",
+   "texto": "La lluvia caía sobre el asfalto. Su mirada buscaba una respuesta que ya no existía.",
    "personajes": [
-    "karin@joven"
+    "karin@joven",
+    "alei@joven"
    ],
-   "lugar": "gul_parada_autobus",
-   "plano": "primer_plano",
-   "visual": "karin looking forward with wide sorrowful brown eyes, delicate wet face, glossy dark brown bangs clinging to forehead, raindrops dripping from chin, warm amber rim lighting",
-   "movimiento": "trembling bottom lip, subtle blink, teardrop blending with rainwater running down cheek",
-   "importancia": 2,
+   "lugar": "gul_calle_lluvia",
+   "plano": "sobre_hombro",
+   "visual": "1girl, 1boy, over the shoulder shot, karin@joven looking up with large expressive brown eyes, cream knit cardigan soaked in rain, glossy dark brown hair wet and clinging, wet asphalt reflections of orange street lamps",
+   "movimiento": "raindrops dripping from brown hair, subtle head turn away, wind blowing clothes",
+   "importancia": 3,
    "gancho": true,
    "capitulo": -1,
    "id": "e0001"
   },
   {
-   "texto": "Pero para entenderlo, tengo que volver a Gul, cuando todavía éramos niños.",
+   "texto": "Pero para entenderlo, tengo que volver a Gul, cuando aún éramos niños.",
    "personajes": [
     "alei@nino",
     "karin@nino"
    ],
    "lugar": "gul_rio",
    "plano": "plano_general",
-   "visual": "two 9 years old children standing by the clear river bank, lush green poplar trees, golden afternoon sunlight filtering through leaves, peaceful rural landscape, nostalgic soft blur",
-   "movimiento": "slow camera forward drift, gentle river ripples glittering under sunlight, poplar leaves fluttering",
+   "visual": "1boy, 1girl, alei@nino, karin@nino, 9 years old children, shallow riverbank, poplar trees, soft mossy stones, bright golden afternoon light, peaceful atmosphere",
+   "movimiento": "water rippling gently, tree leaves swaying in light breeze, slow camera zoom in",
    "importancia": 3,
    "gancho": true,
    "capitulo": -1,
