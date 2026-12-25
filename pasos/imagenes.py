@@ -28,7 +28,7 @@ ESTILO = ("high quality anime screencap, adult romance anime, beautiful detailed
 NEGATIVO = ("lowres, bad anatomy, bad hands, extra fingers, missing fingers, fewer digits, extra digits, "
             "text, speech bubble, letters, logo, signature, watermark, username, error, cropped, jpeg artifacts, "
             "worst quality, low quality, low score, bad score, average score, blurry, deformed face, "
-            "multiple views, comic panels, split screen, nsfw, chibi, androgynous, washed out face, overexposed, "
+            "multiple views, comic panels, split screen, panel border, collage, inset picture, picture frame, frame border, mirror reflection, cut off head, out of frame, cropped face, nsfw, chibi, androgynous, washed out face, overexposed, "
             "clone, duplicate person, twins, character sheet, reference sheet, "
             "action scene, fighting, power effects, energy aura, glowing eyes, explosion, weapon, "
             "torii, japanese shrine, japanese temple, kimono, japanese architecture, "
@@ -278,6 +278,13 @@ def main():
             desc_pers = " BREAK ".join(
                 (pers[k]["tags"] + ", " + ropa_de(pers[k], amb)).replace("1boy, ", "").replace("1girl, ", "")
                 for k in claves)
+            if n >= 2:
+                # resumen del aspecto de cada uno al principio, para que no se mezclen colores de pelo entre personajes
+                def pelo(k):
+                    t = [x.strip() for x in pers[k]["tags"].split(",")]
+                    return " ".join(x for x in t if ("hair" in x or "ribbon" in x or "bob" in x) and len(x) < 22)
+                desc_pers = " and ".join(("a boy with " if "1boy" in pers[k]["tags"] else "a girl with ") + pelo(k)
+                                         for k in claves) + " BREAK " + desc_pers
             lugar = lugares.get(e.get("lugar"), {}).get("tags", "")
             prompt = ", ".join(x for x in [cuenta, "solo" if n == 1 else "", "safe", desc_pers, e.get("visual", ""),
                                             PLANOS.get(e.get("plano"), ""), lugar, ESTILO, CALIDAD] if x)
