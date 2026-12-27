@@ -19,7 +19,7 @@ def esc(t):
 def main():
     hdir = sys.argv[1].rstrip("/"); ldir = f"{hdir}/libro"; out = f"{ldir}/maqueta"; os.makedirs(out, exist_ok=True)
     b = json.load(open(f"{hdir}/biblia.json", encoding="utf-8"))
-    titulo = b["titulo"]; autor = "Adrian Sánchez S."; autor_completo = "Adrian Sánchez Samaniego"
+    titulo = b["titulo"]; autor = "Adrian Sánchez"; autor_completo = "Adrian Sánchez Samaniego"
     frases = {}
     fp = f"{hdir}/libro_frases.json"
     if os.path.exists(fp):

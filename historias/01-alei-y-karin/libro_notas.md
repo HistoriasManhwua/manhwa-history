@@ -1,6 +1,6 @@
 # Notas del libro (decisiones de Adrian)
 
-- Título: La persona que nunca pude olvidar. Autor: ADRIAN SANCHEZ S.
+- Título: La persona que nunca pude olvidar. Autor: Adrian Sánchez (portada «ADRIAN SÁNCHEZ», 27/12/2026).
 - Portada aprobada: portada_libro.png (1600 x 2560).
 - Contraportada: pregunta «¿Es amor quedarse donde nunca te eligen de verdad?», arriba y grande, con la letra del título;
   debajo una sinopsis breve sin desvelar el final; la cinta roja pequeña; espacio para el código de barras. Fondo negro.
