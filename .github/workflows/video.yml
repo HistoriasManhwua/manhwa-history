@@ -10,6 +10,7 @@ on:
     paths: ["pedidos/**.json", "!pedidos/completar.json", "!pedidos/comparar.json"]
 permissions:
   contents: write
+  actions: write
 concurrency: { group: video, cancel-in-progress: false }
 env:
   PY: "3.11"
@@ -116,6 +117,18 @@ jobs:
       - run: pip install -q "kaggle>=2.2" && bash herramientas/kaggle_env.sh
       - name: Imágenes y animación en GPU de Kaggle
         run: python herramientas/kaggle_lote.py "trabajos/${{ needs.guion.outputs.id }}"
+      - name: Si la cola de Kaggle se comió el tiempo, recoger después (remontar)
+        if: failure()
+        run: |
+          E="trabajos/${{ needs.guion.outputs.id }}/kaggle_estado_l0.json"
+          if [ -f "$E" ] && grep -q tiempo_agotado "$E" && grep -qi running "$E"; then
+            K=$(python -c "import json;print(json.load(open('$E'))['kernel'])")
+            echo "{\"id\": \"${{ needs.guion.outputs.id }}\", \"run\": ${{ github.run_id }}, \"voz\": false, \"kernel\": \"$K\"}" > remontar/pedido.json
+            git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+            git add remontar/pedido.json && git commit -qm "Recoger $K cuando termine en Kaggle" && for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+            GH_TOKEN=${{ github.token }} gh workflow run remontar.yml --ref main --repo ${{ github.repository }}   # un push del bot no lanza flujos; workflow_dispatch sí
+            echo "::notice::El kernel $K sigue en Kaggle: Remontar lo recogerá y montará el vídeo"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

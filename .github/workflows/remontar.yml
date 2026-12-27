@@ -17,6 +17,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,12 +28,19 @@ jobs:
         run: |
           echo "id=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['id'])")" >> $GITHUB_OUTPUT
           echo "run=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['run'])")" >> $GITHUB_OUTPUT
+          echo "kernel=$(python -c "import json;print(json.load(open('remontar/pedido.json')).get('kernel',''))")" >> $GITHUB_OUTPUT
           echo "voz=$(python -c "import json;print(str(json.load(open('remontar/pedido.json')).get('voz',True)).lower())")" >> $GITHUB_OUTPUT
       - name: Medios de Kaggle de la ejecución anterior
         run: |
           T="trabajos/${{ steps.p.outputs.id }}"; mkdir -p $T/medios /tmp/k /tmp/v
-          gh run download ${{ steps.p.outputs.run }} -n kaggle -D /tmp/k --repo ${{ github.repository }}
-          cp -r /tmp/k/. $T/medios/
+          if [ -n "${{ steps.p.outputs.kernel }}" ]; then
+            # 27/12/2026: el kernel siguió en Kaggle después de que GitHub se quedara sin tiempo: se espera y se recoge
+            pip install -q "kaggle>=2.2" && bash herramientas/kaggle_env.sh
+            python herramientas/kaggle_recoger.py "${{ steps.p.outputs.kernel }}" "$T" --horas 4.5
+          else
+            gh run download ${{ steps.p.outputs.run }} -n kaggle -D /tmp/k --repo ${{ github.repository }}
+            cp -r /tmp/k/. $T/medios/
+          fi
           if [ "${{ steps.p.outputs.voz }}" != "true" ]; then
             gh run download ${{ steps.p.outputs.run }} -n voz -D /tmp/v --repo ${{ github.repository }}; cp -r /tmp/v/. $T/
           fi
