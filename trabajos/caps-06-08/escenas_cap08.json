@@ -1,0 +1,902 @@
+[
+ {
+  "texto": "Durante unas pocas semanas, creí de verdad que habíamos alcanzado un terreno firme.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven and karin@joven walking together on campus path, autumn leaves, warm afternoon light, soft smiles, peaceful mood, medium shot",
+  "movimiento": "slow panning side shot as they walk together peacefully",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Había una calma nueva entre nosotros, tejida con rutinas sencillas:",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven waiting near red brick university building, karin@joven approaching with a bright smile, wide shot, warm golden sunlight",
+  "movimiento": "slow zoom out revealing the university surroundings",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "esperarnos a la salida de las clases,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven exiting wooden classroom doors, seeing alei@joven, warm friendly gaze, shoulder bag, cozy autumn outfit",
+  "movimiento": "slow push-in on Karin's bright expression",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "compartir un café barato en los bancos de piedra del campus,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven and karin@joven sitting on stone bench, holding paper coffee cups, smiling at each other, soft bokeh background",
+  "movimiento": "slow camera track right around the bench",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "caminar despacio hacia la estación mientras caía la tarde.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "two silhouettes walking down street toward train station, orange sunset sky, long shadows on pavement",
+  "movimiento": "slow tilt up from pavement to sunset sky",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Karin parecía haber dejado atrás las dudas y yo me permití,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven close up, gentle eyes, smiling softly, hair blowing slightly in autumn breeze, warm lighting",
+  "movimiento": "slow push-in on Karin's calm face",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "por primera vez en años, bajar la guardia.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven face close up, relaxed gentle expression, dark brown eyes looking warm and hopeful",
+  "movimiento": "slow push-in on Alei's face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Pensé que el tiempo y las pérdidas nos habían enseñado el valor de cuidarnos.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "alei@joven reaching out across wooden coffee shop table, hands almost touching karin@joven's hand, soft lighting",
+  "movimiento": "slow camera focus shift from coffee cups to hands",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Me equivoqué al asumir que el afecto sincero",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "sobre_hombro",
+  "visual": "over the shoulder view of alei@joven looking thoughtful while holding cup, blurred coffee shop interior",
+  "movimiento": "slow tilt down to coffee cup in hands",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "bastaba para inmunizarnos contra la malevolencia ajena.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_general",
+  "visual": "valeria@joven sitting at background table in cafeteria, watching them silently, sharp dark eyes, red lips, glass reflection",
+  "movimiento": "slow zoom in on Valeria's observant gaze",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Valeria apareció en el círculo de Karin a mediados de ese semestre.",
+  "personajes": [
+   "valeria@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "valeria@joven introducing herself to karin@joven on campus path, elegant posture, glossy bob hair, sharp facial features",
+  "movimiento": "slow side pan showing both women talking",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Era una chica de mirada afilada, cabello muy oscuro cortado en una melena recta",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven close up profile, sharp bob hair cut, almond-shaped dark eyes, calculating look",
+  "movimiento": "slow turn of Valeria's head toward camera",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "y labios pintados de un carmín intenso que contrastaba con su piel pálida.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven close up on face, pale skin, vibrant red lipstick, subtle smirk, cold expression",
+  "movimiento": "slow push-in on her smirk",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Tenía una forma de hablar rápida, persuasiva,",
+  "personajes": [
+   "valeria@joven",
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "sobre_hombro",
+  "visual": "over karin@joven shoulder, valeria@joven talking animatedly, leaning forward over café table",
+  "movimiento": "slow focus pull from Karin's hair to Valeria's lips",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "que parecía medir constantemente el peso de cada palabra antes de soltarla.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven narrowing eyes slightly while sipping tea, calculating gaze, bright cozy café background",
+  "movimiento": "slow push-in on her eyes",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Desde el primer instante en que coincidimos en la cafetería, sentí su escrutinio distante.",
+  "personajes": [
+   "alei@joven",
+   "valeria@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting across from valeria@joven, tense eye contact, uncomfortable atmosphere",
+  "movimiento": "slow camera track right around the table",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "No le agradaba mi presencia junto a Karin, o tal vez simplemente",
+  "personajes": [
+   "valeria@joven",
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_general",
+  "visual": "three of them at café table, alei@joven looking distant, valeria@joven whispering in karin@joven's ear",
+  "movimiento": "slow pull-back revealing the group dynamics",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "disfrutaba el poder de moldear las opiniones ajenas a su antojo.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven sinister confident smile, shadow falling across her face, elegant burgundy blazer",
+  "movimiento": "slow push-in on her confident expression",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "El veneno no cayó de golpe, sino en dosis minúsculas y calculadas.",
+  "personajes": [
+   "valeria@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "valeria@joven walking alongside karin@joven, speaking quietly, karin@joven looking increasingly troubled",
+  "movimiento": "slow camera tracking shot moving alongside them",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Valeria comenzó a sembrar conjeturas. Decía haberme visto",
+  "personajes": [
+   "valeria@joven",
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "over valeria@joven shoulder, karin@joven listening with concerned eyebrow furrow, holding textbooks tight",
+  "movimiento": "slow push-in on Karin's doubtful reaction",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "en zonas de la ciudad que yo jamás frecuentaba,",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven gesturing with hand, persuasive expression, red lips moving, cool daylight",
+  "movimiento": "slow camera tilt up from her hand gesture to eyes",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "acompañado de compañeras de facultad con las que apenas",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven close up face, eyes widening with rising distress and anxiety, soft wind blowing hair",
+  "movimiento": "slow zoom in on Karin's eyes",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "cruzaba un saludo cordial en los seminarios.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven walking alone with backpack, looking innocent and calm, holding books, university hallway background",
+  "movimiento": "slow pan following Alei walking",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Inventó mensajes, citas ficticias, una doble vida",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "detalle",
+  "visual": "valeria@joven hand holding smartphone, screen displaying fake chat logs, red polished fingernails",
+  "movimiento": "slow push-in on phone screen details",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "inexistente construida a base de medias verdades.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "primer_plano",
+  "visual": "karin@joven staring down at phone screen, painful look of shock, tears welling in big brown eyes",
+  "movimiento": "slow push-in on Karin's shocked expression",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Lo más doloroso no fue la bajeza de la mentira,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking out small apartment window, gloomy grey sky outside, reflective sad eyes",
+  "movimiento": "slow camera push-in on Alei's face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "sino la facilidad pasmosa con la que aquellas palabras",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven sitting alone on stone bench, head in hands, looking deeply hurt and conflicted",
+  "movimiento": "slow arc shot around Karin on bench",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "echaron raíces en la mente de Karin.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven looking up with cold suspicious expression, warmth gone from brown eyes",
+  "movimiento": "slow push-in on Karin's cold gaze",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "En lugar de venir a mí, en lugar de apoyarse",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting at computer desk studying, peaceful atmosphere unaware of incoming shock",
+  "movimiento": "slow pan across the desk with books and laptop",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "en la memoria compartida desde nuestra infancia en Gul,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven looking at red hair ribbon in her desk drawer, bitter sad expression",
+  "movimiento": "slow focus shift from ribbon to Karin's face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Karin eligió el camino del recelo inmediato.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven gripping smartphone tightly, angry defensive body language, overcast background",
+  "movimiento": "slow zoom in on her tight grip on phone",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "La tormenta estalló un martes por la tarde. Recibí una llamada suya",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven desk lamp glowing, phone vibrating on desk next to computer screen displaying code",
+  "movimiento": "slow push-in towards vibrating smartphone",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "mientras terminaba de revisar unos códigos en mi pequeño escritorio.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven picks up ringing phone with small hopeful smile, dark room illuminated by computer screen",
+  "movimiento": "slow tilt up from phone to Alei's face",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Al descolgar, no encontré el saludo tibio de los últimos días,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven pressing phone to ear, smile fading instantly, confused expression, dim room light",
+  "movimiento": "slow push-in as his smile drops",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "sino una voz rota por la rabia, extraña y gélida.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven holding phone to ear, face pale with anger and tears, cold harsh expression",
+  "movimiento": "slow push-in on Karin's furious teary face",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "«Sé lo que estás haciendo», me dijo,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven close up on mouth speaking harsh words into phone, trembling chin",
+  "movimiento": "slow static tight frame focus on Karin",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "sin darme tiempo a pronunciar una sola sílaba.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven mouth slightly open in shock, eyes wide with horror, silent room",
+  "movimiento": "slow push-in on Alei's stunned face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "«Me das asco, Alei. Creí que eras distinto,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven crying bitterly while yelling into phone, emotional breakdown, stormy sky background",
+  "movimiento": "slow zoom in on her crying eyes",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "pero eres exactamente igual a los demás».",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven grimacing with deep emotional pain, tears streaming down cheeks",
+  "movimiento": "slow tilt down to phone in her hand",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Intenté balbucear una pregunta, entender de qué me acusaba,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven standing up frantically from desk chair, desperate hand gesture, pale face",
+  "movimiento": "quick camera pan following Alei standing up",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "pero sus reproches se amontonaban sin pausa.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "sobre_hombro",
+  "visual": "over alei@joven shoulder, hand clutching phone tightly, glowing computer screen blurred in front",
+  "movimiento": "slow shake effect mimicking hand trembling",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Hablaba de traiciones, de engaños a sus espaldas,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven pacing back and forth under grey sky, phone glued to ear, devastated look",
+  "movimiento": "slow tracking shot following her steps",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "repitiendo casi palabra por palabra las frases que Valeria le había dictado.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven shadow overlaying memory frame, smug confident smirk, dark atmosphere",
+  "movimiento": "slow dissolve transition effect",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "«Karin, déjame hablar. Dime de qué hablas, por favor»,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven pleading into phone, throat tight with agony, eyes glossy with unshed tears",
+  "movimiento": "slow push-in on Alei's desperate expression",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "le supliqué, sintiendo cómo se me helaba la garganta.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven hand touching throat, terrified expression, cold blue indoor lighting",
+  "movimiento": "slow push-in on eyes",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "«No quiero volver a verte en mi vida», sentenció.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven lowering phone, cold dead eyes, tears dried on cheeks, ultimate finality",
+  "movimiento": "slow camera movement pulling back",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "El clic del teléfono cortó la llamada con la sequedad de un disparo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven staring at disconnected phone screen, dark blank display reflection, total silence",
+  "movimiento": "slow static shot on Alei's stunned face",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Salí corriendo hacia la universidad bajo un cielo encapotado que amenazaba lluvia.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "alei@joven running down dark city street without coat, heavy clouds overcast above, street lamps glowing orange",
+  "movimiento": "fast tracking shot following Alei running",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "La busqué en su facultad,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven standing in empty university hallway, frantic look, looking around empty doors",
+  "movimiento": "quick pan left to right searching",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "en la biblioteca,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven searching between quiet library bookshelves, out of breath, frantic expression",
+  "movimiento": "slow camera dolly through aisle",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "en los pasillos de ladrillo rojo que solíamos recorrer juntos. No la encontré.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven standing alone in red brick courtyard, rain starting to drizzle, empty space",
+  "movimiento": "slow zoom out showing loneliness",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "En su lugar, junto a la entrada principal del campus, me topé de frente con Valeria.",
+  "personajes": [
+   "alei@joven",
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven confronting valeria@joven near brick entrance archway, rain droplets falling",
+  "movimiento": "slow camera dolly in between them",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Llevaba una chaqueta oscura y sostenía unos apuntes contra el pecho.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "valeria@joven standing tall, dark jacket, holding class notes tight, rain wet pavement",
+  "movimiento": "slow tilt up from notes to face",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Cuando me acerqué para exigirle explicaciones,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven angry demands, wet hair sticking to forehead, desperate brown eyes",
+  "movimiento": "slow push-in on Alei's heated face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "me dedicó una mirada desafiante, casi complacida,",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven arrogant cold eyes looking down on him, rain dripping from bob hairstyle",
+  "movimiento": "slow push-in on Valeria's eyes",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "y una media sonrisa que no intentó disimular.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "valeria@joven malicious half-smile, red lips glistening under rain",
+  "movimiento": "slow static zoom on her cruel grin",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "«No pierdas el tiempo, Alei», me soltó con un desdén pausado.",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "over alei@joven shoulder, valeria@joven speaking mockingly, rain blurring background",
+  "movimiento": "slow pan shot around Alei's head",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "«Karin no quiere hablar con mentirosos. Hazle un favor y déjala en paz».",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "valeria@joven turning her back dismissively and walking away into rain with an umbrella opening",
+  "movimiento": "slow track following Valeria walking away",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Fui hasta el portal de su edificio, pero no me abrió.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "alei@joven standing drenched outside apartment glass door, pressing intercom button repeatedly",
+  "movimiento": "slow push-in on wet glass window",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "Envié mensajes pidiendo cinco minutos, rogando que me mirara a los ojos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "detalle",
+  "visual": "alei@joven wet thumb frantically typing on phone screen under rain, water drops on display glass",
+  "movimiento": "slow tilt up to Alei's soaked trembling hands",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "para que pudiera ver la verdad. No hubo respuesta.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking up at closed dark window, rain pouring down on face, heartbroken expression",
+  "movimiento": "slow tilt down as he lowers head",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Karin apagó el teléfono, bloqueó cualquier vía de contacto",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "karin@joven hands switching phone off, black screen fading out, dim room",
+  "movimiento": "slow focus pull away from phone",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "y levantó un muro infranqueable en cuestión de horas.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "plano_general",
+  "visual": "alei@joven tiny figure standing alone on street corner under pouring rain, warm street lamps reflecting on wet pavement",
+  "movimiento": "slow camera zoom out into high angle shot",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Prefirió creer una fábula ponzoñosa antes que diez años de lealtad absoluta.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_calle_lluvia",
+  "plano": "primer_plano",
+  "visual": "alei@joven closed eyes in agony, water dripping from black hair, deep grief on face",
+  "movimiento": "slow push-in on Alei's face",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Regresé a mi habitación cuando ya caía la noche.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "alei@joven entering dark quiet apartment room, wet clothes, silhouette in doorway",
+  "movimiento": "slow pan as he closes door behind him",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "La lluvia empezó a golpear con fuerza los cristales de la ventana en penumbra.",
+  "personajes": [],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "rain drops streaming heavily down apartment window glass, blue night streetlights bokeh outside",
+  "movimiento": "slow focus shift from glass droplets to city lights outside",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "Me senté en el borde de la cama, mirando mis manos inmóviles,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting on edge of bed in dark room, head bowed, staring blankly down at hands",
+  "movimiento": "slow tilt down from face to hands",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "atrapado en una sensación asfixiante de impotencia.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven face half in shadow, hollow look, complete emotional exhaustion",
+  "movimiento": "slow static push-in on shadow on his face",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "No había gritos que sirvieran contra una mentira que el otro desea creer.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven leaning back against wall, eyes fixed on ceiling, dim blue lighting",
+  "movimiento": "slow tilt up from chest to face",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "En ese cuarto silencioso, con el rumor monótono del agua",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "wide shot of small room in shadow, blue moonlight through window, Alei sitting silently",
+  "movimiento": "slow pull-back shot across bedroom",
+  "importancia": 1,
+  "capitulo": 8
+ },
+ {
+  "texto": "estrellándose contra el vidrio, comprendí algo amargo:",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven profile view, solemn expression, single tear rolling down cheek in darkness",
+  "movimiento": "slow close up on tear trace",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "su amor por mí siempre había carecido de raíces.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "memory vision of karin@joven turning her back, fading away into shadow blur",
+  "movimiento": "slow dissolve effect fading out Karin",
+  "importancia": 3,
+  "capitulo": 8
+ },
+ {
+  "texto": "Cualquier viento ajeno, por sucio que fuera,",
+  "personajes": [
+   "valeria@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "memory vision of valeria@joven cold smirk dissolving in darkness",
+  "movimiento": "slow dissolve effect fading out Valeria",
+  "importancia": 2,
+  "capitulo": 8
+ },
+ {
+  "texto": "era suficiente para arrancarme de su vida.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking up with quiet firm acceptance, sorrow turning into quiet resolve, dark room background",
+  "movimiento": "slow push-in on Alei's resolute brown eyes",
+  "importancia": 3,
+  "capitulo": 8
+ }
+]
