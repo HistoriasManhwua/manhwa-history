@@ -14,5 +14,5 @@
 - Maquetación: interior 6 x 9 pulgadas, texto justificado, sangría en primera línea salvo el primer párrafo de cada capítulo,
   interlineado 1,2-1,3, serif 11 pt, capítulos en página impar, números de página. PDF para papel y EPUB para Kindle.
 - 27/12/2026 (Adrian): página 1 solo con el título; página 2 «© 2027 Adrian Sánchez Samaniego. Todos los derechos reservados.» y «Revisión y edición: AURZANE».
-- Páginas en blanco con la cinta de la portada, apagada en tono vino (libro_cinta.png). Contraportada hecha (contraportada_libro.png).
+- Páginas en blanco y portadilla con un trébol de cuatro hojas en negro muy apagado (libro_trebol.png); la cinta se descartó (27/12, a Adrian no le gustó). Firma de las frases: «AdrianS». Contraportada hecha (contraportada_libro.png).
 - libro.pdf = interior para KDP (sin portadas); libro_completo.pdf = portada + interior + contraportada para leer y compartir.

@@ -44,13 +44,13 @@ def main():
 \tolerance=2000\emergencystretch=3em\hbadness=10000
 \widowpenalty=10000\clubpenalty=10000\raggedbottom
 \usepackage{titlesec}\usepackage{graphicx}
-\makeatletter\def\cleardoublepage{\clearpage\if@twoside\ifodd\c@page\else\thispagestyle{empty}\vspace*{\fill}\begin{center}\includegraphics[width=0.62\textwidth]{cinta.png}\end{center}\vspace*{\fill}\newpage\fi\fi}\makeatother
+\makeatletter\def\cleardoublepage{\clearpage\if@twoside\ifodd\c@page\else\thispagestyle{empty}\vspace*{\fill}\begin{center}\includegraphics[width=0.34\textwidth]{trebol.png}\end{center}\vspace*{\fill}\newpage\fi\fi}\makeatother
 \titleformat{\chapter}[display]{\centering}{\normalsize\scshape Capítulo \thechapter}{0.8em}{\LARGE}
 \titlespacing*{\chapter}{0pt}{1.2in}{0.5in}
-\newcommand{\frase}[1]{\begin{flushright}\begin{minipage}{0.78\textwidth}\raggedleft\itshape #1\\[0.3em]\upshape\small Adrian Sánchez S.\end{minipage}\end{flushright}\vspace{0.4in}}
+\newcommand{\frase}[1]{\begin{flushright}\begin{minipage}{0.78\textwidth}\raggedleft\itshape #1\\[0.3em]\upshape\small AdrianS\end{minipage}\end{flushright}\vspace{0.4in}}
 \begin{document}
 \frontmatter\pagestyle{empty}
-\begin{titlepage}\centering\vspace*{2.6in}{\Huge """ + esc(titulo) + r"""\par}\end{titlepage}
+\begin{titlepage}\centering\vspace*{2.6in}{\Huge """ + esc(titulo) + r"""\par}\vfill\noindent\includegraphics[width=0.55in]{trebol.png}\hfill\reflectbox{\includegraphics[width=0.55in]{trebol.png}}\par\end{titlepage}
 \vspace*{\fill}{\small\noindent """ + esc(titulo) + r"""\\[0.4em]© 2027 """ + esc(autor_completo) + r""". Todos los derechos reservados.\\[0.6em]
 Ninguna parte de esta obra puede reproducirse sin permiso escrito del autor.\\[0.6em]
 Esta es una obra de ficción. Los nombres, personajes y lugares son producto de la imaginación del autor.\\[1.2em]
@@ -66,7 +66,7 @@ Revisión y edición: AURZANE\par}
     tex.append(r"\end{document}")
     open(f"{out}/libro.tex", "w", encoding="utf-8").write("\n".join(tex))
     import shutil
-    if os.path.exists(f"{hdir}/libro_cinta.png"): shutil.copy(f"{hdir}/libro_cinta.png", f"{out}/cinta.png")   # adorno de las páginas en blanco
+    if os.path.exists(f"{hdir}/libro_trebol.png"): shutil.copy(f"{hdir}/libro_trebol.png", f"{out}/trebol.png")   # trébol apagado: páginas en blanco y portadilla
     for _ in range(2):
         subprocess.run(["xelatex", "-interaction=nonstopmode", "-halt-on-error", "libro.tex"], cwd=out,
                        stdout=subprocess.DEVNULL, check=True)
@@ -75,7 +75,7 @@ Revisión y edición: AURZANE\par}
     for n, tit, paras in caps:
         md.append(f"# Capítulo {n}. {tit}\n")
         fr = frases.get(str(n)) or "[FRASE DE ADRIAN]"
-        md.append("::: frase\n" + "\\\n".join(f"*{x}*" for x in fr.split("\n")) + "\n\nAdrian Sánchez S.\n:::\n")
+        md.append("::: frase\n" + "\\\n".join(f"*{x}*" for x in fr.split("\n")) + "\n\nAdrianS\n:::\n")
         md += [p.replace("\n", " ") + "\n" for p in paras]
     open(f"{out}/libro_epub.md", "w", encoding="utf-8").write("\n".join(md))
     css = f"{out}/epub.css"
