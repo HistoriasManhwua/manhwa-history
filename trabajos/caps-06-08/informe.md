@@ -1,0 +1,25 @@
+# La persona que nunca pude olvidar
+
+Pedido: `caps-06-08` · Historia: `01-alei-y-karin` · Escenas: 212
+
+- Duración: 14.36 min (861.3 s)
+- Movimiento: 24 escenas animadas con IA, 329 con movimiento 2.5D (profundidad + paralaje + zoom)
+- Cortos verticales: 6
+- Voz: Gemini TTS, voz Charon (proceso 1934.6 s, alineación media 98%)
+- Gemini (guion): 13 llamadas, 0 errores de cupo, modelos {'gemini-3.5-flash': 3}
+- Imagen fichas: 4 imágenes, media 28 s por imagen (cuda, 28 pasos)
+- Imagen escenas: 212 imágenes, media 30 s por imagen (cuda, 28 pasos)
+- Kaggle: {"gpus": 2, "fichas_min": 3.3, "escenas_min": 54.7, "animacion_min": 243.1, "total_min": 301.5}
+
+Música (copiar en la descripción del vídeo):
+
+"Heartbreaking" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+
+Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52169415168
+
+Modelo de imagen: cagliostrolab/animagine-xl-3.1 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), Depth Anything V2 Small (Apache 2.0), Wan 2.2 TI2V-5B (Apache 2.0). Detalle de licencias en el README.
+- Animación Wan (GPU 0): 18 clips, media 775 s por clip (832x480, 30 pasos)
+- Animación Wan (GPU 1): 17 clips, media 793 s por clip (832x480, 30 pasos)

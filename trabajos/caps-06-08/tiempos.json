@@ -1,0 +1,3859 @@
+{
+ "audio": "medios/audio/narracion.wav",
+ "duracion": 853.339,
+ "escenas": {
+  "e0000": {
+   "t0": 0.0,
+   "t1": 4.652
+  },
+  "e0001": {
+   "t0": 4.652,
+   "t1": 9.695
+  },
+  "e0002": {
+   "t0": 9.695,
+   "t1": 15.141
+  },
+  "e0003": {
+   "t0": 15.141,
+   "t1": 19.822
+  },
+  "e0004": {
+   "t0": 19.822,
+   "t1": 23.29
+  },
+  "e0005": {
+   "t0": 23.29,
+   "t1": 28.588
+  },
+  "e0006": {
+   "t0": 28.588,
+   "t1": 32.61
+  },
+  "e0007": {
+   "t0": 32.61,
+   "t1": 36.227
+  },
+  "e0008": {
+   "t0": 36.227,
+   "t1": 39.312
+  },
+  "e0009": {
+   "t0": 39.312,
+   "t1": 43.461
+  },
+  "e0010": {
+   "t0": 43.461,
+   "t1": 47.141
+  },
+  "e0011": {
+   "t0": 47.141,
+   "t1": 52.29
+  },
+  "e0012": {
+   "t0": 52.29,
+   "t1": 55.503
+  },
+  "e0013": {
+   "t0": 55.503,
+   "t1": 57.886
+  },
+  "e0014": {
+   "t0": 57.886,
+   "t1": 61.418
+  },
+  "e0015": {
+   "t0": 61.418,
+   "t1": 64.844
+  },
+  "e0016": {
+   "t0": 64.844,
+   "t1": 70.524
+  },
+  "e0017": {
+   "t0": 70.524,
+   "t1": 74.163
+  },
+  "e0018": {
+   "t0": 74.163,
+   "t1": 78.971
+  },
+  "e0019": {
+   "t0": 78.971,
+   "t1": 83.078
+  },
+  "e0020": {
+   "t0": 83.078,
+   "t1": 87.461
+  },
+  "e0021": {
+   "t0": 87.461,
+   "t1": 91.248
+  },
+  "e0022": {
+   "t0": 91.248,
+   "t1": 94.227
+  },
+  "e0023": {
+   "t0": 94.227,
+   "t1": 96.737
+  },
+  "e0024": {
+   "t0": 96.737,
+   "t1": 103.29
+  },
+  "e0025": {
+   "t0": 103.29,
+   "t1": 106.163
+  },
+  "e0026": {
+   "t0": 106.163,
+   "t1": 110.971
+  },
+  "e0027": {
+   "t0": 110.971,
+   "t1": 114.482
+  },
+  "e0028": {
+   "t0": 114.482,
+   "t1": 119.078
+  },
+  "e0029": {
+   "t0": 119.078,
+   "t1": 122.886
+  },
+  "e0030": {
+   "t0": 122.886,
+   "t1": 128.376
+  },
+  "e0031": {
+   "t0": 128.376,
+   "t1": 133.312
+  },
+  "e0032": {
+   "t0": 133.312,
+   "t1": 136.141
+  },
+  "e0033": {
+   "t0": 136.141,
+   "t1": 143.418
+  },
+  "e0034": {
+   "t0": 143.418,
+   "t1": 147.546
+  },
+  "e0035": {
+   "t0": 147.546,
+   "t1": 155.035
+  },
+  "e0036": {
+   "t0": 155.035,
+   "t1": 157.567
+  },
+  "e0037": {
+   "t0": 157.567,
+   "t1": 160.29
+  },
+  "e0038": {
+   "t0": 160.29,
+   "t1": 163.994
+  },
+  "e0039": {
+   "t0": 163.994,
+   "t1": 170.228
+  },
+  "e0040": {
+   "t0": 170.228,
+   "t1": 176.335
+  },
+  "e0041": {
+   "t0": 176.335,
+   "t1": 181.058
+  },
+  "e0042": {
+   "t0": 181.058,
+   "t1": 186.611
+  },
+  "e0043": {
+   "t0": 186.611,
+   "t1": 187.811
+  },
+  "e0044": {
+   "t0": 187.811,
+   "t1": 192.016
+  },
+  "e0045": {
+   "t0": 192.016,
+   "t1": 194.462
+  },
+  "e0046": {
+   "t0": 194.462,
+   "t1": 198.356
+  },
+  "e0047": {
+   "t0": 198.356,
+   "t1": 204.058
+  },
+  "e0048": {
+   "t0": 204.058,
+   "t1": 209.058
+  },
+  "e0049": {
+   "t0": 209.058,
+   "t1": 212.909
+  },
+  "e0050": {
+   "t0": 212.909,
+   "t1": 219.484
+  },
+  "e0051": {
+   "t0": 219.484,
+   "t1": 222.122
+  },
+  "e0052": {
+   "t0": 222.122,
+   "t1": 226.505
+  },
+  "e0053": {
+   "t0": 226.505,
+   "t1": 228.952
+  },
+  "e0054": {
+   "t0": 228.952,
+   "t1": 231.782
+  },
+  "e0055": {
+   "t0": 231.782,
+   "t1": 236.292
+  },
+  "e0056": {
+   "t0": 236.292,
+   "t1": 241.803
+  },
+  "e0057": {
+   "t0": 241.803,
+   "t1": 247.313
+  },
+  "e0058": {
+   "t0": 247.313,
+   "t1": 250.292
+  },
+  "e0059": {
+   "t0": 250.292,
+   "t1": 253.654
+  },
+  "e0060": {
+   "t0": 253.654,
+   "t1": 256.143
+  },
+  "e0061": {
+   "t0": 256.143,
+   "t1": 258.76
+  },
+  "e0062": {
+   "t0": 258.76,
+   "t1": 262.696
+  },
+  "e0063": {
+   "t0": 262.696,
+   "t1": 265.441
+  },
+  "e0064": {
+   "t0": 265.441,
+   "t1": 269.59
+  },
+  "e0065": {
+   "t0": 269.59,
+   "t1": 273.696
+  },
+  "e0066": {
+   "t0": 273.696,
+   "t1": 278.868
+  },
+  "e0067": {
+   "t0": 278.868,
+   "t1": 281.954
+  },
+  "e0068": {
+   "t0": 281.954,
+   "t1": 286.145
+  },
+  "e0069": {
+   "t0": 286.145,
+   "t1": 290.358
+  },
+  "e0070": {
+   "t0": 290.358,
+   "t1": 294.188
+  },
+  "e0071": {
+   "t0": 294.188,
+   "t1": 298.422
+  },
+  "e0072": {
+   "t0": 298.422,
+   "t1": 302.592
+  },
+  "e0073": {
+   "t0": 302.592,
+   "t1": 306.89
+  },
+  "e0074": {
+   "t0": 306.89,
+   "t1": 310.634
+  },
+  "e0075": {
+   "t0": 310.634,
+   "t1": 314.188
+  },
+  "e0076": {
+   "t0": 314.188,
+   "t1": 317.06
+  },
+  "e0077": {
+   "t0": 317.06,
+   "t1": 320.188
+  },
+  "e0078": {
+   "t0": 320.188,
+   "t1": 324.102
+  },
+  "e0079": {
+   "t0": 324.102,
+   "t1": 327.443
+  },
+  "e0080": {
+   "t0": 327.443,
+   "t1": 330.549
+  },
+  "e0081": {
+   "t0": 330.549,
+   "t1": 334.294
+  },
+  "e0082": {
+   "t0": 334.294,
+   "t1": 338.932
+  },
+  "e0083": {
+   "t0": 338.932,
+   "t1": 341.634
+  },
+  "e0084": {
+   "t0": 341.634,
+   "t1": 345.315
+  },
+  "e0085": {
+   "t0": 345.315,
+   "t1": 349.762
+  },
+  "e0086": {
+   "t0": 349.762,
+   "t1": 354.315
+  },
+  "e0087": {
+   "t0": 354.315,
+   "t1": 358.911
+  },
+  "e0088": {
+   "t0": 358.911,
+   "t1": 364.868
+  },
+  "e0089": {
+   "t0": 364.868,
+   "t1": 369.081
+  },
+  "e0090": {
+   "t0": 369.081,
+   "t1": 372.209
+  },
+  "e0091": {
+   "t0": 372.209,
+   "t1": 377.549
+  },
+  "e0092": {
+   "t0": 377.549,
+   "t1": 384.485
+  },
+  "e0093": {
+   "t0": 384.485,
+   "t1": 388.847
+  },
+  "e0094": {
+   "t0": 388.847,
+   "t1": 393.166
+  },
+  "e0095": {
+   "t0": 393.166,
+   "t1": 396.911
+  },
+  "e0096": {
+   "t0": 396.911,
+   "t1": 402.166
+  },
+  "e0097": {
+   "t0": 402.166,
+   "t1": 404.89
+  },
+  "e0098": {
+   "t0": 404.89,
+   "t1": 407.954
+  },
+  "e0099": {
+   "t0": 407.954,
+   "t1": 411.507
+  },
+  "e0100": {
+   "t0": 411.507,
+   "t1": 414.996
+  },
+  "e0101": {
+   "t0": 414.996,
+   "t1": 417.954
+  },
+  "e0102": {
+   "t0": 417.954,
+   "t1": 422.422
+  },
+  "e0103": {
+   "t0": 422.422,
+   "t1": 425.571
+  },
+  "e0104": {
+   "t0": 425.571,
+   "t1": 427.337
+  },
+  "e0105": {
+   "t0": 427.337,
+   "t1": 432.592
+  },
+  "e0106": {
+   "t0": 432.592,
+   "t1": 435.902
+  },
+  "e0107": {
+   "t0": 435.902,
+   "t1": 439.753
+  },
+  "e0108": {
+   "t0": 439.753,
+   "t1": 443.774
+  },
+  "e0109": {
+   "t0": 443.774,
+   "t1": 447.838
+  },
+  "e0110": {
+   "t0": 447.838,
+   "t1": 452.711
+  },
+  "e0111": {
+   "t0": 452.711,
+   "t1": 456.306
+  },
+  "e0112": {
+   "t0": 456.306,
+   "t1": 460.774
+  },
+  "e0113": {
+   "t0": 460.774,
+   "t1": 463.966
+  },
+  "e0114": {
+   "t0": 463.966,
+   "t1": 467.923
+  },
+  "e0115": {
+   "t0": 467.923,
+   "t1": 471.689
+  },
+  "e0116": {
+   "t0": 471.689,
+   "t1": 474.753
+  },
+  "e0117": {
+   "t0": 474.753,
+   "t1": 478.796
+  },
+  "e0118": {
+   "t0": 478.796,
+   "t1": 482.455
+  },
+  "e0119": {
+   "t0": 482.455,
+   "t1": 487.966
+  },
+  "e0120": {
+   "t0": 487.966,
+   "t1": 490.923
+  },
+  "e0121": {
+   "t0": 490.923,
+   "t1": 494.37
+  },
+  "e0122": {
+   "t0": 494.37,
+   "t1": 496.796
+  },
+  "e0123": {
+   "t0": 496.796,
+   "t1": 502.498
+  },
+  "e0124": {
+   "t0": 502.498,
+   "t1": 506.349
+  },
+  "e0125": {
+   "t0": 506.349,
+   "t1": 512.796
+  },
+  "e0126": {
+   "t0": 512.796,
+   "t1": 519.498
+  },
+  "e0127": {
+   "t0": 519.498,
+   "t1": 522.711
+  },
+  "e0128": {
+   "t0": 522.711,
+   "t1": 526.923
+  },
+  "e0129": {
+   "t0": 526.923,
+   "t1": 530.285
+  },
+  "e0130": {
+   "t0": 530.285,
+   "t1": 533.455
+  },
+  "e0131": {
+   "t0": 533.455,
+   "t1": 538.072
+  },
+  "e0132": {
+   "t0": 538.072,
+   "t1": 542.413
+  },
+  "e0133": {
+   "t0": 542.413,
+   "t1": 545.753
+  },
+  "e0134": {
+   "t0": 545.753,
+   "t1": 549.306
+  },
+  "e0135": {
+   "t0": 549.306,
+   "t1": 553.115
+  },
+  "e0136": {
+   "t0": 553.115,
+   "t1": 558.413
+  },
+  "e0137": {
+   "t0": 558.413,
+   "t1": 563.319
+  },
+  "e0138": {
+   "t0": 563.319,
+   "t1": 569.106
+  },
+  "e0139": {
+   "t0": 569.106,
+   "t1": 573.553
+  },
+  "e0140": {
+   "t0": 573.553,
+   "t1": 575.808
+  },
+  "e0141": {
+   "t0": 575.808,
+   "t1": 579.021
+  },
+  "e0142": {
+   "t0": 579.021,
+   "t1": 583.276
+  },
+  "e0143": {
+   "t0": 583.276,
+   "t1": 586.915
+  },
+  "e0144": {
+   "t0": 586.915,
+   "t1": 590.127
+  },
+  "e0145": {
+   "t0": 590.127,
+   "t1": 594.723
+  },
+  "e0146": {
+   "t0": 594.723,
+   "t1": 596.957
+  },
+  "e0147": {
+   "t0": 596.957,
+   "t1": 601.276
+  },
+  "e0148": {
+   "t0": 601.276,
+   "t1": 605.255
+  },
+  "e0149": {
+   "t0": 605.255,
+   "t1": 610.106
+  },
+  "e0150": {
+   "t0": 610.106,
+   "t1": 615.021
+  },
+  "e0151": {
+   "t0": 615.021,
+   "t1": 617.957
+  },
+  "e0152": {
+   "t0": 617.957,
+   "t1": 622.446
+  },
+  "e0153": {
+   "t0": 622.446,
+   "t1": 628.085
+  },
+  "e0154": {
+   "t0": 628.085,
+   "t1": 631.766
+  },
+  "e0155": {
+   "t0": 631.766,
+   "t1": 636.361
+  },
+  "e0156": {
+   "t0": 636.361,
+   "t1": 640.404
+  },
+  "e0157": {
+   "t0": 640.404,
+   "t1": 645.042
+  },
+  "e0158": {
+   "t0": 645.042,
+   "t1": 648.021
+  },
+  "e0159": {
+   "t0": 648.021,
+   "t1": 650.298
+  },
+  "e0160": {
+   "t0": 650.298,
+   "t1": 653.255
+  },
+  "e0161": {
+   "t0": 653.255,
+   "t1": 656.617
+  },
+  "e0162": {
+   "t0": 656.617,
+   "t1": 661.212
+  },
+  "e0163": {
+   "t0": 661.212,
+   "t1": 663.936
+  },
+  "e0164": {
+   "t0": 663.936,
+   "t1": 667.0
+  },
+  "e0165": {
+   "t0": 667.0,
+   "t1": 669.872
+  },
+  "e0166": {
+   "t0": 669.872,
+   "t1": 672.361
+  },
+  "e0167": {
+   "t0": 672.361,
+   "t1": 675.702
+  },
+  "e0168": {
+   "t0": 675.702,
+   "t1": 678.638
+  },
+  "e0169": {
+   "t0": 678.638,
+   "t1": 682.787
+  },
+  "e0170": {
+   "t0": 682.787,
+   "t1": 686.34
+  },
+  "e0171": {
+   "t0": 686.34,
+   "t1": 690.936
+  },
+  "e0172": {
+   "t0": 690.936,
+   "t1": 696.468
+  },
+  "e0173": {
+   "t0": 696.468,
+   "t1": 699.744
+  },
+  "e0174": {
+   "t0": 699.744,
+   "t1": 703.106
+  },
+  "e0175": {
+   "t0": 703.106,
+   "t1": 708.085
+  },
+  "e0176": {
+   "t0": 708.085,
+   "t1": 712.361
+  },
+  "e0177": {
+   "t0": 712.361,
+   "t1": 716.383
+  },
+  "e0178": {
+   "t0": 716.383,
+   "t1": 719.595
+  },
+  "e0179": {
+   "t0": 719.595,
+   "t1": 723.906
+  },
+  "e0180": {
+   "t0": 723.906,
+   "t1": 728.735
+  },
+  "e0181": {
+   "t0": 728.735,
+   "t1": 731.523
+  },
+  "e0182": {
+   "t0": 731.523,
+   "t1": 737.097
+  },
+  "e0183": {
+   "t0": 737.097,
+   "t1": 742.693
+  },
+  "e0184": {
+   "t0": 742.693,
+   "t1": 747.672
+  },
+  "e0185": {
+   "t0": 747.672,
+   "t1": 751.948
+  },
+  "e0186": {
+   "t0": 751.948,
+   "t1": 753.395
+  },
+  "e0187": {
+   "t0": 753.395,
+   "t1": 754.735
+  },
+  "e0188": {
+   "t0": 754.735,
+   "t1": 759.799
+  },
+  "e0189": {
+   "t0": 759.799,
+   "t1": 764.395
+  },
+  "e0190": {
+   "t0": 764.395,
+   "t1": 768.48
+  },
+  "e0191": {
+   "t0": 768.48,
+   "t1": 770.821
+  },
+  "e0192": {
+   "t0": 770.821,
+   "t1": 774.055
+  },
+  "e0193": {
+   "t0": 774.055,
+   "t1": 778.735
+  },
+  "e0194": {
+   "t0": 778.735,
+   "t1": 782.97
+  },
+  "e0195": {
+   "t0": 782.97,
+   "t1": 788.14
+  },
+  "e0196": {
+   "t0": 788.14,
+   "t1": 791.884
+  },
+  "e0197": {
+   "t0": 791.884,
+   "t1": 794.863
+  },
+  "e0198": {
+   "t0": 794.863,
+   "t1": 797.906
+  },
+  "e0199": {
+   "t0": 797.906,
+   "t1": 802.821
+  },
+  "e0200": {
+   "t0": 802.821,
+   "t1": 807.246
+  },
+  "e0201": {
+   "t0": 807.246,
+   "t1": 814.033
+  },
+  "e0202": {
+   "t0": 814.033,
+   "t1": 816.672
+  },
+  "e0203": {
+   "t0": 816.672,
+   "t1": 820.842
+  },
+  "e0204": {
+   "t0": 820.842,
+   "t1": 825.31
+  },
+  "e0205": {
+   "t0": 825.31,
+   "t1": 830.587
+  },
+  "e0206": {
+   "t0": 830.587,
+   "t1": 835.459
+  },
+  "e0207": {
+   "t0": 835.459,
+   "t1": 838.289
+  },
+  "e0208": {
+   "t0": 838.289,
+   "t1": 842.735
+  },
+  "e0209": {
+   "t0": 842.735,
+   "t1": 847.204
+  },
+  "e0210": {
+   "t0": 847.204,
+   "t1": 849.948
+  },
+  "e0211": {
+   "t0": 849.948,
+   "t1": 853.339
+  }
+ },
+ "subs": [
+  {
+   "t0": 0.0,
+   "t1": 2.021,
+   "texto": "Hugo era la última persona de la que",
+   "escena": "e0000"
+  },
+  {
+   "t0": 2.021,
+   "t1": 3.894,
+   "texto": "habría esperado una traición.",
+   "escena": "e0000"
+  },
+  {
+   "t0": 4.702,
+   "t1": 5.915,
+   "texto": "Compartíamos mesa en la",
+   "escena": "e0001"
+  },
+  {
+   "t0": 5.915,
+   "t1": 7.106,
+   "texto": "biblioteca del campus,",
+   "escena": "e0001"
+  },
+  {
+   "t0": 7.936,
+   "t1": 9.745,
+   "texto": "tazas de café frío al amanecer",
+   "escena": "e0001"
+  },
+  {
+   "t0": 9.745,
+   "t1": 11.702,
+   "texto": "y largas horas de silencio",
+   "escena": "e0002"
+  },
+  {
+   "t0": 11.702,
+   "t1": 13.106,
+   "texto": "mientras las computadoras",
+   "escena": "e0002"
+  },
+  {
+   "t0": 13.106,
+   "t1": 14.468,
+   "texto": "procesaban algoritmos.",
+   "escena": "e0002"
+  },
+  {
+   "t0": 15.191,
+   "t1": 17.426,
+   "texto": "Llevaba gafas finas de montura dorada",
+   "escena": "e0003"
+  },
+  {
+   "t0": 17.426,
+   "t1": 19.255,
+   "texto": "y poseía una voz fluida,",
+   "escena": "e0003"
+  },
+  {
+   "t0": 19.872,
+   "t1": 21.787,
+   "texto": "segura y persuasiva,",
+   "escena": "e0004"
+  },
+  {
+   "t0": 22.106,
+   "t1": 23.34,
+   "texto": "capaz de convencer a cualquiera",
+   "escena": "e0004"
+  },
+  {
+   "t0": 23.34,
+   "t1": 25.66,
+   "texto": "de que el camino más razonable era",
+   "escena": "e0005"
+  },
+  {
+   "t0": 25.66,
+   "t1": 27.447,
+   "texto": "siempre el que él proponía.",
+   "escena": "e0005"
+  },
+  {
+   "t0": 28.638,
+   "t1": 30.468,
+   "texto": "Él conocía mi historia con Karin.",
+   "escena": "e0006"
+  },
+  {
+   "t0": 30.468,
+   "t1": 31.553,
+   "texto": "No porque yo se la",
+   "escena": "e0006"
+  },
+  {
+   "t0": 31.553,
+   "t1": 32.574,
+   "texto": "hubiera pregonado,",
+   "escena": "e0006"
+  },
+  {
+   "t0": 32.66,
+   "t1": 34.255,
+   "texto": "sino porque Hugo era un",
+   "escena": "e0007"
+  },
+  {
+   "t0": 34.255,
+   "t1": 35.702,
+   "texto": "observador meticuloso",
+   "escena": "e0007"
+  },
+  {
+   "t0": 36.277,
+   "t1": 36.532,
+   "texto": "y,",
+   "escena": "e0008"
+  },
+  {
+   "t0": 36.532,
+   "t1": 37.979,
+   "texto": "en nuestras charlas tras las",
+   "escena": "e0008"
+  },
+  {
+   "t0": 37.979,
+   "t1": 38.723,
+   "texto": "clases de cálculo,",
+   "escena": "e0008"
+  },
+  {
+   "t0": 39.362,
+   "t1": 41.447,
+   "texto": "mi forma de nombrarla dejaba",
+   "escena": "e0009"
+  },
+  {
+   "t0": 41.447,
+   "t1": 42.553,
+   "texto": "poco margen a la duda.",
+   "escena": "e0009"
+  },
+  {
+   "t0": 43.511,
+   "t1": 44.043,
+   "texto": "Sin embargo,",
+   "escena": "e0010"
+  },
+  {
+   "t0": 44.319,
+   "t1": 45.787,
+   "texto": "el interés de Hugo hacia Karin no",
+   "escena": "e0010"
+  },
+  {
+   "t0": 45.787,
+   "t1": 47.064,
+   "texto": "nació del desconocimiento,",
+   "escena": "e0010"
+  },
+  {
+   "t0": 47.191,
+   "t1": 48.404,
+   "texto": "sino de la oportunidad.",
+   "escena": "e0011"
+  },
+  {
+   "t0": 49.745,
+   "t1": 51.17,
+   "texto": "Comenzó a aparecer de forma",
+   "escena": "e0011"
+  },
+  {
+   "t0": 51.17,
+   "t1": 52.34,
+   "texto": "aparentemente casual",
+   "escena": "e0011"
+  },
+  {
+   "t0": 52.34,
+   "t1": 54.021,
+   "texto": "al final de mis clases,",
+   "escena": "e0012"
+  },
+  {
+   "t0": 54.021,
+   "t1": 55.553,
+   "texto": "justo cuando Karin me esperaba",
+   "escena": "e0012"
+  },
+  {
+   "t0": 55.553,
+   "t1": 56.83,
+   "texto": "en la entrada del edificio",
+   "escena": "e0013"
+  },
+  {
+   "t0": 56.83,
+   "t1": 57.936,
+   "texto": "de ladrillo rojo.",
+   "escena": "e0013"
+  },
+  {
+   "t0": 57.936,
+   "t1": 60.0,
+   "texto": "Al principio era solo un",
+   "escena": "e0014"
+  },
+  {
+   "t0": 60.0,
+   "t1": 61.043,
+   "texto": "saludo educado,",
+   "escena": "e0014"
+  },
+  {
+   "t0": 61.468,
+   "t1": 63.17,
+   "texto": "un comentario ingenioso que",
+   "escena": "e0015"
+  },
+  {
+   "t0": 63.17,
+   "t1": 64.34,
+   "texto": "la hacía sonreír.",
+   "escena": "e0015"
+  },
+  {
+   "t0": 64.894,
+   "t1": 66.809,
+   "texto": "Pero Hugo supo leer con precisión",
+   "escena": "e0016"
+  },
+  {
+   "t0": 66.809,
+   "t1": 68.979,
+   "texto": "la vulnerabilidad que aún existía",
+   "escena": "e0016"
+  },
+  {
+   "t0": 68.979,
+   "t1": 69.723,
+   "texto": "entre nosotros:",
+   "escena": "e0016"
+  },
+  {
+   "t0": 70.574,
+   "t1": 72.957,
+   "texto": "la inseguridad que Karin arrastraba y mi",
+   "escena": "e0017"
+  },
+  {
+   "t0": 72.957,
+   "t1": 74.213,
+   "texto": "propia negativa a presionar",
+   "escena": "e0017"
+  },
+  {
+   "t0": 74.213,
+   "t1": 76.0,
+   "texto": "o exigir un afecto que no me fuera",
+   "escena": "e0018"
+  },
+  {
+   "t0": 76.0,
+   "t1": 77.894,
+   "texto": "entregado de manera espontánea.",
+   "escena": "e0018"
+  },
+  {
+   "t0": 79.021,
+   "t1": 81.426,
+   "texto": "Donde yo ofrecía paciencia y una",
+   "escena": "e0019"
+  },
+  {
+   "t0": 81.426,
+   "t1": 82.553,
+   "texto": "presencia silenciosa,",
+   "escena": "e0019"
+  },
+  {
+   "t0": 83.128,
+   "t1": 84.064,
+   "texto": "Hugo desplegó una",
+   "escena": "e0020"
+  },
+  {
+   "t0": 84.064,
+   "t1": 85.766,
+   "texto": "insistencia calculada.",
+   "escena": "e0020"
+  },
+  {
+   "t0": 86.191,
+   "t1": 87.511,
+   "texto": "Empezó a invitarla a tomar café",
+   "escena": "e0020"
+  },
+  {
+   "t0": 87.511,
+   "t1": 89.0,
+   "texto": "a solas entre clases,",
+   "escena": "e0021"
+  },
+  {
+   "t0": 89.404,
+   "t1": 90.149,
+   "texto": "a acompañarla a la",
+   "escena": "e0021"
+  },
+  {
+   "t0": 90.149,
+   "t1": 91.298,
+   "texto": "parada del autobús",
+   "escena": "e0021"
+  },
+  {
+   "t0": 91.298,
+   "t1": 92.426,
+   "texto": "y a escuchar sus dudas",
+   "escena": "e0022"
+  },
+  {
+   "t0": 92.426,
+   "t1": 93.277,
+   "texto": "sobre el futuro.",
+   "escena": "e0022"
+  },
+  {
+   "t0": 94.277,
+   "t1": 94.617,
+   "texto": "Karin,",
+   "escena": "e0023"
+  },
+  {
+   "t0": 94.745,
+   "t1": 96.191,
+   "texto": "siempre necesitada de una",
+   "escena": "e0023"
+  },
+  {
+   "t0": 96.191,
+   "t1": 96.787,
+   "texto": "mirada ajena",
+   "escena": "e0023"
+  },
+  {
+   "t0": 96.787,
+   "t1": 98.617,
+   "texto": "que reafirmara su valor de",
+   "escena": "e0024"
+  },
+  {
+   "t0": 98.617,
+   "t1": 99.447,
+   "texto": "forma constante,",
+   "escena": "e0024"
+  },
+  {
+   "t0": 100.0,
+   "t1": 101.064,
+   "texto": "fue cediendo terreno sin",
+   "escena": "e0024"
+  },
+  {
+   "t0": 101.064,
+   "t1": 102.106,
+   "texto": "ofrecer resistencia.",
+   "escena": "e0024"
+  },
+  {
+   "t0": 103.34,
+   "t1": 105.106,
+   "texto": "Recuerdo el crujido de las hojas secas",
+   "escena": "e0025"
+  },
+  {
+   "t0": 105.106,
+   "t1": 106.213,
+   "texto": "en los senderos del campus",
+   "escena": "e0025"
+  },
+  {
+   "t0": 106.213,
+   "t1": 108.128,
+   "texto": "y cómo la mirada de Karin hacia",
+   "escena": "e0026"
+  },
+  {
+   "t0": 108.128,
+   "t1": 109.149,
+   "texto": "mí volvió a cambiar.",
+   "escena": "e0026"
+  },
+  {
+   "t0": 111.021,
+   "t1": 112.426,
+   "texto": "Se volvió distante,",
+   "escena": "e0027"
+  },
+  {
+   "t0": 112.66,
+   "t1": 114.532,
+   "texto": "llena de pausas incómodas",
+   "escena": "e0027"
+  },
+  {
+   "t0": 114.532,
+   "t1": 115.957,
+   "texto": "y respuestas cortas cuando",
+   "escena": "e0028"
+  },
+  {
+   "t0": 115.957,
+   "t1": 117.447,
+   "texto": "caminábamos bajo el aire frío",
+   "escena": "e0028"
+  },
+  {
+   "t0": 117.447,
+   "t1": 118.021,
+   "texto": "de la tarde.",
+   "escena": "e0028"
+  },
+  {
+   "t0": 119.128,
+   "t1": 120.681,
+   "texto": "La confirmación de lo que ocurría a mis",
+   "escena": "e0029"
+  },
+  {
+   "t0": 120.681,
+   "t1": 121.936,
+   "texto": "espaldas no tardó en llegar.",
+   "escena": "e0029"
+  },
+  {
+   "t0": 122.936,
+   "t1": 123.511,
+   "texto": "Una tarde,",
+   "escena": "e0030"
+  },
+  {
+   "t0": 123.872,
+   "t1": 125.277,
+   "texto": "desde el ventanal de la biblioteca,",
+   "escena": "e0030"
+  },
+  {
+   "t0": 126.319,
+   "t1": 127.766,
+   "texto": "los vi cruzar el patio empedrado.",
+   "escena": "e0030"
+  },
+  {
+   "t0": 128.426,
+   "t1": 129.979,
+   "texto": "Hugo le ajustaba a Karin la",
+   "escena": "e0031"
+  },
+  {
+   "t0": 129.979,
+   "t1": 131.553,
+   "texto": "bufanda con un gesto pausado",
+   "escena": "e0031"
+  },
+  {
+   "t0": 133.362,
+   "t1": 135.0,
+   "texto": "y ella lo miraba con la",
+   "escena": "e0032"
+  },
+  {
+   "t0": 135.0,
+   "t1": 136.191,
+   "texto": "misma sonrisa cálida",
+   "escena": "e0032"
+  },
+  {
+   "t0": 136.191,
+   "t1": 137.66,
+   "texto": "que,",
+   "escena": "e0033"
+  },
+  {
+   "t0": 137.745,
+   "t1": 139.106,
+   "texto": "apenas unas semanas atrás,",
+   "escena": "e0033"
+  },
+  {
+   "t0": 139.532,
+   "t1": 141.426,
+   "texto": "parecía reservada solo para mí.",
+   "escena": "e0033"
+  },
+  {
+   "t0": 143.468,
+   "t1": 144.468,
+   "texto": "Pocos días después,",
+   "escena": "e0034"
+  },
+  {
+   "t0": 144.702,
+   "t1": 145.936,
+   "texto": "un compañero de clase me",
+   "escena": "e0034"
+  },
+  {
+   "t0": 145.936,
+   "t1": 147.362,
+   "texto": "confirmó en tono casual",
+   "escena": "e0034"
+  },
+  {
+   "t0": 147.596,
+   "t1": 149.085,
+   "texto": "lo que yo ya había descifrado:",
+   "escena": "e0035"
+  },
+  {
+   "t0": 149.872,
+   "t1": 151.574,
+   "texto": "Karin y Hugo habían iniciado",
+   "escena": "e0035"
+  },
+  {
+   "t0": 151.574,
+   "t1": 153.021,
+   "texto": "un noviazgo formal.",
+   "escena": "e0035"
+  },
+  {
+   "t0": 155.085,
+   "t1": 156.319,
+   "texto": "El encuentro inevitable",
+   "escena": "e0036"
+  },
+  {
+   "t0": 156.319,
+   "t1": 157.617,
+   "texto": "ocurrió a mitad de semana",
+   "escena": "e0036"
+  },
+  {
+   "t0": 157.617,
+   "t1": 158.809,
+   "texto": "en el pasillo principal",
+   "escena": "e0037"
+  },
+  {
+   "t0": 158.809,
+   "t1": 160.043,
+   "texto": "de la facultad.",
+   "escena": "e0037"
+  },
+  {
+   "t0": 160.34,
+   "t1": 162.277,
+   "texto": "Desde un aula abierta llegaba,",
+   "escena": "e0038"
+  },
+  {
+   "t0": 162.277,
+   "t1": 163.064,
+   "texto": "a lo lejos,",
+   "escena": "e0038"
+  },
+  {
+   "t0": 164.045,
+   "t1": 165.683,
+   "texto": "el chirrido de una tiza",
+   "escena": "e0039"
+  },
+  {
+   "t0": 165.683,
+   "t1": 167.64,
+   "texto": "sobre la pizarra.",
+   "escena": "e0039"
+  },
+  {
+   "t0": 167.981,
+   "t1": 169.236,
+   "texto": "Ninguno de los dos se detuvo.",
+   "escena": "e0039"
+  },
+  {
+   "t0": 170.279,
+   "t1": 171.491,
+   "texto": "Hugo me sostuvo la mirada unos",
+   "escena": "e0040"
+  },
+  {
+   "t0": 171.491,
+   "t1": 173.662,
+   "texto": "segundos con una serenidad fría,",
+   "escena": "e0040"
+  },
+  {
+   "t0": 173.981,
+   "t1": 175.151,
+   "texto": "casi desafiante,",
+   "escena": "e0040"
+  },
+  {
+   "t0": 176.385,
+   "t1": 178.087,
+   "texto": "llevando sus libros bajo el brazo.",
+   "escena": "e0041"
+  },
+  {
+   "t0": 178.087,
+   "t1": 179.96,
+   "texto": "Yo no dije nada.",
+   "escena": "e0041"
+  },
+  {
+   "t0": 181.109,
+   "t1": 182.194,
+   "texto": "No hubo reproches,",
+   "escena": "e0042"
+  },
+  {
+   "t0": 182.555,
+   "t1": 183.64,
+   "texto": "ni escenas amargas,",
+   "escena": "e0042"
+  },
+  {
+   "t0": 184.172,
+   "t1": 186.151,
+   "texto": "ni demandas de explicación.",
+   "escena": "e0042"
+  },
+  {
+   "t0": 186.662,
+   "t1": 187.811,
+   "texto": "Pasé a su lado como si fuera",
+   "escena": "e0043"
+  },
+  {
+   "t0": 187.811,
+   "t1": 189.257,
+   "texto": "un desconocido más bajo la luz",
+   "escena": "e0044"
+  },
+  {
+   "t0": 189.257,
+   "t1": 190.64,
+   "texto": "fluorescente del pabellón.",
+   "escena": "e0044"
+  },
+  {
+   "t0": 192.066,
+   "t1": 193.577,
+   "texto": "El dolor de esa certeza no fue",
+   "escena": "e0045"
+  },
+  {
+   "t0": 193.577,
+   "t1": 194.513,
+   "texto": "un golpe estridente,",
+   "escena": "e0045"
+  },
+  {
+   "t0": 194.513,
+   "t1": 196.343,
+   "texto": "sino una desilusión",
+   "escena": "e0046"
+  },
+  {
+   "t0": 196.343,
+   "t1": 197.598,
+   "texto": "profunda y seca.",
+   "escena": "e0046"
+  },
+  {
+   "t0": 198.406,
+   "t1": 200.045,
+   "texto": "No solo me dolía la facilidad con",
+   "escena": "e0047"
+  },
+  {
+   "t0": 200.045,
+   "t1": 201.534,
+   "texto": "la que Karin borraba lo que",
+   "escena": "e0047"
+  },
+  {
+   "t0": 201.534,
+   "t1": 203.002,
+   "texto": "habíamos reconstruido,",
+   "escena": "e0047"
+  },
+  {
+   "t0": 204.109,
+   "t1": 205.811,
+   "texto": "sino la lealtad rota de",
+   "escena": "e0048"
+  },
+  {
+   "t0": 205.811,
+   "t1": 206.938,
+   "texto": "alguien a quien consideraba",
+   "escena": "e0048"
+  },
+  {
+   "t0": 206.938,
+   "t1": 208.64,
+   "texto": "un amigo cercano.",
+   "escena": "e0048"
+  },
+  {
+   "t0": 209.109,
+   "t1": 210.47,
+   "texto": "Comprendí en ese instante que",
+   "escena": "e0049"
+  },
+  {
+   "t0": 210.47,
+   "t1": 212.066,
+   "texto": "no podía continuar siendo el",
+   "escena": "e0049"
+  },
+  {
+   "t0": 212.066,
+   "t1": 212.96,
+   "texto": "puerto de refugio",
+   "escena": "e0049"
+  },
+  {
+   "t0": 212.96,
+   "t1": 215.172,
+   "texto": "al que ella regresara cada vez",
+   "escena": "e0050"
+  },
+  {
+   "t0": 215.172,
+   "t1": 216.64,
+   "texto": "que sus propias decisiones la",
+   "escena": "e0050"
+  },
+  {
+   "t0": 216.64,
+   "t1": 218.215,
+   "texto": "desorientaban.",
+   "escena": "e0050"
+  },
+  {
+   "t0": 219.534,
+   "t1": 221.087,
+   "texto": "Esa misma noche cerré la puerta de",
+   "escena": "e0051"
+  },
+  {
+   "t0": 221.087,
+   "t1": 222.172,
+   "texto": "mi pequeño apartamento",
+   "escena": "e0051"
+  },
+  {
+   "t0": 222.172,
+   "t1": 223.917,
+   "texto": "y me aislé del exterior.",
+   "escena": "e0052"
+  },
+  {
+   "t0": 224.789,
+   "t1": 226.555,
+   "texto": "Encendí la lámpara de escritorio",
+   "escena": "e0052"
+  },
+  {
+   "t0": 226.555,
+   "t1": 228.066,
+   "texto": "y dejé que aquella luz sobre mis",
+   "escena": "e0053"
+  },
+  {
+   "t0": 228.066,
+   "t1": 229.002,
+   "texto": "cuadernos de apuntes",
+   "escena": "e0053"
+  },
+  {
+   "t0": 229.002,
+   "t1": 230.215,
+   "texto": "fuera mi única compañía",
+   "escena": "e0054"
+  },
+  {
+   "t0": 230.215,
+   "t1": 231.087,
+   "texto": "a medianoche.",
+   "escena": "e0054"
+  },
+  {
+   "t0": 231.832,
+   "t1": 233.917,
+   "texto": "El ambiente olía a papel viejo y",
+   "escena": "e0055"
+  },
+  {
+   "t0": 233.917,
+   "t1": 235.172,
+   "texto": "al humo del té caliente.",
+   "escena": "e0055"
+  },
+  {
+   "t0": 236.343,
+   "t1": 237.002,
+   "texto": "Decidí que,",
+   "escena": "e0056"
+  },
+  {
+   "t0": 237.385,
+   "t1": 239.151,
+   "texto": "si las personas y sus afectos",
+   "escena": "e0056"
+  },
+  {
+   "t0": 239.151,
+   "t1": 241.066,
+   "texto": "resultaban ser frágiles e inestables,",
+   "escena": "e0056"
+  },
+  {
+   "t0": 241.853,
+   "t1": 242.555,
+   "texto": "la lógica,",
+   "escena": "e0057"
+  },
+  {
+   "t0": 243.045,
+   "t1": 245.449,
+   "texto": "el código y la matemática aplicada",
+   "escena": "e0057"
+  },
+  {
+   "t0": 245.449,
+   "t1": 247.364,
+   "texto": "poseían una firmeza inmutable",
+   "escena": "e0057"
+  },
+  {
+   "t0": 247.364,
+   "t1": 248.662,
+   "texto": "que nadie podía quitarme.",
+   "escena": "e0058"
+  },
+  {
+   "t0": 250.343,
+   "t1": 251.683,
+   "texto": "Me volqué por completo en mis",
+   "escena": "e0059"
+  },
+  {
+   "t0": 251.683,
+   "t1": 253.385,
+   "texto": "estudios universitarios,",
+   "escena": "e0059"
+  },
+  {
+   "t0": 253.704,
+   "t1": 254.619,
+   "texto": "reduciendo mi vida al",
+   "escena": "e0060"
+  },
+  {
+   "t0": 254.619,
+   "t1": 255.896,
+   "texto": "ritmo de las aulas",
+   "escena": "e0060"
+  },
+  {
+   "t0": 256.194,
+   "t1": 257.406,
+   "texto": "y las madrugadas frente a",
+   "escena": "e0061"
+  },
+  {
+   "t0": 257.406,
+   "t1": 257.832,
+   "texto": "la pantalla.",
+   "escena": "e0061"
+  },
+  {
+   "t0": 258.811,
+   "t1": 260.279,
+   "texto": "El tacto frío del teclado se",
+   "escena": "e0062"
+  },
+  {
+   "t0": 260.279,
+   "t1": 261.768,
+   "texto": "convirtió en mi método de escape.",
+   "escena": "e0062"
+  },
+  {
+   "t0": 262.747,
+   "t1": 264.109,
+   "texto": "Me alejé definitivamente de",
+   "escena": "e0063"
+  },
+  {
+   "t0": 264.109,
+   "t1": 265.023,
+   "texto": "Karin y de Hugo,",
+   "escena": "e0063"
+  },
+  {
+   "t0": 265.491,
+   "t1": 266.896,
+   "texto": "cortando cualquier lazo sin",
+   "escena": "e0064"
+  },
+  {
+   "t0": 266.896,
+   "t1": 268.023,
+   "texto": "buscar explicaciones.",
+   "escena": "e0064"
+  },
+  {
+   "t0": 269.64,
+   "t1": 271.747,
+   "texto": "Elegí la disciplina severa no solo",
+   "escena": "e0065"
+  },
+  {
+   "t0": 271.747,
+   "t1": 273.002,
+   "texto": "como un camino profesional,",
+   "escena": "e0065"
+  },
+  {
+   "t0": 273.747,
+   "t1": 275.066,
+   "texto": "sino como la única forma",
+   "escena": "e0066"
+  },
+  {
+   "t0": 275.066,
+   "t1": 276.343,
+   "texto": "digna de reconstruir mi",
+   "escena": "e0066"
+  },
+  {
+   "t0": 276.343,
+   "t1": 277.236,
+   "texto": "propia tranquilidad.",
+   "escena": "e0066"
+  },
+  {
+   "t0": 278.918,
+   "t1": 280.471,
+   "texto": "El dolor de la traición de Hugo",
+   "escena": "e0067"
+  },
+  {
+   "t0": 280.471,
+   "t1": 282.003,
+   "texto": "no se tradujo en gritos",
+   "escena": "e0067"
+  },
+  {
+   "t0": 282.003,
+   "t1": 283.748,
+   "texto": "ni en reproches públicos.",
+   "escena": "e0068"
+  },
+  {
+   "t0": 284.322,
+   "t1": 286.195,
+   "texto": "Se convirtió en un silencio espeso",
+   "escena": "e0068"
+  },
+  {
+   "t0": 286.195,
+   "t1": 288.088,
+   "texto": "que ocupó cada rincón de mi",
+   "escena": "e0069"
+  },
+  {
+   "t0": 288.088,
+   "t1": 289.152,
+   "texto": "pequeño apartamento.",
+   "escena": "e0069"
+  },
+  {
+   "t0": 290.407,
+   "t1": 292.056,
+   "texto": "Para no pensar en el vacío que dejaban",
+   "escena": "e0070"
+  },
+  {
+   "t0": 292.216,
+   "t1": 294.088,
+   "texto": "su ausencia y la de Karin,",
+   "escena": "e0070"
+  },
+  {
+   "t0": 294.237,
+   "t1": 296.322,
+   "texto": "me entregué por completo a la única",
+   "escena": "e0071"
+  },
+  {
+   "t0": 296.322,
+   "t1": 297.727,
+   "texto": "constante que podía controlar:",
+   "escena": "e0071"
+  },
+  {
+   "t0": 298.471,
+   "t1": 299.982,
+   "texto": "los números y la lógica.",
+   "escena": "e0072"
+  },
+  {
+   "t0": 301.088,
+   "t1": 302.641,
+   "texto": "Las computadoras desmontadas",
+   "escena": "e0072"
+  },
+  {
+   "t0": 302.641,
+   "t1": 304.769,
+   "texto": "y las montañas de libros de cálculo se",
+   "escena": "e0073"
+  },
+  {
+   "t0": 304.769,
+   "t1": 306.024,
+   "texto": "convirtieron en mi trinchera.",
+   "escena": "e0073"
+  },
+  {
+   "t0": 306.939,
+   "t1": 308.833,
+   "texto": "El tacto frío del teclado durante",
+   "escena": "e0074"
+  },
+  {
+   "t0": 308.833,
+   "t1": 310.386,
+   "texto": "madrugadas interminables",
+   "escena": "e0074"
+  },
+  {
+   "t0": 310.684,
+   "t1": 312.046,
+   "texto": "me daba una certeza que las",
+   "escena": "e0075"
+  },
+  {
+   "t0": 312.046,
+   "t1": 313.301,
+   "texto": "personas me habían negado.",
+   "escena": "e0075"
+  },
+  {
+   "t0": 314.237,
+   "t1": 316.131,
+   "texto": "Cada línea de código que escribía,",
+   "escena": "e0076"
+  },
+  {
+   "t0": 316.301,
+   "t1": 317.11,
+   "texto": "cada algoritmo",
+   "escena": "e0076"
+  },
+  {
+   "t0": 317.11,
+   "t1": 318.45,
+   "texto": "de inteligencia artificial que",
+   "escena": "e0077"
+  },
+  {
+   "t0": 318.45,
+   "t1": 319.62,
+   "texto": "intentaba perfeccionar,",
+   "escena": "e0077"
+  },
+  {
+   "t0": 320.237,
+   "t1": 321.876,
+   "texto": "era una forma de anestesiar",
+   "escena": "e0078"
+  },
+  {
+   "t0": 321.876,
+   "t1": 323.663,
+   "texto": "la incertidumbre.",
+   "escena": "e0078"
+  },
+  {
+   "t0": 324.152,
+   "t1": 325.705,
+   "texto": "Pasé meses sumergido en esa",
+   "escena": "e0079"
+  },
+  {
+   "t0": 325.705,
+   "t1": 326.493,
+   "texto": "disciplina rígida.",
+   "escena": "e0079"
+  },
+  {
+   "t0": 327.493,
+   "t1": 328.641,
+   "texto": "Mientras el resto de los",
+   "escena": "e0080"
+  },
+  {
+   "t0": 328.641,
+   "t1": 329.79,
+   "texto": "estudiantes ocupaban los",
+   "escena": "e0080"
+  },
+  {
+   "t0": 329.79,
+   "t1": 330.599,
+   "texto": "pasillos del campus",
+   "escena": "e0080"
+  },
+  {
+   "t0": 330.599,
+   "t1": 332.556,
+   "texto": "entre risas y planes de",
+   "escena": "e0081"
+  },
+  {
+   "t0": 332.556,
+   "t1": 333.131,
+   "texto": "fin de semana,",
+   "escena": "e0081"
+  },
+  {
+   "t0": 333.79,
+   "t1": 334.344,
+   "texto": "yo me quedaba",
+   "escena": "e0081"
+  },
+  {
+   "t0": 334.344,
+   "t1": 335.727,
+   "texto": "en las aulas nocturnas hasta",
+   "escena": "e0082"
+  },
+  {
+   "t0": 335.727,
+   "t1": 336.982,
+   "texto": "que el conserje venía a",
+   "escena": "e0082"
+  },
+  {
+   "t0": 336.982,
+   "t1": 337.918,
+   "texto": "apagar las luces.",
+   "escena": "e0082"
+  },
+  {
+   "t0": 338.982,
+   "t1": 340.429,
+   "texto": "El chirrido metálico de la",
+   "escena": "e0083"
+  },
+  {
+   "t0": 340.429,
+   "t1": 341.684,
+   "texto": "tiza sobre la pizarra",
+   "escena": "e0083"
+  },
+  {
+   "t0": 341.684,
+   "t1": 343.939,
+   "texto": "y la luz fluorescente zumbando sobre",
+   "escena": "e0084"
+  },
+  {
+   "t0": 343.939,
+   "t1": 345.365,
+   "texto": "mis cuadernos de apuntes",
+   "escena": "e0084"
+  },
+  {
+   "t0": 345.365,
+   "t1": 347.195,
+   "texto": "eran mis únicos acompañantes.",
+   "escena": "e0085"
+  },
+  {
+   "t0": 347.982,
+   "t1": 349.812,
+   "texto": "Aprendí a canalizar la desilusión",
+   "escena": "e0085"
+  },
+  {
+   "t0": 349.812,
+   "t1": 350.918,
+   "texto": "en un rendimiento",
+   "escena": "e0086"
+  },
+  {
+   "t0": 350.918,
+   "t1": 352.365,
+   "texto": "académico impecable.",
+   "escena": "e0086"
+  },
+  {
+   "t0": 353.28,
+   "t1": 354.365,
+   "texto": "No lo hacía por orgullo",
+   "escena": "e0086"
+  },
+  {
+   "t0": 354.365,
+   "t1": 355.301,
+   "texto": "ni por despecho;",
+   "escena": "e0087"
+  },
+  {
+   "t0": 356.088,
+   "t1": 357.79,
+   "texto": "era simplemente la necesidad",
+   "escena": "e0087"
+  },
+  {
+   "t0": 357.79,
+   "t1": 358.961,
+   "texto": "biológica de mantener",
+   "escena": "e0087"
+  },
+  {
+   "t0": 358.961,
+   "t1": 360.556,
+   "texto": "la mente ocupada para que el",
+   "escena": "e0088"
+  },
+  {
+   "t0": 360.556,
+   "t1": 361.854,
+   "texto": "pecho no tuviera espacio por",
+   "escena": "e0088"
+  },
+  {
+   "t0": 361.854,
+   "t1": 362.535,
+   "texto": "donde sangrar.",
+   "escena": "e0088"
+  },
+  {
+   "t0": 364.918,
+   "t1": 365.535,
+   "texto": "El tiempo,",
+   "escena": "e0089"
+  },
+  {
+   "t0": 365.578,
+   "t1": 366.812,
+   "texto": "implacable y sereno,",
+   "escena": "e0089"
+  },
+  {
+   "t0": 367.173,
+   "t1": 368.769,
+   "texto": "continuó su marcha.",
+   "escena": "e0089"
+  },
+  {
+   "t0": 369.131,
+   "t1": 370.62,
+   "texto": "Llegó el día de la graduación.",
+   "escena": "e0090"
+  },
+  {
+   "t0": 371.173,
+   "t1": 372.259,
+   "texto": "La ceremonia tuvo lugar",
+   "escena": "e0090"
+  },
+  {
+   "t0": 372.259,
+   "t1": 373.727,
+   "texto": "en el paraninfo principal de",
+   "escena": "e0091"
+  },
+  {
+   "t0": 373.727,
+   "t1": 374.493,
+   "texto": "la universidad,",
+   "escena": "e0091"
+  },
+  {
+   "t0": 374.876,
+   "t1": 376.578,
+   "texto": "bajo un cielo plomizo de otoño.",
+   "escena": "e0091"
+  },
+  {
+   "t0": 377.599,
+   "t1": 379.173,
+   "texto": "Recibí el título con máximos",
+   "escena": "e0092"
+  },
+  {
+   "t0": 379.173,
+   "t1": 381.046,
+   "texto": "honores ante el aplauso educado de",
+   "escena": "e0092"
+  },
+  {
+   "t0": 381.046,
+   "t1": 382.365,
+   "texto": "profesores y compañeros.",
+   "escena": "e0092"
+  },
+  {
+   "t0": 384.535,
+   "t1": 385.939,
+   "texto": "Cuando sostuve en mis manos el",
+   "escena": "e0093"
+  },
+  {
+   "t0": 385.939,
+   "t1": 387.322,
+   "texto": "pergamino suave de mi diploma",
+   "escena": "e0093"
+  },
+  {
+   "t0": 387.322,
+   "t1": 388.641,
+   "texto": "universitario,",
+   "escena": "e0093"
+  },
+  {
+   "t0": 388.897,
+   "t1": 390.407,
+   "texto": "sentí una extraña mezcla de",
+   "escena": "e0094"
+  },
+  {
+   "t0": 390.407,
+   "t1": 391.769,
+   "texto": "orgullo y tranquilidad.",
+   "escena": "e0094"
+  },
+  {
+   "t0": 393.216,
+   "t1": 395.046,
+   "texto": "Mi primo Mateo no estuvo allí,",
+   "escena": "e0095"
+  },
+  {
+   "t0": 395.365,
+   "t1": 396.195,
+   "texto": "ni tampoco Hugo,",
+   "escena": "e0095"
+  },
+  {
+   "t0": 396.961,
+   "t1": 398.897,
+   "texto": "cuya amistad se había disuelto",
+   "escena": "e0096"
+  },
+  {
+   "t0": 398.897,
+   "t1": 400.003,
+   "texto": "en la incomodidad de los",
+   "escena": "e0096"
+  },
+  {
+   "t0": 400.003,
+   "t1": 401.131,
+   "texto": "pasillos meses atrás.",
+   "escena": "e0096"
+  },
+  {
+   "t0": 402.216,
+   "t1": 403.556,
+   "texto": "Pero entre la multitud que",
+   "escena": "e0097"
+  },
+  {
+   "t0": 403.556,
+   "t1": 404.939,
+   "texto": "abandonaba el recinto,",
+   "escena": "e0097"
+  },
+  {
+   "t0": 404.939,
+   "t1": 406.45,
+   "texto": "vi una figura familiar que",
+   "escena": "e0098"
+  },
+  {
+   "t0": 406.45,
+   "t1": 407.535,
+   "texto": "aguardaba en silencio.",
+   "escena": "e0098"
+  },
+  {
+   "t0": 408.003,
+   "t1": 408.982,
+   "texto": "Karin estaba allí,",
+   "escena": "e0099"
+  },
+  {
+   "t0": 409.28,
+   "t1": 410.429,
+   "texto": "al margen del bullicio,",
+   "escena": "e0099"
+  },
+  {
+   "t0": 411.556,
+   "t1": 412.705,
+   "texto": "vistiendo un sencillo",
+   "escena": "e0100"
+  },
+  {
+   "t0": 412.705,
+   "t1": 413.386,
+   "texto": "abrigo beige.",
+   "escena": "e0100"
+  },
+  {
+   "t0": 414.493,
+   "t1": 415.046,
+   "texto": "Supe después",
+   "escena": "e0100"
+  },
+  {
+   "t0": 415.046,
+   "t1": 416.429,
+   "texto": "que su noviazgo con Hugo había",
+   "escena": "e0101"
+  },
+  {
+   "t0": 416.429,
+   "t1": 418.003,
+   "texto": "durado apenas un par de meses",
+   "escena": "e0101"
+  },
+  {
+   "t0": 418.003,
+   "t1": 419.599,
+   "texto": "antes de colapsar por la propia",
+   "escena": "e0102"
+  },
+  {
+   "t0": 419.599,
+   "t1": 420.854,
+   "texto": "inconsistencia sobre la que se",
+   "escena": "e0102"
+  },
+  {
+   "t0": 420.854,
+   "t1": 422.195,
+   "texto": "había construido.",
+   "escena": "e0102"
+  },
+  {
+   "t0": 422.471,
+   "t1": 424.152,
+   "texto": "Ella no intentó acercarse durante",
+   "escena": "e0103"
+  },
+  {
+   "t0": 424.152,
+   "t1": 425.237,
+   "texto": "la entrega de diplomas;",
+   "escena": "e0103"
+  },
+  {
+   "t0": 425.62,
+   "t1": 426.812,
+   "texto": "se limitó a mirarme desde",
+   "escena": "e0104"
+  },
+  {
+   "t0": 426.812,
+   "t1": 427.386,
+   "texto": "la distancia",
+   "escena": "e0104"
+  },
+  {
+   "t0": 427.386,
+   "t1": 429.173,
+   "texto": "con unos ojos grandes que cargaban",
+   "escena": "e0105"
+  },
+  {
+   "t0": 429.173,
+   "t1": 430.918,
+   "texto": "una tristeza contenida.",
+   "escena": "e0105"
+  },
+  {
+   "t0": 432.641,
+   "t1": 433.748,
+   "texto": "La tarde de ese mismo día,",
+   "escena": "e0106"
+  },
+  {
+   "t0": 433.854,
+   "t1": 434.961,
+   "texto": "la lluvia comenzó a caer",
+   "escena": "e0106"
+  },
+  {
+   "t0": 435.952,
+   "t1": 437.016,
+   "texto": "sobre la ciudad de",
+   "escena": "e0107"
+  },
+  {
+   "t0": 437.016,
+   "t1": 437.91,
+   "texto": "manera constante,",
+   "escena": "e0107"
+  },
+  {
+   "t0": 438.484,
+   "t1": 439.803,
+   "texto": "convirtiendo el asfalto",
+   "escena": "e0107"
+  },
+  {
+   "t0": 439.803,
+   "t1": 441.654,
+   "texto": "en un espejo oscuro donde se",
+   "escena": "e0108"
+  },
+  {
+   "t0": 441.654,
+   "t1": 442.761,
+   "texto": "reflejaban los faroles.",
+   "escena": "e0108"
+  },
+  {
+   "t0": 443.824,
+   "t1": 445.782,
+   "texto": "Al salir de la biblioteca con mis",
+   "escena": "e0109"
+  },
+  {
+   "t0": 445.782,
+   "t1": 447.356,
+   "texto": "carpetas guardadas en el bolso,",
+   "escena": "e0109"
+  },
+  {
+   "t0": 447.888,
+   "t1": 449.761,
+   "texto": "la encontré esperándome bajo el alero",
+   "escena": "e0110"
+  },
+  {
+   "t0": 449.761,
+   "t1": 451.399,
+   "texto": "de cristal del edificio.",
+   "escena": "e0110"
+  },
+  {
+   "t0": 452.761,
+   "t1": 453.668,
+   "texto": "«Felicidades, Alei»,",
+   "escena": "e0111"
+  },
+  {
+   "t0": 453.668,
+   "t1": 454.548,
+   "texto": "me dijo.",
+   "escena": "e0111"
+  },
+  {
+   "t0": 455.229,
+   "t1": 456.356,
+   "texto": "Su voz era dulce",
+   "escena": "e0111"
+  },
+  {
+   "t0": 456.356,
+   "t1": 457.995,
+   "texto": "y pausada,",
+   "escena": "e0112"
+  },
+  {
+   "t0": 458.42,
+   "t1": 459.484,
+   "texto": "casi un susurro",
+   "escena": "e0112"
+  },
+  {
+   "t0": 459.484,
+   "t1": 460.824,
+   "texto": "amortiguado por el ruido",
+   "escena": "e0112"
+  },
+  {
+   "t0": 460.824,
+   "t1": 462.037,
+   "texto": "de las gotas al chocar",
+   "escena": "e0113"
+  },
+  {
+   "t0": 462.037,
+   "t1": 462.995,
+   "texto": "contra las baldosas.",
+   "escena": "e0113"
+  },
+  {
+   "t0": 464.016,
+   "t1": 465.505,
+   "texto": "Nos quedamos frente a frente",
+   "escena": "e0114"
+  },
+  {
+   "t0": 465.505,
+   "t1": 467.165,
+   "texto": "durante un largo momento.",
+   "escena": "e0114"
+  },
+  {
+   "t0": 467.973,
+   "t1": 469.867,
+   "texto": "El aire olía a tierra mojada",
+   "escena": "e0115"
+  },
+  {
+   "t0": 469.867,
+   "t1": 470.846,
+   "texto": "y a café cargado.",
+   "escena": "e0115"
+  },
+  {
+   "t0": 471.739,
+   "t1": 473.527,
+   "texto": "No había rencor en mi mirada,",
+   "escena": "e0116"
+  },
+  {
+   "t0": 473.824,
+   "t1": 474.803,
+   "texto": "solo una cautela",
+   "escena": "e0116"
+  },
+  {
+   "t0": 474.803,
+   "t1": 476.931,
+   "texto": "construida a base de desengaños.",
+   "escena": "e0117"
+  },
+  {
+   "t0": 477.505,
+   "t1": 478.846,
+   "texto": "Le pregunté con serenidad",
+   "escena": "e0117"
+  },
+  {
+   "t0": 478.846,
+   "t1": 480.037,
+   "texto": "qué hacía allí.",
+   "escena": "e0118"
+  },
+  {
+   "t0": 481.207,
+   "t1": 482.505,
+   "texto": "Karin dio un paso hacia mí",
+   "escena": "e0118"
+  },
+  {
+   "t0": 482.505,
+   "t1": 484.739,
+   "texto": "y me rodeó con un abrazo tembloroso",
+   "escena": "e0119"
+  },
+  {
+   "t0": 484.739,
+   "t1": 486.037,
+   "texto": "bajo la lluvia de la ciudad.",
+   "escena": "e0119"
+  },
+  {
+   "t0": 488.016,
+   "t1": 489.612,
+   "texto": "Podía sentir el temblor ligero de",
+   "escena": "e0120"
+  },
+  {
+   "t0": 489.612,
+   "t1": 490.973,
+   "texto": "sus hombros contra mi pecho",
+   "escena": "e0120"
+  },
+  {
+   "t0": 490.973,
+   "t1": 493.548,
+   "texto": "y la frialdad de su rostro",
+   "escena": "e0121"
+  },
+  {
+   "t0": 493.548,
+   "t1": 494.42,
+   "texto": "buscando refugio",
+   "escena": "e0121"
+  },
+  {
+   "t0": 494.42,
+   "t1": 496.846,
+   "texto": "en la solapa de mi abrigo de lana.",
+   "escena": "e0122"
+  },
+  {
+   "t0": 496.846,
+   "t1": 498.973,
+   "texto": "«Me equivoqué, Alei»,",
+   "escena": "e0123"
+  },
+  {
+   "t0": 499.484,
+   "t1": 500.676,
+   "texto": "murmuró contra la tela de",
+   "escena": "e0123"
+  },
+  {
+   "t0": 500.676,
+   "t1": 501.441,
+   "texto": "mi chaqueta,",
+   "escena": "e0123"
+  },
+  {
+   "t0": 502.548,
+   "t1": 503.824,
+   "texto": "con la respiración agitada.",
+   "escena": "e0124"
+  },
+  {
+   "t0": 504.633,
+   "t1": 506.399,
+   "texto": "«Fui inmadura y me dejé llevar",
+   "escena": "e0124"
+  },
+  {
+   "t0": 506.399,
+   "t1": 508.739,
+   "texto": "por la confusión.",
+   "escena": "e0125"
+  },
+  {
+   "t0": 509.059,
+   "t1": 510.718,
+   "texto": "Dañé lo único sincero que",
+   "escena": "e0125"
+  },
+  {
+   "t0": 510.718,
+   "t1": 511.42,
+   "texto": "tenía en mi vida.",
+   "escena": "e0125"
+  },
+  {
+   "t0": 512.846,
+   "t1": 514.165,
+   "texto": "Si me lo permites...",
+   "escena": "e0126"
+  },
+  {
+   "t0": 514.633,
+   "t1": 515.335,
+   "texto": "quiero intentar hacer",
+   "escena": "e0126"
+  },
+  {
+   "t0": 515.335,
+   "t1": 516.101,
+   "texto": "las cosas bien.",
+   "escena": "e0126"
+  },
+  {
+   "t0": 516.569,
+   "t1": 518.314,
+   "texto": "Esta vez de verdad».",
+   "escena": "e0126"
+  },
+  {
+   "t0": 519.548,
+   "t1": 520.527,
+   "texto": "En aquel momento,",
+   "escena": "e0127"
+  },
+  {
+   "t0": 521.122,
+   "t1": 522.761,
+   "texto": "la cautela luchó contra el afecto",
+   "escena": "e0127"
+  },
+  {
+   "t0": 522.761,
+   "t1": 523.739,
+   "texto": "que nunca se había",
+   "escena": "e0128"
+  },
+  {
+   "t0": 523.739,
+   "t1": 524.867,
+   "texto": "extinguido por completo.",
+   "escena": "e0128"
+  },
+  {
+   "t0": 524.867,
+   "t1": 526.697,
+   "texto": "Escuchándola hablar,",
+   "escena": "e0128"
+  },
+  {
+   "t0": 526.973,
+   "t1": 528.378,
+   "texto": "creí sinceramente que el tiempo",
+   "escena": "e0129"
+  },
+  {
+   "t0": 528.378,
+   "t1": 530.335,
+   "texto": "transcurrido y las caídas pasadas",
+   "escena": "e0129"
+  },
+  {
+   "t0": 530.335,
+   "t1": 531.761,
+   "texto": "nos habían enseñado a ambos.",
+   "escena": "e0130"
+  },
+  {
+   "t0": 532.59,
+   "t1": 533.505,
+   "texto": "Pensé que su regreso",
+   "escena": "e0130"
+  },
+  {
+   "t0": 533.505,
+   "t1": 535.229,
+   "texto": "no era un tropiezo repetido,",
+   "escena": "e0131"
+  },
+  {
+   "t0": 535.484,
+   "t1": 538.122,
+   "texto": "sino la madurez que finalmente",
+   "escena": "e0131"
+  },
+  {
+   "t0": 538.122,
+   "t1": 540.548,
+   "texto": "había florecido tras la tormenta.",
+   "escena": "e0132"
+  },
+  {
+   "t0": 540.846,
+   "t1": 542.463,
+   "texto": "Creí que el aprendizaje mutuo",
+   "escena": "e0132"
+  },
+  {
+   "t0": 542.463,
+   "t1": 543.888,
+   "texto": "nos permitiría estar juntos de",
+   "escena": "e0133"
+  },
+  {
+   "t0": 543.888,
+   "t1": 544.824,
+   "texto": "forma definitiva.",
+   "escena": "e0133"
+  },
+  {
+   "t0": 545.803,
+   "t1": 546.484,
+   "texto": "Esa noche,",
+   "escena": "e0134"
+  },
+  {
+   "t0": 547.08,
+   "t1": 548.25,
+   "texto": "mientras caminábamos despacio",
+   "escena": "e0134"
+  },
+  {
+   "t0": 548.25,
+   "t1": 549.122,
+   "texto": "bajo el mismo paraguas",
+   "escena": "e0134"
+  },
+  {
+   "t0": 549.356,
+   "t1": 550.016,
+   "texto": "por las calles",
+   "escena": "e0135"
+  },
+  {
+   "t0": 550.016,
+   "t1": 551.059,
+   "texto": "iluminadas del centro,",
+   "escena": "e0135"
+  },
+  {
+   "t0": 551.867,
+   "t1": 553.165,
+   "texto": "decidimos darnos una oportunidad",
+   "escena": "e0135"
+  },
+  {
+   "t0": 553.165,
+   "t1": 555.378,
+   "texto": "real y seria.",
+   "escena": "e0136"
+  },
+  {
+   "t0": 555.995,
+   "t1": 556.973,
+   "texto": "No con la inocencia",
+   "escena": "e0136"
+  },
+  {
+   "t0": 556.973,
+   "t1": 557.952,
+   "texto": "impulsiva del pueblo,",
+   "escena": "e0136"
+  },
+  {
+   "t0": 558.463,
+   "t1": 560.612,
+   "texto": "sino con el compromiso consciente de",
+   "escena": "e0137"
+  },
+  {
+   "t0": 560.612,
+   "t1": 561.676,
+   "texto": "construir un futuro estable.",
+   "escena": "e0137"
+  },
+  {
+   "t0": 563.369,
+   "t1": 565.156,
+   "texto": "Durante unas pocas semanas,",
+   "escena": "e0138"
+  },
+  {
+   "t0": 565.518,
+   "t1": 567.114,
+   "texto": "creí de verdad que habíamos",
+   "escena": "e0138"
+  },
+  {
+   "t0": 567.114,
+   "t1": 568.773,
+   "texto": "alcanzado un terreno firme.",
+   "escena": "e0138"
+  },
+  {
+   "t0": 569.156,
+   "t1": 570.369,
+   "texto": "Había una calma nueva",
+   "escena": "e0139"
+  },
+  {
+   "t0": 570.369,
+   "t1": 571.22,
+   "texto": "entre nosotros,",
+   "escena": "e0139"
+  },
+  {
+   "t0": 571.412,
+   "t1": 573.199,
+   "texto": "tejida con rutinas sencillas:",
+   "escena": "e0139"
+  },
+  {
+   "t0": 573.603,
+   "t1": 574.603,
+   "texto": "esperarnos a la salida",
+   "escena": "e0140"
+  },
+  {
+   "t0": 574.603,
+   "t1": 575.582,
+   "texto": "de las clases,",
+   "escena": "e0140"
+  },
+  {
+   "t0": 575.859,
+   "t1": 577.199,
+   "texto": "compartir un café barato en los",
+   "escena": "e0141"
+  },
+  {
+   "t0": 577.199,
+   "t1": 578.539,
+   "texto": "bancos de piedra del campus,",
+   "escena": "e0141"
+  },
+  {
+   "t0": 579.071,
+   "t1": 581.007,
+   "texto": "caminar despacio hacia la estación",
+   "escena": "e0142"
+  },
+  {
+   "t0": 581.007,
+   "t1": 582.135,
+   "texto": "mientras caía la tarde.",
+   "escena": "e0142"
+  },
+  {
+   "t0": 583.327,
+   "t1": 584.795,
+   "texto": "Karin parecía haber dejado atrás",
+   "escena": "e0143"
+  },
+  {
+   "t0": 584.795,
+   "t1": 586.752,
+   "texto": "las dudas y yo me permití,",
+   "escena": "e0143"
+  },
+  {
+   "t0": 586.965,
+   "t1": 588.156,
+   "texto": "por primera vez en años,",
+   "escena": "e0144"
+  },
+  {
+   "t0": 588.39,
+   "t1": 589.454,
+   "texto": "bajar la guardia.",
+   "escena": "e0144"
+  },
+  {
+   "t0": 590.178,
+   "t1": 591.39,
+   "texto": "Pensé que el tiempo y las",
+   "escena": "e0145"
+  },
+  {
+   "t0": 591.39,
+   "t1": 592.646,
+   "texto": "pérdidas nos habían enseñado el",
+   "escena": "e0145"
+  },
+  {
+   "t0": 592.646,
+   "t1": 593.603,
+   "texto": "valor de cuidarnos.",
+   "escena": "e0145"
+  },
+  {
+   "t0": 594.773,
+   "t1": 596.029,
+   "texto": "Me equivoqué al asumir que",
+   "escena": "e0146"
+  },
+  {
+   "t0": 596.029,
+   "t1": 597.007,
+   "texto": "el afecto sincero",
+   "escena": "e0146"
+  },
+  {
+   "t0": 597.007,
+   "t1": 598.646,
+   "texto": "bastaba para inmunizarnos contra",
+   "escena": "e0147"
+  },
+  {
+   "t0": 598.646,
+   "t1": 599.88,
+   "texto": "la malevolencia ajena.",
+   "escena": "e0147"
+  },
+  {
+   "t0": 601.327,
+   "t1": 603.114,
+   "texto": "Valeria apareció en el círculo de Karin",
+   "escena": "e0148"
+  },
+  {
+   "t0": 603.114,
+   "t1": 604.348,
+   "texto": "a mediados de ese semestre.",
+   "escena": "e0148"
+  },
+  {
+   "t0": 605.305,
+   "t1": 607.22,
+   "texto": "Era una chica de mirada afilada,",
+   "escena": "e0149"
+  },
+  {
+   "t0": 607.518,
+   "t1": 609.114,
+   "texto": "cabello muy oscuro cortado en",
+   "escena": "e0149"
+  },
+  {
+   "t0": 609.114,
+   "t1": 610.156,
+   "texto": "una melena recta",
+   "escena": "e0149"
+  },
+  {
+   "t0": 610.156,
+   "t1": 612.093,
+   "texto": "y labios pintados de un carmín",
+   "escena": "e0150"
+  },
+  {
+   "t0": 612.093,
+   "t1": 613.561,
+   "texto": "intenso que contrastaba con su",
+   "escena": "e0150"
+  },
+  {
+   "t0": 613.561,
+   "t1": 614.241,
+   "texto": "piel pálida.",
+   "escena": "e0150"
+  },
+  {
+   "t0": 615.071,
+   "t1": 616.773,
+   "texto": "Tenía una forma de hablar rápida,",
+   "escena": "e0151"
+  },
+  {
+   "t0": 616.965,
+   "t1": 617.561,
+   "texto": "persuasiva,",
+   "escena": "e0151"
+  },
+  {
+   "t0": 618.007,
+   "t1": 618.773,
+   "texto": "que parecía medir",
+   "escena": "e0152"
+  },
+  {
+   "t0": 618.773,
+   "t1": 620.305,
+   "texto": "constantemente el peso de cada",
+   "escena": "e0152"
+  },
+  {
+   "t0": 620.305,
+   "t1": 621.646,
+   "texto": "palabra antes de soltarla.",
+   "escena": "e0152"
+  },
+  {
+   "t0": 622.497,
+   "t1": 623.922,
+   "texto": "Desde el primer instante en que",
+   "escena": "e0153"
+  },
+  {
+   "t0": 623.922,
+   "t1": 625.561,
+   "texto": "coincidimos en la cafetería,",
+   "escena": "e0153"
+  },
+  {
+   "t0": 625.816,
+   "t1": 627.348,
+   "texto": "sentí su escrutinio distante.",
+   "escena": "e0153"
+  },
+  {
+   "t0": 628.135,
+   "t1": 629.412,
+   "texto": "No le agradaba mi presencia",
+   "escena": "e0154"
+  },
+  {
+   "t0": 629.412,
+   "t1": 630.093,
+   "texto": "junto a Karin,",
+   "escena": "e0154"
+  },
+  {
+   "t0": 630.71,
+   "t1": 631.816,
+   "texto": "o tal vez simplemente",
+   "escena": "e0154"
+  },
+  {
+   "t0": 631.816,
+   "t1": 633.688,
+   "texto": "disfrutaba el poder de moldear las",
+   "escena": "e0155"
+  },
+  {
+   "t0": 633.688,
+   "t1": 635.135,
+   "texto": "opiniones ajenas a su antojo.",
+   "escena": "e0155"
+  },
+  {
+   "t0": 636.412,
+   "t1": 637.731,
+   "texto": "El veneno no cayó de golpe,",
+   "escena": "e0156"
+  },
+  {
+   "t0": 638.241,
+   "t1": 639.667,
+   "texto": "sino en dosis minúsculas",
+   "escena": "e0156"
+  },
+  {
+   "t0": 639.667,
+   "t1": 640.454,
+   "texto": "y calculadas.",
+   "escena": "e0156"
+  },
+  {
+   "t0": 640.454,
+   "t1": 642.305,
+   "texto": "Valeria comenzó a",
+   "escena": "e0157"
+  },
+  {
+   "t0": 642.305,
+   "t1": 643.433,
+   "texto": "sembrar conjeturas.",
+   "escena": "e0157"
+  },
+  {
+   "t0": 644.071,
+   "t1": 645.093,
+   "texto": "Decía haberme visto",
+   "escena": "e0157"
+  },
+  {
+   "t0": 645.093,
+   "t1": 646.433,
+   "texto": "en zonas de la ciudad que yo",
+   "escena": "e0158"
+  },
+  {
+   "t0": 646.433,
+   "t1": 647.39,
+   "texto": "jamás frecuentaba,",
+   "escena": "e0158"
+  },
+  {
+   "t0": 648.071,
+   "t1": 649.029,
+   "texto": "acompañado de compañeras de",
+   "escena": "e0159"
+  },
+  {
+   "t0": 649.029,
+   "t1": 650.348,
+   "texto": "facultad con las que apenas",
+   "escena": "e0159"
+  },
+  {
+   "t0": 650.348,
+   "t1": 651.688,
+   "texto": "cruzaba un saludo cordial en",
+   "escena": "e0160"
+  },
+  {
+   "t0": 651.688,
+   "t1": 652.646,
+   "texto": "los seminarios.",
+   "escena": "e0160"
+  },
+  {
+   "t0": 653.305,
+   "t1": 654.327,
+   "texto": "Inventó mensajes,",
+   "escena": "e0161"
+  },
+  {
+   "t0": 654.603,
+   "t1": 655.476,
+   "texto": "citas ficticias,",
+   "escena": "e0161"
+  },
+  {
+   "t0": 656.05,
+   "t1": 656.667,
+   "texto": "una doble vida",
+   "escena": "e0161"
+  },
+  {
+   "t0": 656.667,
+   "t1": 658.773,
+   "texto": "inexistente construida a base",
+   "escena": "e0162"
+  },
+  {
+   "t0": 658.773,
+   "t1": 659.986,
+   "texto": "de medias verdades.",
+   "escena": "e0162"
+  },
+  {
+   "t0": 661.263,
+   "t1": 662.348,
+   "texto": "Lo más doloroso no fue la",
+   "escena": "e0163"
+  },
+  {
+   "t0": 662.348,
+   "t1": 663.795,
+   "texto": "bajeza de la mentira,",
+   "escena": "e0163"
+  },
+  {
+   "t0": 663.986,
+   "t1": 666.348,
+   "texto": "sino la facilidad pasmosa con la",
+   "escena": "e0164"
+  },
+  {
+   "t0": 666.348,
+   "t1": 667.05,
+   "texto": "que aquellas palabras",
+   "escena": "e0164"
+  },
+  {
+   "t0": 667.05,
+   "t1": 668.22,
+   "texto": "echaron raíces en la",
+   "escena": "e0165"
+  },
+  {
+   "t0": 668.22,
+   "t1": 668.795,
+   "texto": "mente de Karin.",
+   "escena": "e0165"
+  },
+  {
+   "t0": 669.922,
+   "t1": 670.944,
+   "texto": "En lugar de venir a mí,",
+   "escena": "e0166"
+  },
+  {
+   "t0": 671.476,
+   "t1": 672.412,
+   "texto": "en lugar de apoyarse",
+   "escena": "e0166"
+  },
+  {
+   "t0": 672.412,
+   "t1": 673.816,
+   "texto": "en la memoria compartida desde",
+   "escena": "e0167"
+  },
+  {
+   "t0": 673.816,
+   "t1": 674.816,
+   "texto": "nuestra infancia en Gul,",
+   "escena": "e0167"
+  },
+  {
+   "t0": 675.752,
+   "t1": 676.944,
+   "texto": "Karin eligió el camino del",
+   "escena": "e0168"
+  },
+  {
+   "t0": 676.944,
+   "t1": 678.007,
+   "texto": "recelo inmediato.",
+   "escena": "e0168"
+  },
+  {
+   "t0": 678.688,
+   "t1": 680.029,
+   "texto": "La tormenta estalló un",
+   "escena": "e0169"
+  },
+  {
+   "t0": 680.029,
+   "t1": 681.156,
+   "texto": "martes por la tarde.",
+   "escena": "e0169"
+  },
+  {
+   "t0": 681.837,
+   "t1": 682.837,
+   "texto": "Recibí una llamada suya",
+   "escena": "e0169"
+  },
+  {
+   "t0": 682.837,
+   "t1": 684.305,
+   "texto": "mientras terminaba de revisar unos",
+   "escena": "e0170"
+  },
+  {
+   "t0": 684.305,
+   "t1": 685.901,
+   "texto": "códigos en mi pequeño escritorio.",
+   "escena": "e0170"
+  },
+  {
+   "t0": 686.39,
+   "t1": 687.284,
+   "texto": "Al descolgar,",
+   "escena": "e0171"
+  },
+  {
+   "t0": 687.454,
+   "t1": 689.433,
+   "texto": "no encontré el saludo tibio de",
+   "escena": "e0171"
+  },
+  {
+   "t0": 689.433,
+   "t1": 690.497,
+   "texto": "los últimos días,",
+   "escena": "e0171"
+  },
+  {
+   "t0": 690.986,
+   "t1": 693.305,
+   "texto": "sino una voz rota por la rabia,",
+   "escena": "e0172"
+  },
+  {
+   "t0": 693.624,
+   "t1": 694.837,
+   "texto": "extraña y gélida.",
+   "escena": "e0172"
+  },
+  {
+   "t0": 696.518,
+   "t1": 697.539,
+   "texto": "«Sé lo que estás haciendo»,",
+   "escena": "e0173"
+  },
+  {
+   "t0": 698.029,
+   "t1": 698.646,
+   "texto": "me dijo,",
+   "escena": "e0173"
+  },
+  {
+   "t0": 699.795,
+   "t1": 701.135,
+   "texto": "sin darme tiempo a pronunciar",
+   "escena": "e0174"
+  },
+  {
+   "t0": 701.135,
+   "t1": 702.369,
+   "texto": "una sola sílaba.",
+   "escena": "e0174"
+  },
+  {
+   "t0": 703.156,
+   "t1": 705.156,
+   "texto": "«Me das asco, Alei.",
+   "escena": "e0175"
+  },
+  {
+   "t0": 705.539,
+   "t1": 706.688,
+   "texto": "Creí que eras distinto,",
+   "escena": "e0175"
+  },
+  {
+   "t0": 708.135,
+   "t1": 709.497,
+   "texto": "pero eres exactamente",
+   "escena": "e0176"
+  },
+  {
+   "t0": 709.497,
+   "t1": 710.518,
+   "texto": "igual a los demás».",
+   "escena": "e0176"
+  },
+  {
+   "t0": 712.412,
+   "t1": 714.22,
+   "texto": "Intenté balbucear una pregunta,",
+   "escena": "e0177"
+  },
+  {
+   "t0": 714.688,
+   "t1": 716.05,
+   "texto": "entender de qué me acusaba,",
+   "escena": "e0177"
+  },
+  {
+   "t0": 716.433,
+   "t1": 717.539,
+   "texto": "pero sus reproches se",
+   "escena": "e0178"
+  },
+  {
+   "t0": 717.539,
+   "t1": 719.263,
+   "texto": "amontonaban sin pausa.",
+   "escena": "e0178"
+  },
+  {
+   "t0": 719.646,
+   "t1": 721.199,
+   "texto": "Hablaba de traiciones,",
+   "escena": "e0179"
+  },
+  {
+   "t0": 721.646,
+   "t1": 723.135,
+   "texto": "de engaños a sus espaldas,",
+   "escena": "e0179"
+  },
+  {
+   "t0": 723.955,
+   "t1": 725.53,
+   "texto": "repitiendo casi palabra por",
+   "escena": "e0180"
+  },
+  {
+   "t0": 725.53,
+   "t1": 726.955,
+   "texto": "palabra las frases que Valeria",
+   "escena": "e0180"
+  },
+  {
+   "t0": 726.955,
+   "t1": 727.764,
+   "texto": "le había dictado.",
+   "escena": "e0180"
+  },
+  {
+   "t0": 728.785,
+   "t1": 729.189,
+   "texto": "«Karin,",
+   "escena": "e0181"
+  },
+  {
+   "t0": 729.274,
+   "t1": 729.87,
+   "texto": "déjame hablar.",
+   "escena": "e0181"
+  },
+  {
+   "t0": 729.955,
+   "t1": 730.977,
+   "texto": "Dime de qué hablas,",
+   "escena": "e0181"
+  },
+  {
+   "t0": 731.104,
+   "t1": 731.572,
+   "texto": "por favor»,",
+   "escena": "e0181"
+  },
+  {
+   "t0": 731.572,
+   "t1": 733.509,
+   "texto": "le supliqué,",
+   "escena": "e0182"
+  },
+  {
+   "t0": 733.509,
+   "t1": 734.615,
+   "texto": "sintiendo cómo se me",
+   "escena": "e0182"
+  },
+  {
+   "t0": 734.615,
+   "t1": 735.423,
+   "texto": "helaba la garganta.",
+   "escena": "e0182"
+  },
+  {
+   "t0": 737.147,
+   "t1": 738.509,
+   "texto": "«No quiero volver a verte",
+   "escena": "e0183"
+  },
+  {
+   "t0": 738.509,
+   "t1": 740.551,
+   "texto": "en mi vida», sentenció.",
+   "escena": "e0183"
+  },
+  {
+   "t0": 742.743,
+   "t1": 744.445,
+   "texto": "El clic del teléfono cortó la llamada",
+   "escena": "e0184"
+  },
+  {
+   "t0": 744.445,
+   "t1": 745.7,
+   "texto": "con la sequedad de un disparo.",
+   "escena": "e0184"
+  },
+  {
+   "t0": 747.721,
+   "t1": 748.551,
+   "texto": "Salí corriendo hacia la",
+   "escena": "e0185"
+  },
+  {
+   "t0": 748.551,
+   "t1": 749.572,
+   "texto": "universidad bajo un cielo",
+   "escena": "e0185"
+  },
+  {
+   "t0": 749.572,
+   "t1": 751.53,
+   "texto": "encapotado que amenazaba lluvia.",
+   "escena": "e0185"
+  },
+  {
+   "t0": 751.998,
+   "t1": 753.317,
+   "texto": "La busqué en su facultad,",
+   "escena": "e0186"
+  },
+  {
+   "t0": 753.445,
+   "t1": 754.423,
+   "texto": "en la biblioteca,",
+   "escena": "e0187"
+  },
+  {
+   "t0": 754.785,
+   "t1": 756.402,
+   "texto": "en los pasillos de ladrillo rojo que",
+   "escena": "e0188"
+  },
+  {
+   "t0": 756.402,
+   "t1": 757.551,
+   "texto": "solíamos recorrer juntos.",
+   "escena": "e0188"
+  },
+  {
+   "t0": 758.402,
+   "t1": 759.083,
+   "texto": "No la encontré.",
+   "escena": "e0188"
+  },
+  {
+   "t0": 759.849,
+   "t1": 760.572,
+   "texto": "En su lugar,",
+   "escena": "e0189"
+  },
+  {
+   "t0": 760.806,
+   "t1": 761.253,
+   "texto": "junto a la entrada",
+   "escena": "e0189"
+  },
+  {
+   "t0": 761.253,
+   "t1": 762.189,
+   "texto": "principal del campus,",
+   "escena": "e0189"
+  },
+  {
+   "t0": 762.487,
+   "t1": 763.657,
+   "texto": "me topé de frente con Valeria.",
+   "escena": "e0189"
+  },
+  {
+   "t0": 764.445,
+   "t1": 766.274,
+   "texto": "Llevaba una chaqueta oscura y sostenía",
+   "escena": "e0190"
+  },
+  {
+   "t0": 766.274,
+   "t1": 767.7,
+   "texto": "unos apuntes contra el pecho.",
+   "escena": "e0190"
+  },
+  {
+   "t0": 768.53,
+   "t1": 769.253,
+   "texto": "Cuando me acerqué para",
+   "escena": "e0191"
+  },
+  {
+   "t0": 769.253,
+   "t1": 770.253,
+   "texto": "exigirle explicaciones,",
+   "escena": "e0191"
+  },
+  {
+   "t0": 770.87,
+   "t1": 772.785,
+   "texto": "me dedicó una mirada desafiante,",
+   "escena": "e0192"
+  },
+  {
+   "t0": 773.126,
+   "t1": 774.104,
+   "texto": "casi complacida,",
+   "escena": "e0192"
+  },
+  {
+   "t0": 774.104,
+   "t1": 775.934,
+   "texto": "y una media sonrisa que no",
+   "escena": "e0193"
+  },
+  {
+   "t0": 775.934,
+   "t1": 776.764,
+   "texto": "intentó disimular.",
+   "escena": "e0193"
+  },
+  {
+   "t0": 778.785,
+   "t1": 780.03,
+   "texto": "«No pierdas el tiempo, Alei»,",
+   "escena": "e0194"
+  },
+  {
+   "t0": 780.445,
+   "t1": 782.168,
+   "texto": "me soltó con un desdén pausado.",
+   "escena": "e0194"
+  },
+  {
+   "t0": 783.019,
+   "t1": 783.679,
+   "texto": "«Karin no quiere hablar",
+   "escena": "e0195"
+  },
+  {
+   "t0": 783.679,
+   "t1": 784.509,
+   "texto": "con mentirosos.",
+   "escena": "e0195"
+  },
+  {
+   "t0": 784.998,
+   "t1": 786.211,
+   "texto": "Hazle un favor y déjala en paz».",
+   "escena": "e0195"
+  },
+  {
+   "t0": 788.189,
+   "t1": 789.083,
+   "texto": "Fui hasta el portal de",
+   "escena": "e0196"
+  },
+  {
+   "t0": 789.083,
+   "t1": 789.806,
+   "texto": "su edificio,",
+   "escena": "e0196"
+  },
+  {
+   "t0": 789.806,
+   "t1": 791.147,
+   "texto": "pero no me abrió.",
+   "escena": "e0196"
+  },
+  {
+   "t0": 791.934,
+   "t1": 792.934,
+   "texto": "Envié mensajes pidiendo",
+   "escena": "e0197"
+  },
+  {
+   "t0": 792.934,
+   "t1": 793.551,
+   "texto": "cinco minutos,",
+   "escena": "e0197"
+  },
+  {
+   "t0": 793.636,
+   "t1": 794.913,
+   "texto": "rogando que me mirara a los ojos",
+   "escena": "e0197"
+  },
+  {
+   "t0": 794.913,
+   "t1": 796.168,
+   "texto": "para que pudiera ver la verdad.",
+   "escena": "e0198"
+  },
+  {
+   "t0": 797.232,
+   "t1": 797.955,
+   "texto": "No hubo respuesta.",
+   "escena": "e0198"
+  },
+  {
+   "t0": 797.955,
+   "t1": 800.785,
+   "texto": "Karin apagó el teléfono,",
+   "escena": "e0199"
+  },
+  {
+   "t0": 800.998,
+   "t1": 802.87,
+   "texto": "bloqueó cualquier vía de contacto",
+   "escena": "e0199"
+  },
+  {
+   "t0": 802.87,
+   "t1": 804.615,
+   "texto": "y levantó un muro infranqueable",
+   "escena": "e0200"
+  },
+  {
+   "t0": 804.615,
+   "t1": 805.445,
+   "texto": "en cuestión de horas.",
+   "escena": "e0200"
+  },
+  {
+   "t0": 807.296,
+   "t1": 808.572,
+   "texto": "Prefirió creer una fábula",
+   "escena": "e0201"
+  },
+  {
+   "t0": 808.572,
+   "t1": 810.402,
+   "texto": "ponzoñosa antes que diez años",
+   "escena": "e0201"
+  },
+  {
+   "t0": 810.402,
+   "t1": 811.338,
+   "texto": "de lealtad absoluta.",
+   "escena": "e0201"
+  },
+  {
+   "t0": 814.083,
+   "t1": 815.062,
+   "texto": "Regresé a mi habitación cuando",
+   "escena": "e0202"
+  },
+  {
+   "t0": 815.062,
+   "t1": 815.849,
+   "texto": "ya caía la noche.",
+   "escena": "e0202"
+  },
+  {
+   "t0": 816.721,
+   "t1": 817.891,
+   "texto": "La lluvia empezó a golpear con",
+   "escena": "e0203"
+  },
+  {
+   "t0": 817.891,
+   "t1": 818.998,
+   "texto": "fuerza los cristales de la",
+   "escena": "e0203"
+  },
+  {
+   "t0": 818.998,
+   "t1": 820.168,
+   "texto": "ventana en penumbra.",
+   "escena": "e0203"
+  },
+  {
+   "t0": 820.891,
+   "t1": 822.466,
+   "texto": "Me senté en el borde de la cama,",
+   "escena": "e0204"
+  },
+  {
+   "t0": 822.998,
+   "t1": 824.721,
+   "texto": "mirando mis manos inmóviles,",
+   "escena": "e0204"
+  },
+  {
+   "t0": 825.36,
+   "t1": 826.806,
+   "texto": "atrapado en una sensación",
+   "escena": "e0205"
+  },
+  {
+   "t0": 826.806,
+   "t1": 828.232,
+   "texto": "asfixiante de impotencia.",
+   "escena": "e0205"
+  },
+  {
+   "t0": 830.636,
+   "t1": 831.87,
+   "texto": "No había gritos que sirvieran",
+   "escena": "e0206"
+  },
+  {
+   "t0": 831.87,
+   "t1": 833.296,
+   "texto": "contra una mentira que el otro",
+   "escena": "e0206"
+  },
+  {
+   "t0": 833.296,
+   "t1": 834.551,
+   "texto": "desea creer.",
+   "escena": "e0206"
+  },
+  {
+   "t0": 835.509,
+   "t1": 836.806,
+   "texto": "En ese cuarto silencioso,",
+   "escena": "e0207"
+  },
+  {
+   "t0": 837.062,
+   "t1": 838.338,
+   "texto": "con el rumor monótono del agua",
+   "escena": "e0207"
+  },
+  {
+   "t0": 838.338,
+   "t1": 839.636,
+   "texto": "estrellándose contra el vidrio,",
+   "escena": "e0208"
+  },
+  {
+   "t0": 839.636,
+   "t1": 841.104,
+   "texto": "comprendí algo amargo:",
+   "escena": "e0208"
+  },
+  {
+   "t0": 842.785,
+   "t1": 843.955,
+   "texto": "su amor por mí siempre había",
+   "escena": "e0209"
+  },
+  {
+   "t0": 843.955,
+   "t1": 845.317,
+   "texto": "carecido de raíces.",
+   "escena": "e0209"
+  },
+  {
+   "t0": 847.253,
+   "t1": 848.189,
+   "texto": "Cualquier viento ajeno,",
+   "escena": "e0210"
+  },
+  {
+   "t0": 848.381,
+   "t1": 849.211,
+   "texto": "por sucio que fuera,",
+   "escena": "e0210"
+  },
+  {
+   "t0": 849.998,
+   "t1": 850.849,
+   "texto": "era suficiente para",
+   "escena": "e0211"
+  },
+  {
+   "t0": 850.849,
+   "t1": 851.679,
+   "texto": "arrancarme de su vida.",
+   "escena": "e0211"
+  }
+ ],
+ "registro": {
+  "motor_pedido": "gemini",
+  "tts_llamadas": 6,
+  "tts_modelo": "gemini-3.8-flash-tts",
+  "transcripciones": [
+   "Hugo era la última persona de la que habría esperado una traición. Compartíamos mesa en la biblioteca del campus, tazas de café frío al amanecer y largas horas de silencio mientras las computadoras procesaban algoritmos. Llevaba gafas finas de montura dorada y poseía una voz fluida, segura y persuasiva, capaz de convendurar a cualquiera de que el camino más razonable era siempre el que él proponía",
+   "El chirrido de una tiza sobre la pizarra. Ninguno de los dos se detuvo. Hugo me sostuvo la mirada unos segundos con una serenidad fría, casi desafiante, llevando sus libros bajo el brazo. Ya no dije nada. No hubo reproches, ni escenas amargas, ni demandas de explicación. Pase a su lado como si fuera un desconocido más bajo la luz fluorescente del pabellón. El dolor de esa certeza no fue un golpe e",
+   "El dolor de la traición de Hugo no se tradujo en gritos ni en reproches públicos, se convirtió en un silencio espeso que ocupó cada rincón de mi pequeño apartamento. Para no pensar en el vacío que dejaba en su ausencia y la de Karin, me entregué por completo a la única constante que podía controlar, los números y la lógica. Las computadoras desmontadas y las montañas de libros de cálculo se convir",
+   "Sobre la ciudad de manera constante, convirtiendo el asfalto en un espejo oscuro donde se reflejaban los faroles. Al salir de la biblioteca, con mis carpetas guardadas en el bolso, la encontré esperándome bajo el alero de cristal del edificio. —Felicidades, Alei—me dijo. Su voz era dulce y pausada, casi un susurro amortiguado por el ruido de las gotas al chocar contra las baldosas. Nos quedamos fr",
+   "Durante unas pocas semanas, creí de verdad que habíamos alcanzado un terreno firme. Había una calma nueva entre nosotros, tejida con rutinas sencillas. Esperarnos a la salida de las clases, compartir un café barato en los bancos de piedra del campus, caminar despacio hacia la estación mientras caía la tarde. Karin parecía haber dejado atrás las dudas y yo me permití, por primera vez en años, bajar",
+   "repitiendo casi palabra por palabra las frases que Valeria le había dictado. —Karin, déjame hablar. Dime de qué hablas, por favor —le supliqué sintiendo cómo se me lava la garganta. —No quiero volver a verte en mi vida —sentenció. El click del teléfono cortó la llamada con la sequedad de un disparo. Salí corriendo hacia la universidad bajo un cielo encapotado que amenazaba lluvia. La busqué en su "
+  ],
+  "tts_errores_429": 13,
+  "alineacion_media": 0.983,
+  "voz": "Gemini TTS, voz Charon",
+  "motor_usado": "gemini",
+  "silencios_añadidos": 45,
+  "tempo": 0.94,
+  "segundos_proceso": 1934.6,
+  "duracion_audio": 853.34
+ }
+}
