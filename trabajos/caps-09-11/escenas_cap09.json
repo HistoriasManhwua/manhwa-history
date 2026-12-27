@@ -1,0 +1,952 @@
+[
+ {
+  "texto": "Hay una forma particular de silencio que sigue a una tormenta injusta.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven, standing by the window, looking out at the rain, melancholic and thoughtful expression, soft blue light from the evening, shadows on his face",
+  "movimiento": "slow push-in towards Alei's face as he looks down sadly",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Cuando Karin dejó de atender mis llamadas tras creer las mentiras de Valeria,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Alei's hand holding a smartphone, the screen shows a call log with multiple unanswered calls to Karin, dark room, only the screen glows",
+  "movimiento": "the thumb slowly scrolls down the list of missed calls",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "el aire a mi alrededor pareció volverse más denso,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven walking alone through the university campus, red brick buildings, grey sky, autumn leaves on the ground, he looks small and isolated",
+  "movimiento": "wide pan following Alei as he walks slowly across the courtyard",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "pesado como el humo de una chimenea apagada.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up on his eyes, looking tired and heavy-hearted, cold wind blowing his hair slightly, soft focus background",
+  "movimiento": "Alei closes his eyes for a second and takes a deep breath",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "No pasaron más de tres semanas antes de que la viera pasear",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "sobre_hombro",
+  "visual": "view from behind Alei's shoulder, he is standing behind a tree, looking towards the center of the campus path",
+  "movimiento": "camera shifts slightly to reveal Karin in the distance",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "por el campus de la mano de Darío.",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven and dario@joven walking together, their hands interlocked, Karin looking down shyly, Darío walking with confidence",
+  "movimiento": "slow pan following the couple as they walk past",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Él era mayor que nosotros, llevaba una chaqueta de cuero gastada",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "dario@joven, handsome and rugged, wearing a black leather jacket, slicked back hair, a confident smirk on his face",
+  "movimiento": "Darío turns his head slightly and smirks towards the camera",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "y conducía un coche con el silenciador roto que retumbaba",
+  "personajes": [
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "a black vintage car parked near the university entrance, exhaust pipe vibrating, Darío leaning against the driver door",
+  "movimiento": "camera shakes slightly to simulate the vibration of the engine",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "contra las paredes de ladrillo de la universidad.",
+  "personajes": [],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "the imposing red brick buildings of the university, long shadows, the black car parked in the foreground",
+  "movimiento": "tilt up from the car to the top of the brick buildings",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Cada tarde, el rugido de ese motor anunciaba su llegada",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven sitting in the library, he flinches slightly at a distant sound, looking towards the window with a pained expression",
+  "movimiento": "Alei's eyes narrow as he hears the distant engine",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "y el olor penetrante a tabaco mezclado con un perfume barato",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "detalle",
+  "visual": "Darío's hand lighting a cigarette near Karin, a cloud of smoke rising, Karin's scarf catching the smoke",
+  "movimiento": "the smoke curls and drifts across the frame",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "quedaba flotando en la entrada principal como un aviso descarado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "alei@joven walking through the main entrance, passing through a faint cloud of smoke, looking down to avoid eye contact",
+  "movimiento": "Alei walks through the smoke towards the camera",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Observarlos desde lejos se convirtió en una tortura involuntaria.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, his face reflected in a glass window, watching the couple in the reflection, eyes full of silent hurt",
+  "movimiento": "the reflection of Alei's face becomes clearer as the camera focuses",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Karin sonreía al caminar a su lado,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, smiling brightly but her eyes look slightly vacant, her long hair blowing in the wind",
+  "movimiento": "Karin tucks a strand of hair behind her ear while smiling",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "pero sus gestos tenían una prisa extraña,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "karin@joven walking fast, clutching her bag tightly, looking around nervously as if being watched",
+  "movimiento": "Karin's hands tighten on her bag strap",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "como si necesitara convencer al mundo entero",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Karin laughing a bit too loudly at something Darío says, leaning her head on his shoulder in an exaggerated way",
+  "movimiento": "Karin tilts her head back to laugh, looking towards the campus crowd",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "de que era feliz a la vista de todos.",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "the couple walking through a crowded plaza, many students looking at them, Karin keeping her smile fixed",
+  "movimiento": "slow zoom out to show the couple surrounded by people",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Darío la tomaba del hombro con una familiaridad brusca,",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "dario@joven pulling Karin closer by the shoulder, his grip looks firm, Karin flinches almost imperceptibly",
+  "movimiento": "Darío's arm wraps around her shoulder with a quick motion",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "marcando un territorio al que yo ya no pertenecía.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "alei@joven watching them, his jaw tightened, a look of bitter resignation in his eyes",
+  "movimiento": "Alei turns his head away, closing his eyes",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Verla sustituir nuestra complicidad madura por aquel torbellino impulsivo",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting at his desk, looking at an old photo of him and Karin as children, the room is dark",
+  "movimiento": "Alei's hand slowly covers the photo",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "me provocó un dolor sordo y profundo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, he presses his hand against his chest, a look of physical ache on his face",
+  "movimiento": "Alei's fingers clutch his sweater over his heart",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "pero no hice el menor intento por interferir.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven putting the photo away in a drawer and closing it firmly, his face set in a hard line",
+  "movimiento": "the drawer closes with a definitive sound",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Entendí con amargura que defender mi inocencia ante alguien",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking at his reflection in a small mirror, his expression is one of cold clarity",
+  "movimiento": "Alei stares at himself without blinking",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "que había decidido no creerme era un esfuerzo inútil.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven turning away from the mirror and sitting at his computer, the screen light illuminating his face",
+  "movimiento": "Alei sits down and reaches for the keyboard",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Decidí canalizar toda esa frustración contenida en la única parcela",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, intense focus in his eyes, his glasses reflecting lines of code from the screen",
+  "movimiento": "rapid blinking as he reads through the code",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "de mi vida que aún me pertenecía: mi futuro.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven typing rapidly, stacks of thick textbooks on either side of his desk, a cup of cold coffee nearby",
+  "movimiento": "camera pans from the books to Alei's determined face",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Me encerré en el pequeño apartamento de estudiante,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "wide shot of the tiny room, Alei is a small figure hunched over the desk, the only light comes from the lamp and the screen",
+  "movimiento": "slow zoom out showing the isolation of the room",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "rodeado de libros de cálculo numérico, manuales de programación",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "close-up of book spines: 'Calculus', 'Advanced AI', 'C++ Programming', some pages are bookmarked with sticky notes",
+  "movimiento": "camera slides across the titles of the books",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "y borradores de proyectos de investigación. Pasaba las madrugadas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven rubbing his eyes, the clock in the background shows 3:00 AM, papers scattered everywhere",
+  "movimiento": "Alei yawns and stretches his neck, then returns to work",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "frente al brillo azulado de la pantalla de la computadora,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, his face bathed in blue light, eyes moving quickly as he scans a document on the screen",
+  "movimiento": "the blue light flickers slightly on his skin",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "preparando solicitudes meticulosas para programas de máster internacional",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "the computer screen showing an application form for a foreign university, cursor hovering over the 'Submit' button",
+  "movimiento": "the cursor moves slightly but doesn't click yet",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "especializados en inteligencia artificial.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, a small, proud smile appears on his face for a split second before returning to a serious look",
+  "movimiento": "Alei's expression softens then hardens again",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Sabía que para optar a las becas más competitivas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven looking at a spreadsheet of his grades, all 'A+' and '100', he looks satisfied but not happy",
+  "movimiento": "Alei nods slowly to himself",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "no solo necesitaba las mejores calificaciones, sino también capital guardado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "a small ceramic jar with some bills and coins inside, next to a bank passbook showing a growing balance",
+  "movimiento": "camera focuses on the bank book",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Empecé a trabajar a tiempo parcial revisando código",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven wearing headphones, two screens open, one with complex code and another with an email from a client",
+  "movimiento": "Alei types a quick command and hits enter",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "para una pequeña empresa local y apreté mis gastos diarios al mínimo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "a simple bowl of plain white rice and a glass of water on the desk, Alei's hand taking a spoonful while he continues to work",
+  "movimiento": "the hand moves the spoon to the mouth while eyes stay on the screen",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Cada moneda ahorrada era un ladrillo firme en el muro",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven putting a coin into the jar, his expression is one of grim determination",
+  "movimiento": "the coin drops with a metallic sound",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "que levantaba entre mi presente y la sombra del pasado.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "Alei stands up and looks at the wall where he has pinned a map of a foreign city, the room is cold and quiet",
+  "movimiento": "slow pan from Alei to the map on the wall",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Sin embargo, la relación entre Karin y Darío nunca fue serena.",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "the university gardens at dusk, Karin and Darío standing far apart, their body language is tense",
+  "movimiento": "a cold wind blows through the trees, moving their clothes",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "En una comunidad universitaria pequeña, los altibajos ajenos",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "alei@joven sitting in a cafe, overhearing two students at the next table whispering and looking at him",
+  "movimiento": "Alei keeps his head down, stirring his coffee slowly",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "tardan muy poco en hacerse públicos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, his expression is stoic, but his hand trembles slightly as he holds the spoon",
+  "movimiento": "the spoon clinks against the side of the cup",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Los escuché discutir acaloradamente varias veces cerca de los jardines",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "dario@joven gesturing wildly with his hands, Karin looking away with a pained expression, the sun is setting",
+  "movimiento": "Darío steps closer to Karin aggressively",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "de la biblioteca, con Darío alzando la voz y Karin cruzándose de brazos,",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Karin hugging herself, looking small, Darío's face is red with anger as he shouts",
+  "movimiento": "Karin shivers and looks down at her feet",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "mostrando esa mirada distante que yo conocía demasiado bien.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "primer_plano",
+  "visual": "karin@joven, close-up, her eyes are glassy and she looks like she's somewhere else, completely detached",
+  "movimiento": "a single tear starts to form in Karin's eye",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Rompían un martes y volvían a mostrarse juntos el viernes,",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_general",
+  "visual": "a montage: first Karin crying alone on a bench, then Karin and Darío hugging by the car a few days later",
+  "movimiento": "quick cross-fade between the two scenes",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "atrapados en un ciclo desgastante que a todos a su alrededor parecía agotar,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "alei@joven walking past them, he doesn't even look their way, his face is like stone",
+  "movimiento": "Alei walks past the couple without breaking his stride",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "excepto a ellos.",
+  "personajes": [
+   "karin@joven",
+   "dario@joven"
+  ],
+  "lugar": "ciudad_universidad",
+  "plano": "plano_medio",
+  "visual": "Karin and Darío looking at each other with a mix of passion and resentment, oblivious to the world",
+  "movimiento": "the camera focuses on their intense eye contact",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Una noche de lluvia constante, cuando las gotas golpeaban con monotonía",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "Alei's room at night, rain lashing against the window, the sound of water is heavy",
+  "movimiento": "slow pan across the dark room towards the window",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "los cristales de mi habitación en penumbra, escuché unos golpes suaves",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, lying in bed with his eyes open, he suddenly turns his head towards the door",
+  "movimiento": "Alei sits up quickly in the dark",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "y dudosos en la puerta. Al abrir, la encontré a ella.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven opening the door, the hallway light reveals Karin standing there, soaking wet",
+  "movimiento": "the door opens slowly to reveal Karin's silhouette",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Tenía el cabello mojado pegado a las mejillas,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven, close-up, water dripping from her hair, her face is pale and her lips are trembling",
+  "movimiento": "a drop of water falls from her chin",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "la chaqueta empapada y los ojos hinchados.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Karin standing in the doorway, her clothes are heavy with water, she looks broken and exhausted",
+  "movimiento": "Karin looks up at Alei with pleading eyes",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Había vuelto a romper con Darío, según me dijo entre murmullos,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven, her head bowed, whispering, her voice almost lost in the sound of the rain",
+  "movimiento": "Karin's shoulders shake as she speaks",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "de forma «definitiva». No me pidió permiso para entrar;",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Karin stepping into the room without waiting, Alei standing back to let her pass, his face unreadable",
+  "movimiento": "Karin walks past Alei into the dim room",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "simplemente pasó, tiritando de frío, buscando la protección",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Karin standing in the middle of the room, hugging herself and shivering violently",
+  "movimiento": "Karin's whole body trembles from the cold",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "que aquel espacio humilde y ordenado siempre le había brindado.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "Karin looking around the room, at the books and the desk, as if finding a sanctuary",
+  "movimiento": "slow pan showing the room through Karin's eyes",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Puse a hervir agua y le serví una taza caliente.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "Alei's hands pouring steaming water into a ceramic mug, the steam rising in the dim light",
+  "movimiento": "the water fills the cup and steam swirls up",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "Nos sentamos frente a frente en la pequeña mesa de madera",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "Alei and Karin sitting at the small table, the only light is a warm lamp, Karin is wrapped in a dry towel",
+  "movimiento": "camera stays still, capturing the heavy silence",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "mientras el tibio vapor de las tazas ascendía lentamente entre los dos.",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "the steam from the two mugs creating a thin veil between them, they are both looking down at their cups",
+  "movimiento": "the steam drifts slowly between their faces",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Karin habló durante horas. Se quejó de la frialdad de Darío,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven talking, her expression changing from sadness to anger, her hands gesturing around the mug",
+  "movimiento": "Karin's mouth moves continuously as she speaks",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "de sus ausencias e inconsistencias, y por primera vez insinuó",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven looking up at Alei, her eyes searching his, a look of regret starting to show",
+  "movimiento": "Karin reaches out a hand towards the center of the table",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "que tal vez se había equivocado al alejarse de mí tan bruscamente meses atrás.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven, her eyes filling with tears again, she looks truly sorry, her voice trembling",
+  "movimiento": "Karin bites her lip and looks down",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Escucharla pronunciar esas palabras fue un bálsamo y una punzada al mismo tiempo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, a flicker of hope in his eyes quickly followed by a shadow of pain",
+  "movimiento": "Alei's pupils dilate slightly then he blinks",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "Su voz dulce, cargada de esa fragilidad que siempre me desarmaba,",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven, her face illuminated by the warm lamp, looking soft and vulnerable, like the girl from his childhood",
+  "movimiento": "soft focus on Karin's face as she speaks softly",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "me envolvía de nuevo en la misma red",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven leaning forward slightly, his resistance melting away as he looks at her",
+  "movimiento": "Alei's posture relaxes as he leans in",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "de la que tanto me había costado salir.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, a look of defeat and love in his eyes, he knows he is falling back into the cycle",
+  "movimiento": "Alei sighs softly, his shoulders dropping",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Mi razón me ordenaba poner un límite claro y tajante,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, his face hardening for a second as he thinks of his future and his pride",
+  "movimiento": "Alei's brow furrows as he struggles internally",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "decirle que no podía usarme como un refugio temporal",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven opening his mouth to speak, his expression serious and ready to be firm",
+  "movimiento": "Alei takes a breath as if to start a difficult sentence",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "cada vez que su vida se desmoronaba.",
+  "personajes": [
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "karin@joven looking at him with such sadness and helplessness that it stops him",
+  "movimiento": "Karin's eyes well up with fresh tears",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Pero mi corazón, torpe e incapaz de soltar el pasado, volvió a ceder.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, his expression softening completely, a look of unconditional surrender",
+  "movimiento": "Alei reaches across the table to touch Karin's hand",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "La recibí sin un solo reproche, le ofreció consuelo",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "alei@joven standing up and hugging Karin, she buries her face in his sweater, crying silently",
+  "movimiento": "Alei strokes her hair gently as they hug",
+  "importancia": 3,
+  "capitulo": 9
+ },
+ {
+  "texto": "y dejé que se quedara a mi lado esa noche escuchando el rumor",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "the two of them sitting on the floor leaning against the bed, looking at the window, the rain still falling",
+  "movimiento": "slow zoom out from the two figures in the quiet room",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "de la tormenta fuera. Volví a caer en la dinámica de estar disponible",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven looking at Karin as she sleeps, his face is full of a sad, quiet love",
+  "movimiento": "Alei adjusts the blanket over Karin's shoulders",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "para ella, aceptando los restos de su atención a sabiendas",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, he looks at the map on the wall, then back at Karin, feeling the weight of his choice",
+  "movimiento": "Alei's gaze shifts between his dream and his reality",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "de que esa paz duraría únicamente hasta que el motor del coche",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "detalle",
+  "visual": "the window pane with rain drops, the street light outside casting a long shadow of a car on the wall",
+  "movimiento": "the shadow of the car moves slightly as if passing by",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "de Darío volviera a rugir al final de la calle.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, his expression turning bitter and resigned again, he knows this is temporary",
+  "movimiento": "Alei closes his eyes and leans his head back against the wall",
+  "importancia": 2,
+  "capitulo": 9
+ },
+ {
+  "texto": "Era un laberinto repetitivo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_general",
+  "visual": "the room in the early morning light, Alei sitting alone at his desk again, Karin is gone",
+  "movimiento": "slow pan across the empty room",
+  "importancia": 1,
+  "capitulo": 9
+ },
+ {
+  "texto": "y yo continuaba caminando por él con los ojos bien abiertos.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "primer_plano",
+  "visual": "alei@joven, close-up, looking directly at the camera with a gaze of painful awareness and quiet perseverance",
+  "movimiento": "Alei stares into the camera until the frame fades to black",
+  "importancia": 3,
+  "capitulo": 9
+ }
+]
