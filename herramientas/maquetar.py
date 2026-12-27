@@ -50,11 +50,10 @@ def main():
 \begin{document}
 \frontmatter\pagestyle{empty}
 \begin{titlepage}\centering\vspace*{2.2in}{\Huge """ + esc(titulo) + r"""\par}\vspace{0.6in}{\large\scshape """ + esc(autor) + r"""\par}\end{titlepage}
-\cleardoublepage
 \vspace*{\fill}{\small\noindent """ + esc(titulo) + r"""\\© 2027 """ + esc(autor) + r""". Todos los derechos reservados.\\[0.6em]
 Ninguna parte de esta obra puede reproducirse sin permiso escrito del autor.\\[0.6em]
 Esta es una obra de ficción. Los nombres, personajes y lugares son producto de la imaginación del autor.\par}
-\mainmatter\pagestyle{fancy}
+\cleardoublepage\mainmatter\pagestyle{fancy}
 """]
     for n, tit, paras in caps:
         tex.append(r"\chapter{" + esc(tit) + "}")
