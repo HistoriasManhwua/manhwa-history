@@ -1,4 +1,4 @@
-# Diagnóstico 2026-12-24 09:08 UTC
+# Diagnóstico 2026-12-27 22:28 UTC
 ## Modelos Gemini (generateContent)
 ```
 gemini-2.5-flash-preview-tts
@@ -84,7 +84,10 @@ imagen gemini-3-pro-image: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
-voz gemini-3.1-flash-tts-preview: 200 audio/l16; rate=24000; channels=1
+voz gemini-3.1-flash-tts-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
 voz gemini-2.5-flash-preview-tts: 200 audio/L16;codec=pcm;rate=24000
 voz gemini-2.5-pro-preview-tts: 429 {
   "error": {
@@ -95,32 +98,32 @@ voz gemini-2.5-pro-preview-tts: 429 {
 ```
 resource  used   remaining  total   refreshAt                  
 --------  -----  ---------  ------  -------------------------  
-GPU       0.00h  30.00h     30.00h  2026-12-26T00:00:00+00:00  
-TPU       0.00h  20.00h     20.00h  2026-12-26T00:00:00+00:00  
+GPU       5.03h  24.97h     30.00h  2027-01-02T00:00:00+00:00  
+TPU       0.00h  20.00h     20.00h  2027-01-02T00:00:00+00:00  
 ```
 ## Sonda GPU Kaggle
 ```
-Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/<usuario>/mh-sonda
+Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/<usuario>/mh-sonda
 
 [  1.0 min] <usuario>/mh-sonda has status "KernelWorkerStatus.QUEUED"
-[  5.1 min] <usuario>/mh-sonda has status "KernelWorkerStatus.COMPLETE"
+[ 24.2 min] <usuario>/mh-sonda has status "KernelWorkerStatus.COMPLETE"
 Downloading sonda.json to /tmp/sonda
 
 Output file downloaded to /tmp/sonda/sonda.json
 Kernel log downloaded to /tmp/sonda/mh-sonda.log 
 
   0%|          | 0.00/800 [00:00<?, ?B/s]
-100%|██████████| 800/800 [00:00<00:00, 5.65MB/s]
+100%|██████████| 800/800 [00:00<00:00, 6.32MB/s]
 
 {
  "kernel": "mh-sonda",
- "inicio": 1798103358.8891208,
+ "inicio": 1798410560.4677339,
  "estado_kaggle": "<usuario>/mh-sonda has status \"KernelWorkerStatus.COMPLETE\"",
- "minutos": 5.1,
+ "minutos": 24.2,
  "resultado": "ok"
 }
 {
- "inicio": 1798103614.3493235,
+ "inicio": 1798411971.6005642,
  "nvidia_smi": "name, memory.total [MiB]\nTesla T4, 15360 MiB\nTesla T4, 15360 MiB\n",
  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
  "torch": "2.11.0+cu130 True 2\n",
@@ -128,6 +131,6 @@ Kernel log downloaded to /tmp/sonda/mh-sonda.log
  "internet_hf": "HTTP/2 200 \n",
  "internet_pypi": "OK\n",
  "disco": "/dev/loop2       20G  104K   20G   1% /kaggle/working\noverlay         8.0T  5.6T  2.5T  70% /\n",
- "ram": "               total        used        free      shared  buff/cache   available\nMem:              31           1          25           0           5          30\n",
- "fin": 1798103626.2816668
+ "ram": "               total        used        free      shared  buff/cache   available\nMem:              31           1          25           0           4          30\n",
+ "fin": 1798411988.5390549
 }```
