@@ -40,6 +40,19 @@ if k:
     L.append(f"- Kaggle: {json.dumps(d, ensure_ascii=False)}")
 if os.path.exists("musica/CREDITO.txt"):
     L.append("\nMúsica (copiar en la descripción del vídeo):\n\n" + open("musica/CREDITO.txt", encoding="utf-8").read())
+# 28/12/2026: bloque listo para pegar en la descripción de YouTube, con el libro de la historia si ya está en Amazon
+_hist = esc.get("historia") or ""
+try:
+    _lib = json.load(open("canal/libro.json", encoding="utf-8")).get(_hist)
+except Exception:
+    _lib = None
+if _lib:
+    L.append("\nDescripción para YouTube (copiar y pegar):\n")
+    L.append(f"📖 Esta historia también es un libro: «{_lib['titulo']}», de {_lib['autor']}.\n"
+             f"Kindle: https://www.amazon.com/dp/{_lib['kindle']}\n"
+             f"Tapa blanda: https://www.amazon.com/dp/{_lib['tapa_blanda']}\n"
+             f"España: https://www.amazon.es/dp/{_lib['kindle']}\n\n"
+             "Las imágenes, la animación y la voz se crean con herramientas de inteligencia artificial a partir de un guion original.")
 if run:
     L.append(f"\nEjecución: https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{run}")
 ped = {}
