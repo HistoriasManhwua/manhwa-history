@@ -113,7 +113,7 @@
    "personajes": [],
    "lugar": "ciudad_universidad",
    "plano": "plano_general",
-   "visual": "the imposing red brick buildings of the university, long shadows, the black car parked in the foreground",
+   "visual": "the red brick buildings of the university campus seen from the street outside, outdoors, open evening sky, autumn trees, long shadows, one black vintage car parked at the curb in the foreground",
    "movimiento": "tilt up from the car to the top of the brick buildings",
    "importancia": 1,
    "capitulo": 9,
@@ -2026,12 +2026,10 @@
   },
   {
    "texto": "una mezcla de indignación y un dolor tan denso que ahogaba mi respiración.",
-   "personajes": [
-    "alei@joven"
-   ],
+   "personajes": [],
    "lugar": "departamento_alei",
    "plano": "detalle",
-   "visual": "Detail shot of Alei's hand pressing a metal doorbell button outside a wooden door, warm brass reflections, faint yellow hallway light",
+   "visual": "close-up of a metal doorbell button and brass apartment number on a wooden apartment door, dim warm yellow hallway light, no people",
    "movimiento": "Static shot of finger pressing doorbell, slight camera shake upon press",
    "importancia": 2,
    "capitulo": 11,
@@ -2371,7 +2369,7 @@
    ],
    "lugar": "departamento_alei",
    "plano": "primer_plano",
-   "visual": "1girl, Karin with eyes shut tight, tears pooling under dark lashes, expression of deep remorse and resignation",
+   "visual": "1girl, solo, close-up of one single face, Karin with eyes shut tight, one tear on her cheek, deep remorse, simple dim room background",
    "movimiento": "Slow push-in on Karin's closed eyes as a tear leaks down",
    "importancia": 2,
    "capitulo": 11,

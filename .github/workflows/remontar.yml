@@ -30,6 +30,7 @@ jobs:
           echo "run=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['run'])")" >> $GITHUB_OUTPUT
           echo "kernel=$(python -c "import json;print(json.load(open('remontar/pedido.json')).get('kernel',''))")" >> $GITHUB_OUTPUT
           echo "voz=$(python -c "import json;print(str(json.load(open('remontar/pedido.json')).get('voz',True)).lower())")" >> $GITHUB_OUTPUT
+          echo "rehacer=$(python -c "import json;print(','.join(json.load(open('remontar/pedido.json')).get('rehacer',[])))")" >> $GITHUB_OUTPUT
       - name: Medios de Kaggle de la ejecución anterior
         run: |
           T="trabajos/${{ steps.p.outputs.id }}"; mkdir -p $T/medios /tmp/k /tmp/v
@@ -45,6 +46,25 @@ jobs:
             gh run download ${{ steps.p.outputs.run }} -n voz -D /tmp/v --repo ${{ github.repository }}; cp -r /tmp/v/. $T/
           fi
           ls $T $T/medios | head -30
+      - name: Quitar las escenas que hay que rehacer
+        if: steps.p.outputs.rehacer != ''
+        run: |
+          # 28/12/2026: escenas con fallos (viñetas sin sentido, personaje repetido); se rehacen con el «visual» nuevo de escenas.json
+          T="trabajos/${{ steps.p.outputs.id }}"; mkdir -p "$T/eliminar"
+          for e in $(echo "${{ steps.p.outputs.rehacer }}" | tr ',' ' '); do
+            for f in "$T/medios/imagenes/$e.png" "$T/medios/imagenes/${e}_prof.png" "$T/medios/imagenes/$e.json" "$T/medios/clips/$e.mp4"; do
+              [ -f "$f" ] && mv "$f" "$T/eliminar/" && echo "fuera: $f"
+            done
+          done
+      - uses: ./.github/acciones/preparar-ia
+        if: steps.p.outputs.rehacer != ''
+      - name: Rehacer escenas (CPU)
+        if: steps.p.outputs.rehacer != ''
+        env: { SOLO_ESCENAS: "${{ steps.p.outputs.rehacer }}" }
+        run: |
+          T="trabajos/${{ steps.p.outputs.id }}"
+          bash herramientas/ejecutar.sh python pasos/imagenes.py escenas "$T"
+          for e in $(echo "${{ steps.p.outputs.rehacer }}" | tr ',' ' '); do ls -la "$T/medios/imagenes/$e.png"; done
       - name: Instalar
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
