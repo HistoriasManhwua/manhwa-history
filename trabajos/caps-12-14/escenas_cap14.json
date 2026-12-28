@@ -1,0 +1,854 @@
+[
+ {
+  "texto": "Regresé a la capital un martes de otoño por compromisos de la empresa.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1boy, alei@adulto, handsome mature man, 35 years old, wearing long black wool coat over grey turtleneck, standing near the glass entrance of a modern shopping mall, city autumn street visible outside through windows, soft daylight, high quality anime manhwa style",
+  "movimiento": "slow pan right tracking Alei walking calmly into the brightly lit mall entrance",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Hacía más de diez años que no caminaba por aquellas calles,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, mature man walking past glossy storefronts, contemplative calm expression, long black coat, hands in pockets, indoor mall lighting with warm shop displays background",
+  "movimiento": "medium tracking shot following Alei in profile as he walks at a measured pace",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "pero el olor a humedad mezclado con el humo de la ciudad continuaba intacto.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up face, calm dark brown eyes looking slightly upward, defined jawline, short neat black hair, subtle reflection of city lights on the glass behind him",
+  "movimiento": "slow push-in shot focusing on Alei's serene expression",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Tenía un par de horas libres antes de mi siguiente reunión con los inversores",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of Alei's hand checking a silver wristwatch on his wrist, wearing black wool coat sleeve, polished glossy mall floor background with soft reflections",
+  "movimiento": "tilt up slightly from the silver watch to Alei's coat pocket",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "y decidí entrar a un centro comercial cercano para buscar un café.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "wide view of a spacious modern shopping mall interior, glossy floors, fluorescent lighting, shoppers walking in background, 1boy alei@adulto in black coat walking gracefully in middle ground",
+  "movimiento": "wide static shot as crowds move gently around Alei",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "El ruido de la multitud, el brillo desmedido de los cristales",
+  "personajes": [],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "bright modern retail shop windows, glass displays with fashion mannequins, bright fluorescent indoor lighting, blurred blurred shoppers passing by, cinematic bokeh",
+  "movimiento": "slow pan left across the glowing glass storefronts",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "y las luces fluorescentes me resultaban ajenos",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "sobre_hombro",
+  "visual": "over the shoulder view of 1boy alei@adulto looking out at the sprawling multi-level shopping complex, bright ambient lights, peaceful stance",
+  "movimiento": "camera holds steady over shoulder as distant shoppers move",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "comparados con la tranquilidad de mi vida en el extranjero.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, face close up, slight nostalgic yet confident smile, calm brown eyes looking straight ahead, soft golden store lighting accentuating features",
+  "movimiento": "slow zoom in to his calm, mature eyes",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Sin embargo, había algo extrañamente familiar",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, stopping his walk in the middle of the corridor, turning his head slightly, curious soft gaze, black wool coat, neat black hair",
+  "movimiento": "Alei pauses mid-step, head turning gently to the side",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "en el murmullo constante de la gente pasando de largo.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1boy alei@adulto standing still in the center of the busy hallway, blurred pedestrians walking past him on both sides, focused light on Alei",
+  "movimiento": "slow motion blur of pedestrians around static Alei",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Caminaba despacio, con las manos en los bolsillos de mi abrigo de lana oscura,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, walking slowly along clothing store windows, hands inside black coat pockets, relaxed confident posture, side profile shot",
+  "movimiento": "side tracking camera moving parallel with Alei's steps",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "observando los escaparates sin verdadera atención.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, low angle face shot looking idly at store signs, calm neutral expression, soft indoor overhead illumination",
+  "movimiento": "slow camera tilt up following his subtle head movement",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Al pasar frente a una tienda de ropa sencilla,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "clothing shop entrance with neatly arranged racks of clothes, simple grey and white decor, 1boy alei@adulto stepping into frame outside the shop window",
+  "movimiento": "pan right following Alei as he comes to a complete halt near the shop display",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "un tono de voz familiar detuvo mis pasos durante un segundo.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, surprise micro-expression, eyes opening slightly wider, head turning sharply towards the voice, dark brown eyes locked onto something off-screen",
+  "movimiento": "fast subtle push-in onto Alei's face as he freezes",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "No fue un grito ni una llamada dirigida a mí;",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, standing still outside the retail store, listening intently, hands still in pockets, dark wool coat",
+  "movimiento": "camera holds on Alei while background crowd blurs out",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "fue simplemente el murmullo de alguien doblando prendas sobre un mostrador.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of delicate female hands neatly folding a simple blue sweater on a wooden display table, silver staff name tag visible nearby",
+  "movimiento": "hands carefully smooth out the fabric of the folded clothes",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Me giré despacio y la vi.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "sobre_hombro",
+  "visual": "over Alei's shoulder looking into the store, 1girl karin@adulto visible standing by a clothing rack ten meters away",
+  "movimiento": "slow focus shift from Alei's shoulder to Karin in the distance",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Karin estaba a unos diez metros de distancia.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1girl, karin@adulto, beautiful mature woman, 35 years old, simple grey staff cardigan over white blouse, long dark brown hair in low ponytail, standing inside clothing store, mild tired expression",
+  "movimiento": "slow zoom in toward Karin standing inside the shop interior",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Llevaba un cárdigan gris sencillo de la tienda,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, medium shot, wearing simple grey shop staff cardigan, white buttoned blouse, long straight dark brown hair gathered in low ponytail, looking down at clothing stack",
+  "movimiento": "camera slowly tilts down from her face to her clothes",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "una placa metálica con su nombre prendida en el pecho",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "extreme close up of small metallic staff name tag pinned on grey cardigan reading 'Karin', neat fabric texture",
+  "movimiento": "subtle push-in on the metallic name tag reflection",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "y el cabello oscuro recogido en una coleta baja,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, side view, dark brown hair held in a loose low ponytail with a simple band, soft side bangs framing her neck",
+  "movimiento": "slow horizontal pan showing the side profile of her hair and neck",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "dejando al descubierto la fragilidad de su cuello.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, close up of her slender neck and jawline, delicate facial features, subtle weariness around collarbone area, realistic warm shop lights",
+  "movimiento": "slow upward camera tilt to her face",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "Su rostro, aunque conservaba los rasgos delicados que me desvelaron durante la juventud,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, close up face shot, delicate fine features, large brown eyes, long eyelashes, gentle mature beauty, faint nostalgic aesthetic",
+  "movimiento": "slow camera push-in on Karin's delicate face",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "mostraba el peso sutil del cansancio diario.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, face close up, subtle dark circles under large brown eyes, tired gentle expression, quiet sadness around lips",
+  "movimiento": "camera holds still on her tired gentle gaze",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "En sus ojos ya no estaba la chispa caprichosa de los años universitarios,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, macro eye close up, dark brown iris reflecting distant mall fluorescent lights, lack of youthful playfulness, calm quiet gaze",
+  "movimiento": "slow zoom into her brown iris",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "sino la paciencia contenida de quien lleva años sacando adelante una vida en solitario.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, standing calmly behind display table, hands resting on wooden counter, quiet resilience in posture, shop background",
+  "movimiento": "slow pull-back revealing her posture of quiet strength",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Por un instante, el brillo artificial del centro comercial desapareció",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, face close up, eyes slowly blinking, soft focus background turning into misty green light fade transition",
+  "movimiento": "background blurs completely into dreamlike mist while Alei stays focused",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "y sentí el olor a pino mojado del río de Gul,",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "plano_general",
+  "visual": "FLASHBACK MEMORY: 1boy, alei@nino, 9 years old child, short soft black hair, white t-shirt, standing near crystal clear river in Gul under poplar trees, misty golden afternoon light, rain drops on green leaves",
+  "movimiento": "slow pan over the misty riverbank trees",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "la cinta roja que llevaba a los nueve años",
+  "personajes": [
+   "karin@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "FLASHBACK MEMORY: 1girl, karin@nino, 9 years old child, cute laughing face, long straight dark brown hair tied with bright red ribbon fluttering in wind, yellow sundress",
+  "movimiento": "slow push-in on the red ribbon fluttering in the river breeze",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "y el sonido seco de su puerta cerrándose aquella noche en el descansillo.",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "FLASHBACK MEMORY: 1boy, alei@joven, 21 years old, dark navy sweater, standing alone in dim hallway of apartment under cold night light, closed apartment door in front of him",
+  "movimiento": "slow camera zoom back from the closed door",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Ella levantó la vista mientras acomodaba un jersey sobre la mesa de exhibición.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, lifting her head slowly from folding clothes, dark brown eyes turning toward shop entrance, cardigan",
+  "movimiento": "Karin smoothly raises her head and eyes up",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Nuestros ojos se cruzaron en medio del bullicio de los transeúntes.",
+  "personajes": [
+   "alei@adulto",
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "wide shot, eye contact across 10 meters, 1boy alei@adulto in black coat outside shop, 1girl karin@adulto inside shop, bustling mall crowd moving between them in soft focus",
+  "movimiento": "dolly shot pulling back maintaining line of sight between Alei and Karin",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "No hubo sobresaltos teatrales ni gestos dramáticos.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, frozen in place, holding sweater, steady quiet expression, brown eyes focused directly on camera, subtle lighting",
+  "movimiento": "camera completely still, captured in quiet silence",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "El tiempo pareció detenerse en ese breve espacio que nos separaba.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, medium shot standing firm and tall, black coat, calm serene posture, crowded mall background frozen in slow motion blur",
+  "movimiento": "slow floating camera motion around Alei",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Karin se quedó inmóvil, con la prenda a medio doblar entre las manos.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "close up of Karin's hands holding blue folded sweater mid-air above wooden table, fingers trembling slightly",
+  "movimiento": "slight micro-tremble in hands holding the cloth",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Vi cómo sus ojos marrones se abrían ligeramente al reconocerme;",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, close up face, eyes widening in sudden recognition, lips parting slightly, emotional shock mixed with nostalgic realization",
+  "movimiento": "slow push-in on Karin's eyes expanding",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "recorrió con la mirada mi postura erguida,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, handsome mature man, 35 years old, standing tall with posture of confidence, charcoal coat over grey turtleneck, calm confident gaze",
+  "movimiento": "camera tilts up from his feet to his calm face",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "el abrigo impecable y la serenidad que rodeaba mi figura.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up of face and shoulder, sharp jawline, short neat black hair, serene peaceful aura, soft warm ambient sunlight from window",
+  "movimiento": "slow pan around his confident serene profile",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Fue una mirada cargada de memorias,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, close up face, tear glistening faintly in corner of brown eyes, melancholic nostalgic gaze, delicate features",
+  "movimiento": "slow zoom in to her emotional gaze",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "pero sobre todo, de un entendimiento tardío y definitivo.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, sad accepting smile forming on her lips, quiet resignation, mature woman, grey cardigan",
+  "movimiento": "Karin slowly exhales, soft smile of acceptance appearing",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "En esa fracción de segundo, comprendí lo que ella estaba pensando.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up, thoughtful understanding eyes, soft lighting, calm mature expression",
+  "movimiento": "camera holds steady on Alei's perceptive gaze",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Supo, sin necesidad de una sola palabra,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, looking across at Alei from shop interior, quiet understanding face, low ponytail",
+  "movimiento": "slow pan right across store interior",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "que el chico que solía esperarla horas bajo la lluvia en el pueblo,",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "gul_parada_autobus",
+  "plano": "plano_general",
+  "visual": "FLASHBACK MEMORY: 1boy, alei@joven, 21 years old, wearing navy blue sweater soaked with rain, standing alone at rural bus stop under warm orange street lamp at night",
+  "movimiento": "slow camera zoom on young Alei standing in the heavy rain",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "el estudiante que perdonaba sus ausencias",
+  "personajes": [
+   "alei@joven"
+  ],
+  "lugar": "departamento_alei",
+  "plano": "plano_medio",
+  "visual": "FLASHBACK MEMORY: 1boy, alei@joven, student room, sitting at desk with computer screen glow, patient lonely expression",
+  "movimiento": "slow push-in on student Alei at his wooden desk",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "y volvía una y otra vez sin importar las cicatrices,",
+  "personajes": [
+   "alei@joven",
+   "karin@joven"
+  ],
+  "lugar": "cafeteria_ciudad",
+  "plano": "plano_medio",
+  "visual": "FLASHBACK MEMORY: 1boy alei@joven sitting across coffee table from 1girl karin@joven, forgiving gentle gaze, warm lighting",
+  "movimiento": "camera pans slowly between young Alei and young Karin",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "ya no existía para ella.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up face, complete inner strength, peaceful dark eyes, neat swept back black hair, modern mall background",
+  "movimiento": "slow push-in on Alei's serene mature expression",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Aquel lazo invisible que durante tanto tiempo me mantuvo atado",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, standing free in middle of mall hallway, tall posture, wool coat slightly moving with breeze",
+  "movimiento": "slow orbit shot around Alei standing centered",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "a sus pasos se había disuelto hacía años.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, viewed through glass storefront window, slightly blurred reflection of mall lights separating them, mature face",
+  "movimiento": "camera pans smoothly across glass reflections overlaying Karin",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "En sus ojos vi un pesar amargo pero resignado,",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, extreme close up of eyes, bittersweet teary gaze, silent acceptance of past choices",
+  "movimiento": "slow zoom into Karin's emotional eyes",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "la certeza de quien comprende que algunas oportunidades se pierden para siempre",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, lowering her head slightly, holding cardigan, soft melancholic light in shop interior",
+  "movimiento": "Karin slowly tilts her chin down in quiet realization",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "cuando no se valora a quien las ofrece.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "sobre_hombro",
+  "visual": "over Karin's shoulder looking out at Alei standing far away in the bright clean mall corridor",
+  "movimiento": "camera holds on distant figure of Alei through Karin's perspective",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "No me acerqué al mostrador ni esperé a que ella hablara.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, standing outside shop, quiet dignity, hands in coat pockets, tall posture",
+  "movimiento": "camera remains steady on Alei's unmoving dignified stance",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Le dediqué una inclinación de cabeza muy leve",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, nodding head down very slightly with polite respectful grace, calm eyes",
+  "movimiento": "Alei performs a subtle respectful nod of his head",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "y una sonrisa honesta, desprovista de cualquier rastro de rencor o frialdad.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up face, faint genuine gentle smile, dark brown eyes filled with warmth and peaceful closure, fair skin",
+  "movimiento": "soft push-in as a serene smile touches his lips",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Le deseé en silencio lo mejor:",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, face close up, eyes looking softly toward Karin, gentle facial lighting",
+  "movimiento": "slow camera tilt up slightly",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "le deseé paz, salud para su hija",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1girl, karin@adulto, standing in shop, soft peaceful backlight framing her ponytail, gentle tired smile responding",
+  "movimiento": "slow zoom out from Karin standing inside shop",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "y que la vida le fuera leve en sus días difíciles.",
+  "personajes": [
+   "karin@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1girl, karin@adulto, close up face, calm breath out, tears dried, peaceful acceptance, shop lighting",
+  "movimiento": "Karin softly nods back in silent farewell",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Había dejado de amarla hacía mucho tiempo,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, profile view, calm expression, turning body away from the shop entrance",
+  "movimiento": "Alei smoothly turns his shoulders away from the store",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "pero el respeto por el niño",
+  "personajes": [
+   "alei@nino"
+  ],
+  "lugar": "gul_rio",
+  "plano": "primer_plano",
+  "visual": "FLASHBACK MEMORY: 1boy, alei@nino, 9 years old child, gentle calm face, plain white t-shirt, looking up with innocent brown eyes, soft river daylight",
+  "movimiento": "slow upward pan on young Alei's innocent face",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "de nueve años que fui me impedía guardarle amargura.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, mature man, gentle respectful look, turning back to walk away, black wool coat collar",
+  "movimiento": "camera turns alongside Alei as he turns completely",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Me di la vuelta y continué mi camino hacia la salida del centro comercial.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "wide shot, 1boy alei@adulto walking away down the wide mall promenade, back to camera, black wool coat moving rhythmically, glass storefronts lining path",
+  "movimiento": "wide tracking shot following Alei from behind as he walks steadily away",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "El eco de mis pasos firmes sobre el suelo pulido",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "detalle",
+  "visual": "low angle shot of Alei's dark polished dress shoes stepping firmly on glossy light-reflecting mall floor tiles",
+  "movimiento": "low tracking shot moving parallel to his confident steps",
+  "importancia": 1,
+  "capitulo": 14
+ },
+ {
+  "texto": "me devolvió a la realidad del presente.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, medium back view walking toward bright sunlight streaming through exit doors, upright confident posture",
+  "movimiento": "slow camera push-in following Alei toward the sunlit entrance",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "No volví la cabeza en ningún momento.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, side profile while walking forward, head held high, calm steadfast eyes looking strictly ahead",
+  "movimiento": "camera tracks alongside his steady profile as he keeps moving",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "Nunca volví a enamorarme de nadie más, no por despecho ni por tristeza,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_general",
+  "visual": "FUTURE / PRESENT: 1boy, alei@adulto, handsome mature successful CEO, 35 years old, charcoal suit, standing in modern high-tech office with panoramic window skyline view at golden sunset",
+  "movimiento": "slow pan right across high-rise window view showing sunset metropole",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "sino porque aprendí a habitar mi propia vida con una plenitud absoluta",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "plano_medio",
+  "visual": "1boy, alei@adulto, standing calmly near window in tech office, silver watch, arms crossed loosely, serene confident expression overlooking city skyline",
+  "movimiento": "slow push-in on Alei looking content out the window",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "que no exigía la presencia de nadie para estar completa.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "sede_tecnologica",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up face, ultimate inner peace and self-fulfillment, warm golden sunset light casting soft glow on defined face features",
+  "movimiento": "camera holds on his face of complete fulfillment",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Mi destino nunca fue ser el refugio de Karin,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "sobre_hombro",
+  "visual": "over Alei's shoulder approaching the glass exit doors of the mall, bright outdoor light ahead",
+  "movimiento": "camera moves forward past his shoulder toward bright doors",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "sino aprender a no perderme a mí mismo intentando salvar a los demás.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "primer_plano",
+  "visual": "1boy, alei@adulto, close up face turning slightly toward the fresh breeze near exit doors, serene deep dark brown eyes",
+  "movimiento": "slow push-in capturing profound maturity in his gaze",
+  "importancia": 3,
+  "capitulo": 14
+ },
+ {
+  "texto": "Al cruzar las puertas de cristal hacia el aire fresco de la tarde,",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1boy alei@adulto stepping through automatic glass sliding doors into autumn city afternoon light, black coat blowing gently in outdoor wind",
+  "movimiento": "Alei steps out into the crisp afternoon air, glass doors opening smoothly",
+  "importancia": 2,
+  "capitulo": 14
+ },
+ {
+  "texto": "supe que finalmente todo estaba en su lugar.",
+  "personajes": [
+   "alei@adulto"
+  ],
+  "lugar": "centro_comercial",
+  "plano": "plano_general",
+  "visual": "1boy, alei@adulto, full figure shot walking down autumn city street outside mall, bright golden sun rays filtering through yellow trees, peaceful poetic closure",
+  "movimiento": "slow camera tilt up toward the sky as Alei walks away into the bright golden light",
+  "importancia": 3,
+  "capitulo": 14
+ }
+]
