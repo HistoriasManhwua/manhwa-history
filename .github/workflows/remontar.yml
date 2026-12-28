@@ -71,7 +71,7 @@ jobs:
           pip install -q numpy opencv-python-headless pillow
           if [ "${{ steps.p.outputs.voz }}" = "true" ]; then
             pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-            pip install -q "kokoro>=0.9" soundfile faster-whisper
+            pip install -q "kokoro>=0.9" soundfile faster-whisper scipy
           fi
       - name: Narración nueva
         if: steps.p.outputs.voz == 'true'

@@ -265,7 +265,7 @@ def main():
     if a.musica and os.path.exists(a.musica):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-stream_loop", "-1", "-i", a.musica,
                         "-filter_complex",
-                        f"[0:a]aresample=48000,apad,atrim=0:{dur:.3f},asplit=2[v][sc];"
+                        f"[0:a]aresample=48000,adeclick=w=40:o=50:t=2,apad,atrim=0:{dur:.3f},asplit=2[v][sc];"
                         f"[1:a]aresample=48000,volume=0.16,afade=t=in:d=3,afade=t=out:st={max(0, dur-4):.2f}:d=4[m0];"
                         f"[m0][sc]sidechaincompress=threshold=0.02:ratio=6:attack=40:release=600[m];"
                         f"[v][m]amix=inputs=2:duration=first:normalize=0,atrim=0:{dur:.3f},"
@@ -273,7 +273,7 @@ def main():
                         "-map", "[o]", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", mezcla], check=True)
     else:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", audio, "-af",
-                        f"apad,atrim=0:{dur:.3f},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,aformat=channel_layouts=stereo",
+                        f"adeclick=w=40:o=50:t=2,apad,atrim=0:{dur:.3f},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,aformat=channel_layouts=stereo",
                         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", mezcla], check=True)
 
     # 3. vídeo final horizontal con subtítulos

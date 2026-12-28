@@ -89,6 +89,22 @@ def gemini_tts(texto, registro):
     raise RuntimeError("Gemini TTS no disponible")
 
 
+def chasquidos(pcm, sr=SR):
+    """28/12/2026 (Adrian: «suena como rayado, como una radio vieja»): Gemini a veces mete tramos con crujidos.
+    Se detectan como impulsos en la banda alta (curtosis > 55 en ventanas de 0,1 s, 3 o más en 1 s). Devuelve sus segundos."""
+    from scipy.signal import butter, sosfilt
+    h = sosfilt(butter(6, 3000, "hp", fs=sr, output="sos"), pcm)
+    n = int(sr * 0.1); fr = len(h) // n
+    if fr < 3: return []
+    H = h[:fr * n].reshape(fr, n)
+    k = ((H - H.mean(1, keepdims=True)) ** 4).mean(1) / (H.var(1) ** 2 + 1e-12)
+    mal, res, i = k > 55, [], 0
+    while i < fr:
+        if mal[i] and mal[i:i + 10].sum() >= 3: res.append(round(i / 10, 1)); i += 10
+        else: i += 1
+    return res
+
+
 def bloques(escenas, max_chars=2400):
     """Agrupa escenas consecutivas del mismo capítulo en bloques de lectura."""
     res, cur, n = [], [], 0
@@ -181,8 +197,13 @@ def via_gemini(escenas, adir, registro):
             fin = t[-1][1] + 0.6
             if len(pcm) / SR - fin > 1.0:
                 pcm = pcm[:int(fin * SR)]
-            if ac >= 0.85:
+            ch = chasquidos(pcm)
+            if ac >= 0.85 and not ch:
                 break
+            if ch and ac >= 0.85:
+                print(f"bloque {bi}: crujidos en {ch} s, pido otra lectura", flush=True)
+                registro["crujidos"] = registro.get("crujidos", 0) + 1
+                continue
             print(f"bloque {bi}: alineación baja ({ac:.0%}), pido otra lectura", flush=True)
             registro["relecturas"] = registro.get("relecturas", 0) + 1
         if ac < 0.7:

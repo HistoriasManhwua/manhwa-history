@@ -151,7 +151,7 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9" soundfile faster-whisper numpy
+          pip install -q "kokoro>=0.9" soundfile faster-whisper numpy scipy
       - name: Narración y tiempos
         run: bash herramientas/ejecutar.sh python pasos/voz.py "trabajos/${{ needs.guion.outputs.id }}"
       - uses: actions/upload-artifact@v4

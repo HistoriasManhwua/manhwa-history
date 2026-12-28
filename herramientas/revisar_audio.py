@@ -83,6 +83,16 @@ for k in range(1, len(bl)):
     if bl[k - 1] > 0 and abs(20 * np.log10(bl[k] / bl[k - 1])) > 4.5:
         probs.append((k * 20, 'salto de volumen', f'{20 * np.log10(bl[k] / bl[k - 1]):+.1f} dB respecto a los 20 s anteriores', '', ''))
 
+# crujidos (como una radio vieja): impulsos en la banda alta
+from scipy.signal import butter, sosfilt
+hh = sosfilt(butter(6, 3000, 'hp', fs=sr, output='sos'), d)
+nn = int(sr * 0.1); fr = len(hh) // nn; H = hh[:fr * nn].reshape(fr, nn)
+ku = ((H - H.mean(1, keepdims=True)) ** 4).mean(1) / (H.var(1) ** 2 + 1e-12)
+mal, i = ku > 55, 0
+while i < fr:
+    if mal[i] and mal[i:i + 10].sum() >= 3:
+        probs.append((i / 10, 'crujido (suena rayado)', f'{int(mal[i:i + 10].sum())} impulsos en 1 s', '', '')); i += 10
+    else: i += 1
 probs.sort()
 L = [f'# Revisión de audio · {ID} · {TAG}', '',
      f'Coincidencia del audio con el guion: **{iguales / max(1, len(guion)):.0%}** ({len(guion)} palabras en el guion, {len(oido)} oídas).',

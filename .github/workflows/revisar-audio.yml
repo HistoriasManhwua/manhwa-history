@@ -16,7 +16,7 @@ jobs:
         with: { python-version: '3.11' }
       - run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
-          pip install -q faster-whisper soundfile numpy
+          pip install -q faster-whisper soundfile numpy scipy
       - name: Revisar
         run: |
           for p in ${{ inputs.videos }}; do python herramientas/revisar_audio.py "${p%%=*}" "${p#*=}" || echo "fallo en $p"; done
