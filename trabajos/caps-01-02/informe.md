@@ -27,7 +27,7 @@ España: https://www.amazon.es/dp/B0HXZZLTHP
 
 Las imágenes, la animación y la voz se crean con herramientas de inteligencia artificial a partir de un guion original.
 
-Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52368083544
+Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52392185397
 
 Modelo de imagen: cagliostrolab/animagine-xl-3.1 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), Depth Anything V2 Small (Apache 2.0), Wan 2.2 TI2V-5B (Apache 2.0). Detalle de licencias en el README.
 - Animación Wan (GPU 0): 20 clips, media 747 s por clip (832x480, 30 pasos)
