@@ -1,0 +1,15 @@
+{
+ "id": "caps-12-14",
+ "historia": "01-alei-y-karin",
+ "capitulos": [
+  12,
+  13,
+  14
+ ],
+ "gancho": false,
+ "motor_imagen": "kaggle",
+ "modelo_imagen": "cagliostrolab/animagine-xl-3.1",
+ "animar": "importantes",
+ "musica": "auto",
+ "canal": false
+}
