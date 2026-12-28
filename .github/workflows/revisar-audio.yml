@@ -1,0 +1,26 @@
+name: Revisar audio (transcripción contra el guion)
+on:
+  workflow_dispatch:
+    inputs:
+      videos: { description: 'pares id=tag separados por espacios', default: 'caps-09-11=video-caps-09-11-r7' }
+permissions: { contents: write }
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q faster-whisper soundfile numpy
+      - name: Revisar
+        run: |
+          for p in ${{ inputs.videos }}; do python herramientas/revisar_audio.py "${p%%=*}" "${p#*=}" || echo "fallo en $p"; done
+      - name: Guardar informes
+        run: |
+          git config user.name manhwa-bot; git config user.email bot@users.noreply.github.com
+          git add informes/audio_*.md && git commit -qm "Revisión de audio" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done || true
