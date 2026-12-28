@@ -18,7 +18,16 @@ Licensed under Creative Commons: By Attribution 4.0 License
 http://creativecommons.org/licenses/by/4.0/
 
 
-Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52117283935
+Descripción para YouTube (copiar y pegar):
+
+📖 Esta historia también es un libro: «La persona que nunca pude olvidar», de Adrian Sánchez.
+Kindle: https://www.amazon.com/dp/B0HXZZLTHP
+Tapa blanda: https://www.amazon.com/dp/B0HXZT6TS5
+España: https://www.amazon.es/dp/B0HXZZLTHP
+
+Las imágenes, la animación y la voz se crean con herramientas de inteligencia artificial a partir de un guion original.
+
+Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52357385986
 
 Modelo de imagen: cagliostrolab/animagine-xl-3.1 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), Depth Anything V2 Small (Apache 2.0), Wan 2.2 TI2V-5B (Apache 2.0). Detalle de licencias en el README.
 - Animación Wan (GPU 0): 18 clips, media 751 s por clip (832x480, 30 pasos)
