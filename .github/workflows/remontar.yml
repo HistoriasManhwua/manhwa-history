@@ -53,7 +53,7 @@ jobs:
           T="trabajos/${{ steps.p.outputs.id }}"; mkdir -p "$T/eliminar"
           for e in $(echo "${{ steps.p.outputs.rehacer }}" | tr ',' ' '); do
             for f in "$T/medios/imagenes/$e.png" "$T/medios/imagenes/${e}_prof.png" "$T/medios/imagenes/$e.json" "$T/medios/clips/$e.mp4"; do
-              [ -f "$f" ] && mv "$f" "$T/eliminar/" && echo "fuera: $f"
+              if [ -f "$f" ]; then mv "$f" "$T/eliminar/" && echo "fuera: $f"; fi
             done
           done
       - uses: ./.github/acciones/preparar-ia
