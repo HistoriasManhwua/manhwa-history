@@ -30,6 +30,7 @@ jobs:
           echo "run=$(python -c "import json;print(json.load(open('remontar/pedido.json'))['run'])")" >> $GITHUB_OUTPUT
           echo "kernel=$(python -c "import json;print(json.load(open('remontar/pedido.json')).get('kernel',''))")" >> $GITHUB_OUTPUT
           echo "voz=$(python -c "import json;print(str(json.load(open('remontar/pedido.json')).get('voz',True)).lower())")" >> $GITHUB_OUTPUT
+          echo "run_voz=$(python -c "import json;d=json.load(open('remontar/pedido.json'));print(d.get('run_voz') or d['run'])")" >> $GITHUB_OUTPUT
           echo "rehacer=$(python -c "import json;print(','.join(json.load(open('remontar/pedido.json')).get('rehacer',[])))")" >> $GITHUB_OUTPUT
       - name: Medios de Kaggle de la ejecución anterior
         run: |
@@ -43,7 +44,7 @@ jobs:
             cp -r /tmp/k/. $T/medios/
           fi
           if [ "${{ steps.p.outputs.voz }}" != "true" ]; then
-            gh run download ${{ steps.p.outputs.run }} -n voz -D /tmp/v --repo ${{ github.repository }}; cp -r /tmp/v/. $T/
+            gh run download ${{ steps.p.outputs.run_voz }} -n voz -D /tmp/v --repo ${{ github.repository }}; cp -r /tmp/v/. $T/
           fi
           ls $T $T/medios | head -30
       - name: Quitar las escenas que hay que rehacer
@@ -77,7 +78,6 @@ jobs:
         if: steps.p.outputs.voz == 'true'
         run: bash herramientas/ejecutar.sh python pasos/voz.py "trabajos/${{ steps.p.outputs.id }}"
       - uses: actions/upload-artifact@v4
-        if: steps.p.outputs.voz == 'true'
         with:
           name: voz
           path: |
@@ -105,4 +105,12 @@ jobs:
           echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > "$T/enlace_release.txt"
           git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
           git add "$T/informe.md" "$T/enlace_release.txt" "$T/tiempos.json" && git commit -qm "Remontado: ${{ steps.p.outputs.id }}" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Revisar el audio (crujidos, frases que faltan o sobran, silencios)
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          pip install -q faster-whisper soundfile numpy scipy
+          python herramientas/revisar_audio.py "${{ steps.p.outputs.id }}" "video-${{ steps.p.outputs.id }}-r${{ github.run_number }}"
+          git add informes/audio_*.md && git commit -qm "Revisión de audio: ${{ steps.p.outputs.id }}" || true
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
