@@ -1,0 +1,45 @@
+name: Unir las partes en el vídeo completo
+# Junta los últimos vídeos de cada parte (trabajos/<id>/enlace_release.txt) en un solo vídeo, con capítulos para YouTube.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  unir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar las partes
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          mkdir -p /tmp/u && : > /tmp/u/lista.txt && : > /tmp/u/tags.txt
+          for id in $(python -c "import json;print(' '.join(json.load(open('remontar/unir.json'))['partes']))"); do
+            tag=$(basename "$(cat trabajos/$id/enlace_release.txt)"); echo "$id $tag" >> /tmp/u/tags.txt
+            gh release download "$tag" -p video.mp4 -D /tmp/u/$id --repo ${{ github.repository }}
+            echo "file '/tmp/u/$id/video.mp4'" >> /tmp/u/lista.txt
+          done
+          cat /tmp/u/tags.txt
+      - name: Unir y capítulos
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          cfg = json.load(open('remontar/unir.json'))
+          t, cap = 0.0, []
+          for id_, nombre in zip(cfg['partes'], cfg['titulos']):
+              d = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'/tmp/u/{id_}/video.mp4']).decode())
+              m, s = divmod(int(t), 60); h, m = divmod(m, 60)
+              cap.append((f'{h}:{m:02d}:{s:02d}' if h else f'{m}:{s:02d}') + ' ' + nombre); t += d
+          open('/tmp/u/capitulos.txt', 'w').write('\n'.join(cap) + '\n')
+          print('\n'.join(cap)); print('total', round(t / 60, 1), 'min')
+          PY
+          ffmpeg -v error -f concat -safe 0 -i /tmp/u/lista.txt -c copy -movflags +faststart /tmp/u/completo.mp4
+          ls -la /tmp/u/completo.mp4
+      - name: Publicar
+        run: |
+          TAG="video-completo-r${{ github.run_number }}"
+          { echo "Vídeo completo: $(python -c "import json;print(json.load(open('remontar/unir.json'))['nombre'])")"; echo; echo "Capítulos (para la descripción de YouTube):"; echo; cat /tmp/u/capitulos.txt; echo; echo "Partes usadas:"; cat /tmp/u/tags.txt; } > /tmp/u/notas.md
+          gh release create "$TAG" /tmp/u/completo.mp4 /tmp/u/capitulos.txt --repo ${{ github.repository }} --title "Vídeo completo" --notes-file /tmp/u/notas.md
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > remontar/enlace_completo.txt
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add remontar/enlace_completo.txt && git commit -qm "Vídeo completo publicado" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -7,6 +7,7 @@ on:
     paths: ["remontar/pedido.json"]
 permissions:
   contents: write
+  actions: write
 concurrency: { group: remontar, cancel-in-progress: false }
 env:
   PY: "3.11"
@@ -114,3 +115,24 @@ jobs:
           python herramientas/revisar_audio.py "${{ steps.p.outputs.id }}" "video-${{ steps.p.outputs.id }}-r${{ github.run_number }}"
           git add informes/audio_*.md && git commit -qm "Revisión de audio: ${{ steps.p.outputs.id }}" || true
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Siguiente de la cola
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          # 29/12/2026: remontar/cola.json es una lista de pedidos que se lanzan uno detrás de otro; {"unir": true} lanza el vídeo completo
+          git pull -q --rebase || true
+          [ -f remontar/cola.json ] || exit 0
+          python - <<'PY'
+          import json, os
+          c = json.load(open('remontar/cola.json'))
+          if not c: raise SystemExit
+          sig = c.pop(0)
+          json.dump(c, open('remontar/cola.json', 'w'), ensure_ascii=False, indent=1)
+          if sig.get('unir'): open('/tmp/unir', 'w').write('1')
+          else: json.dump(sig, open('remontar/pedido.json', 'w'), ensure_ascii=False)
+          PY
+          git config user.name "manhwa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add remontar/ && git commit -qm "Cola: siguiente pedido" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+          if [ -f /tmp/unir ]; then gh workflow run unir.yml --ref main --repo ${{ github.repository }}; else
+            if [ "$(python -c "import json;print(len(open('remontar/pedido.json').read())>2)")" = "True" ]; then gh workflow run remontar.yml --ref main --repo ${{ github.repository }}; fi; fi

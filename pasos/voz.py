@@ -128,10 +128,12 @@ def alinear(audio_path, palabras):
     segs = list(segs)
     global TRANSCRIPCION
     TRANSCRIPCION = " ".join(s_.text.strip() for s_ in segs)
+    global OIDAS_N
     oidas = [(w.start, w.end, norm(w.word)) for s in segs for w in s.words]
     oidas = [o for o in oidas if o[2]]
     a = [norm(p) for p in palabras]
     b = [o[2] for o in oidas]
+    OIDAS_N = len(b)
     t = [None] * len(a)
     global PRIMERA_CASADA
     PRIMERA_CASADA = None
@@ -173,7 +175,7 @@ def via_gemini(escenas, adir, registro):
     tiempos_pal = []
     aciertos = []
     for bi, bl in enumerate(bloques(escenas)):
-        for intento_bloque in range(3):
+        for intento_bloque in range(5):
             texto = " ".join(e["texto"] for e in bl)
             pcm = gemini_tts(texto, registro)
             idx = np.where(np.abs(pcm) > 0.01)[0]
@@ -198,6 +200,18 @@ def via_gemini(escenas, adir, registro):
             if len(pcm) / SR - fin > 1.0:
                 pcm = pcm[:int(fin * SR)]
             ch = chasquidos(pcm)
+            # 29/12/2026 (revisión de los 5 vídeos: en todos faltaba la primera frase y sobraba una frase rara hacia 0:29):
+            # el bloque se acepta solo si se oyen sus primeras palabras y no sobran palabras que no están en el guion.
+            k_ini = PRIMERA_CASADA[0] if PRIMERA_CASADA else len(mis)
+            sobran = OIDAS_N - len(mis)
+            if ac >= 0.85 and not ch and k_ini > 2 and intento_bloque < 4:
+                print(f"bloque {bi}: faltan las primeras {k_ini} palabras, pido otra lectura", flush=True)
+                registro["principio_cortado"] = registro.get("principio_cortado", 0) + 1
+                continue
+            if ac >= 0.85 and not ch and sobran > max(6, 0.05 * len(mis)) and intento_bloque < 4:
+                print(f"bloque {bi}: se oyen {sobran} palabras de más, pido otra lectura", flush=True)
+                registro["palabras_de_mas"] = registro.get("palabras_de_mas", 0) + 1
+                continue
             if ac >= 0.85 and not ch:
                 break
             if ch and ac >= 0.85:
