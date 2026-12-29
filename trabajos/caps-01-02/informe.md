@@ -2,10 +2,10 @@
 
 Pedido: `caps-01-02` · Historia: `01-alei-y-karin` · Escenas: 146
 
-- Duración: 10.03 min (601.6 s)
-- Movimiento: 19 escenas animadas con IA, 236 con movimiento 2.5D (profundidad + paralaje + zoom)
+- Duración: 9.88 min (593.1 s)
+- Movimiento: 19 escenas animadas con IA, 232 con movimiento 2.5D (profundidad + paralaje + zoom)
 - Cortos verticales: 6
-- Voz: Gemini TTS, voz Charon (proceso 1604.9 s, alineación media 97%)
+- Voz: Gemini TTS, voz Charon (proceso 2511.7 s, alineación media 98%)
 - Gemini (guion): 7 llamadas, 2 errores de cupo, modelos {'gemini-3.8-flash': 3, 'gemini-3.5-flash': 1}
 - Imagen fichas: 4 imágenes, media 25 s por imagen (cuda, 28 pasos)
 - Imagen escenas: 146 imágenes, media 27 s por imagen (cuda, 28 pasos)
@@ -27,7 +27,7 @@ España: https://www.amazon.es/dp/B0HXZZLTHP
 
 Las imágenes, la animación y la voz se crean con herramientas de inteligencia artificial a partir de un guion original.
 
-Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52392185397
+Ejecución: https://github.com/HistoriasManhwua/manhwa-history/actions/runs/52474753708
 
 Modelo de imagen: cagliostrolab/animagine-xl-3.1 (CreativeML Open RAIL++-M), IP-Adapter Plus Face SDXL (Apache 2.0), Depth Anything V2 Small (Apache 2.0), Wan 2.2 TI2V-5B (Apache 2.0). Detalle de licencias en el README.
 - Animación Wan (GPU 0): 20 clips, media 747 s por clip (832x480, 30 pasos)
